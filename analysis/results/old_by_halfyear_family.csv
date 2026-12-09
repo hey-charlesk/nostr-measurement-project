@@ -1,0 +1,311 @@
+halfyear,first_relay_group,family,posts,sampled
+2020H1,"all archives (old posts)","Bridged",500,5
+2020H1,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",100,1
+2020H1,"ditto / mostr","Bridged",500,5
+2020H1,"ditto / mostr","Text, keys under 1,000 posts in the half-year",100,1
+2020H2,"all archives (old posts)","Bridged",900,9
+2020H2,"ditto / mostr","Bridged",900,9
+2021H1,"all archives (old posts)","Bridged",4500,45
+2021H1,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",400,4
+2021H1,"ditto / mostr","Bridged",400,4
+2021H1,"ditto / mostr","Text, keys under 1,000 posts in the half-year",400,4
+2021H1,"other relays","Bridged",4100,41
+2021H2,"all archives (old posts)","Bridged",1800,18
+2021H2,"all archives (old posts)","Text, bulk keys without repeated template",1000,10
+2021H2,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",1900,19
+2021H2,"ditto / mostr","Bridged",1400,14
+2021H2,"ditto / mostr","Text, bulk keys without repeated template",1000,10
+2021H2,"ditto / mostr","Text, keys under 1,000 posts in the half-year",1700,17
+2021H2,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",100,1
+2021H2,"other relays","Bridged",400,4
+2021H2,"other relays","Text, keys under 1,000 posts in the half-year",100,1
+2022H1,"all archives (old posts)","Bridged",2400,24
+2022H1,"all archives (old posts)","Text, bulk keys without repeated template",12200,122
+2022H1,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",8200,82
+2022H1,"ditto / mostr","Bridged",1900,19
+2022H1,"ditto / mostr","Text, bulk keys without repeated template",12200,122
+2022H1,"ditto / mostr","Text, keys under 1,000 posts in the half-year",7900,79
+2022H1,"nostr.dler.com","Bridged",100,1
+2022H1,"other relays","Bridged",400,4
+2022H1,"other relays","Text, keys under 1,000 posts in the half-year",300,3
+2022H2,"all archives (old posts)","Bridged",2600,26
+2022H2,"all archives (old posts)","Counters and timestamps",200,2
+2022H2,"all archives (old posts)","Encoded payloads",74800,748
+2022H2,"all archives (old posts)","Pasted tokens",5300,53
+2022H2,"all archives (old posts)","Text, bulk keys with repeated template",6800,68
+2022H2,"all archives (old posts)","Text, bulk keys without repeated template",30700,307
+2022H2,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",193100,1931
+2022H2,"ditto / mostr","Bridged",2600,26
+2022H2,"ditto / mostr","Counters and timestamps",200,2
+2022H2,"ditto / mostr","Encoded payloads",74800,748
+2022H2,"ditto / mostr","Pasted tokens",5300,53
+2022H2,"ditto / mostr","Text, bulk keys with repeated template",6800,68
+2022H2,"ditto / mostr","Text, bulk keys without repeated template",30500,305
+2022H2,"ditto / mostr","Text, keys under 1,000 posts in the half-year",192800,1928
+2022H2,"nostr.dler.com","Text, bulk keys without repeated template",200,2
+2022H2,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",100,1
+2022H2,"other relays","Text, keys under 1,000 posts in the half-year",200,2
+2023H1,"all archives (old posts)","Bridged",396100,3961
+2023H1,"all archives (old posts)","Counters and timestamps",615100,6151
+2023H1,"all archives (old posts)","Encoded payloads",700,7
+2023H1,"all archives (old posts)","JSON messages",1000,10
+2023H1,"all archives (old posts)","Pasted tokens",314800,3148
+2023H1,"all archives (old posts)","Text, bulk keys with repeated template",4433800,44338
+2023H1,"all archives (old posts)","Text, bulk keys without repeated template",770900,7709
+2023H1,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",3605600,36056
+2023H1,"all archives (old posts)","Text, many small keys with proof-of-work target 1",4300,43
+2023H1,"ditto / mostr","Bridged",392600,3926
+2023H1,"ditto / mostr","Counters and timestamps",613300,6133
+2023H1,"ditto / mostr","Encoded payloads",700,7
+2023H1,"ditto / mostr","JSON messages",900,9
+2023H1,"ditto / mostr","Pasted tokens",176600,1766
+2023H1,"ditto / mostr","Text, bulk keys with repeated template",4248600,42486
+2023H1,"ditto / mostr","Text, bulk keys without repeated template",665000,6650
+2023H1,"ditto / mostr","Text, keys under 1,000 posts in the half-year",3503200,35032
+2023H1,"ditto / mostr","Text, many small keys with proof-of-work target 1",4000,40
+2023H1,"nostr.dler.com","Bridged",2600,26
+2023H1,"nostr.dler.com","Counters and timestamps",1800,18
+2023H1,"nostr.dler.com","JSON messages",100,1
+2023H1,"nostr.dler.com","Pasted tokens",138200,1382
+2023H1,"nostr.dler.com","Text, bulk keys with repeated template",184900,1849
+2023H1,"nostr.dler.com","Text, bulk keys without repeated template",100500,1005
+2023H1,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",98000,980
+2023H1,"nostr.dler.com","Text, many small keys with proof-of-work target 1",300,3
+2023H1,"other relays","Bridged",900,9
+2023H1,"other relays","Text, bulk keys with repeated template",300,3
+2023H1,"other relays","Text, bulk keys without repeated template",5400,54
+2023H1,"other relays","Text, keys under 1,000 posts in the half-year",4400,44
+2023H2,"all archives (old posts)","Bridged",871200,8712
+2023H2,"all archives (old posts)","Counters and timestamps",1900,19
+2023H2,"all archives (old posts)","Encoded payloads",4200,42
+2023H2,"all archives (old posts)","JSON messages",1000,10
+2023H2,"all archives (old posts)","Pasted tokens",5000,50
+2023H2,"all archives (old posts)","Text, bulk keys with repeated template",523500,5235
+2023H2,"all archives (old posts)","Text, bulk keys without repeated template",476400,4764
+2023H2,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",692800,6928
+2023H2,"all archives (old posts)","Text, many small keys with proof-of-work target 1",294300,2943
+2023H2,"archive.purplerelay.com","Text, bulk keys with repeated template",200,2
+2023H2,"archive.purplerelay.com","Text, bulk keys without repeated template",100,1
+2023H2,"archive.purplerelay.com","Text, keys under 1,000 posts in the half-year",300,3
+2023H2,"ditto / mostr","Bridged",868200,8682
+2023H2,"ditto / mostr","Counters and timestamps",1900,19
+2023H2,"ditto / mostr","Encoded payloads",3900,39
+2023H2,"ditto / mostr","JSON messages",800,8
+2023H2,"ditto / mostr","Pasted tokens",5000,50
+2023H2,"ditto / mostr","Text, bulk keys with repeated template",504300,5043
+2023H2,"ditto / mostr","Text, bulk keys without repeated template",449300,4493
+2023H2,"ditto / mostr","Text, keys under 1,000 posts in the half-year",634900,6349
+2023H2,"ditto / mostr","Text, many small keys with proof-of-work target 1",294300,2943
+2023H2,"nostr.dler.com","Bridged",2100,21
+2023H2,"nostr.dler.com","Encoded payloads",300,3
+2023H2,"nostr.dler.com","JSON messages",200,2
+2023H2,"nostr.dler.com","Text, bulk keys with repeated template",16700,167
+2023H2,"nostr.dler.com","Text, bulk keys without repeated template",18500,185
+2023H2,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",50000,500
+2023H2,"other relays","Bridged",900,9
+2023H2,"other relays","Text, bulk keys with repeated template",2300,23
+2023H2,"other relays","Text, bulk keys without repeated template",8500,85
+2023H2,"other relays","Text, keys under 1,000 posts in the half-year",7600,76
+2024H1,"all archives (old posts)","Bridged",3461800,34618
+2024H1,"all archives (old posts)","Counters and timestamps",1700,17
+2024H1,"all archives (old posts)","Encoded payloads",4400,44
+2024H1,"all archives (old posts)","JSON messages",300,3
+2024H1,"all archives (old posts)","Pasted tokens",100,1
+2024H1,"all archives (old posts)","Text, bulk keys with repeated template",290600,2906
+2024H1,"all archives (old posts)","Text, bulk keys without repeated template",614900,6149
+2024H1,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",1238600,12386
+2024H1,"all archives (old posts)","Text, many small keys with proof-of-work target 1",100,1
+2024H1,"archive.purplerelay.com","Bridged",100,1
+2024H1,"archive.purplerelay.com","Text, keys under 1,000 posts in the half-year",200,2
+2024H1,"ditto / mostr","Bridged",2904000,29040
+2024H1,"ditto / mostr","Counters and timestamps",1700,17
+2024H1,"ditto / mostr","Encoded payloads",900,9
+2024H1,"ditto / mostr","Pasted tokens",100,1
+2024H1,"ditto / mostr","Text, bulk keys with repeated template",268600,2686
+2024H1,"ditto / mostr","Text, bulk keys without repeated template",594600,5946
+2024H1,"ditto / mostr","Text, keys under 1,000 posts in the half-year",1082000,10820
+2024H1,"ditto / mostr","Text, many small keys with proof-of-work target 1",100,1
+2024H1,"nostr.dler.com","Bridged",555800,5558
+2024H1,"nostr.dler.com","Encoded payloads",3500,35
+2024H1,"nostr.dler.com","JSON messages",300,3
+2024H1,"nostr.dler.com","Text, bulk keys with repeated template",4600,46
+2024H1,"nostr.dler.com","Text, bulk keys without repeated template",6600,66
+2024H1,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",141300,1413
+2024H1,"other relays","Bridged",1900,19
+2024H1,"other relays","Text, bulk keys with repeated template",17400,174
+2024H1,"other relays","Text, bulk keys without repeated template",13700,137
+2024H1,"other relays","Text, keys under 1,000 posts in the half-year",15100,151
+2024H2,"all archives (old posts)","Bridged",6167100,61671
+2024H2,"all archives (old posts)","Counters and timestamps",5900,59
+2024H2,"all archives (old posts)","Encoded payloads",20400,204
+2024H2,"all archives (old posts)","JSON messages",100,1
+2024H2,"all archives (old posts)","Pasted tokens",1700,17
+2024H2,"all archives (old posts)","Text, bulk keys with repeated template",907300,9073
+2024H2,"all archives (old posts)","Text, bulk keys without repeated template",2274800,22748
+2024H2,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",2069900,20699
+2024H2,"all archives (old posts)","Text, many small keys with proof-of-work target 1",6100,61
+2024H2,"archive.purplerelay.com","Text, bulk keys without repeated template",500,5
+2024H2,"archive.purplerelay.com","Text, keys under 1,000 posts in the half-year",400,4
+2024H2,"ditto / mostr","Bridged",4346600,43466
+2024H2,"ditto / mostr","Counters and timestamps",5800,58
+2024H2,"ditto / mostr","Encoded payloads",18800,188
+2024H2,"ditto / mostr","JSON messages",100,1
+2024H2,"ditto / mostr","Pasted tokens",1700,17
+2024H2,"ditto / mostr","Text, bulk keys with repeated template",825800,8258
+2024H2,"ditto / mostr","Text, bulk keys without repeated template",2139000,21390
+2024H2,"ditto / mostr","Text, keys under 1,000 posts in the half-year",1871100,18711
+2024H2,"ditto / mostr","Text, many small keys with proof-of-work target 1",5800,58
+2024H2,"nostr.dler.com","Bridged",1818700,18187
+2024H2,"nostr.dler.com","Counters and timestamps",100,1
+2024H2,"nostr.dler.com","Encoded payloads",1600,16
+2024H2,"nostr.dler.com","Text, bulk keys with repeated template",80700,807
+2024H2,"nostr.dler.com","Text, bulk keys without repeated template",103200,1032
+2024H2,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",172300,1723
+2024H2,"nostr.dler.com","Text, many small keys with proof-of-work target 1",200,2
+2024H2,"other relays","Bridged",1800,18
+2024H2,"other relays","Text, bulk keys with repeated template",800,8
+2024H2,"other relays","Text, bulk keys without repeated template",32100,321
+2024H2,"other relays","Text, keys under 1,000 posts in the half-year",26100,261
+2024H2,"other relays","Text, many small keys with proof-of-work target 1",100,1
+2025H1,"all archives (old posts)","Bridged",7297900,72979
+2025H1,"all archives (old posts)","Counters and timestamps",4500,45
+2025H1,"all archives (old posts)","Encoded payloads",500,5
+2025H1,"all archives (old posts)","JSON messages",100,1
+2025H1,"all archives (old posts)","Pasted tokens",1600,16
+2025H1,"all archives (old posts)","Text, bulk keys with repeated template",761000,7610
+2025H1,"all archives (old posts)","Text, bulk keys without repeated template",1884400,18844
+2025H1,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",1170000,11700
+2025H1,"all archives (old posts)","Text, many small keys with proof-of-work target 1",100,1
+2025H1,"archive.purplerelay.com","Text, bulk keys without repeated template",100,1
+2025H1,"archive.purplerelay.com","Text, keys under 1,000 posts in the half-year",300,3
+2025H1,"ditto / mostr","Bridged",6885000,68850
+2025H1,"ditto / mostr","Counters and timestamps",3800,38
+2025H1,"ditto / mostr","Encoded payloads",300,3
+2025H1,"ditto / mostr","Pasted tokens",1600,16
+2025H1,"ditto / mostr","Text, bulk keys with repeated template",692800,6928
+2025H1,"ditto / mostr","Text, bulk keys without repeated template",1776700,17767
+2025H1,"ditto / mostr","Text, keys under 1,000 posts in the half-year",1074100,10741
+2025H1,"ditto / mostr","Text, many small keys with proof-of-work target 1",100,1
+2025H1,"nostr.dler.com","Bridged",409600,4096
+2025H1,"nostr.dler.com","Counters and timestamps",700,7
+2025H1,"nostr.dler.com","Encoded payloads",200,2
+2025H1,"nostr.dler.com","Text, bulk keys with repeated template",67300,673
+2025H1,"nostr.dler.com","Text, bulk keys without repeated template",59400,594
+2025H1,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",59500,595
+2025H1,"other relays","Bridged",3300,33
+2025H1,"other relays","JSON messages",100,1
+2025H1,"other relays","Text, bulk keys with repeated template",900,9
+2025H1,"other relays","Text, bulk keys without repeated template",48200,482
+2025H1,"other relays","Text, keys under 1,000 posts in the half-year",36100,361
+2025H2,"all archives (old posts)","Bridged",4234100,42341
+2025H2,"all archives (old posts)","Counters and timestamps",7200,72
+2025H2,"all archives (old posts)","JSON messages",400,4
+2025H2,"all archives (old posts)","Pasted tokens",300,3
+2025H2,"all archives (old posts)","Text, bulk keys with repeated template",589700,5897
+2025H2,"all archives (old posts)","Text, bulk keys without repeated template",1052700,10527
+2025H2,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",832200,8322
+2025H2,"archive.purplerelay.com","Text, bulk keys with repeated template",100,1
+2025H2,"archive.purplerelay.com","Text, bulk keys without repeated template",100,1
+2025H2,"archive.purplerelay.com","Text, keys under 1,000 posts in the half-year",600,6
+2025H2,"ditto / mostr","Bridged",3322300,33223
+2025H2,"ditto / mostr","Counters and timestamps",6700,67
+2025H2,"ditto / mostr","JSON messages",300,3
+2025H2,"ditto / mostr","Pasted tokens",200,2
+2025H2,"ditto / mostr","Text, bulk keys with repeated template",586400,5864
+2025H2,"ditto / mostr","Text, bulk keys without repeated template",1005500,10055
+2025H2,"ditto / mostr","Text, keys under 1,000 posts in the half-year",764000,7640
+2025H2,"nostr.dler.com","Bridged",907500,9075
+2025H2,"nostr.dler.com","Counters and timestamps",500,5
+2025H2,"nostr.dler.com","JSON messages",100,1
+2025H2,"nostr.dler.com","Text, bulk keys with repeated template",1200,12
+2025H2,"nostr.dler.com","Text, bulk keys without repeated template",1300,13
+2025H2,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",14500,145
+2025H2,"other relays","Bridged",4300,43
+2025H2,"other relays","Pasted tokens",100,1
+2025H2,"other relays","Text, bulk keys with repeated template",2000,20
+2025H2,"other relays","Text, bulk keys without repeated template",45800,458
+2025H2,"other relays","Text, keys under 1,000 posts in the half-year",53100,531
+2026H1,"all archives (old posts)","Bridged",7209700,72097
+2026H1,"all archives (old posts)","Counters and timestamps",4400,44
+2026H1,"all archives (old posts)","Encoded payloads",5874000,58740
+2026H1,"all archives (old posts)","JSON messages",42500,425
+2026H1,"all archives (old posts)","Pasted tokens",300,3
+2026H1,"all archives (old posts)","Text, bulk keys with repeated template",1024500,10245
+2026H1,"all archives (old posts)","Text, bulk keys without repeated template",1679200,16792
+2026H1,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",1340100,13401
+2026H1,"all archives (old posts)","Text, many small keys with proof-of-work target 1",300,3
+2026H1,"archive.purplerelay.com","Bridged",500,5
+2026H1,"archive.purplerelay.com","Encoded payloads",2232200,22322
+2026H1,"archive.purplerelay.com","JSON messages",3400,34
+2026H1,"archive.purplerelay.com","Text, bulk keys with repeated template",12300,123
+2026H1,"archive.purplerelay.com","Text, bulk keys without repeated template",20600,206
+2026H1,"archive.purplerelay.com","Text, keys under 1,000 posts in the half-year",16300,163
+2026H1,"ditto / mostr","Bridged",5949100,59491
+2026H1,"ditto / mostr","Counters and timestamps",4100,41
+2026H1,"ditto / mostr","Encoded payloads",3502600,35026
+2026H1,"ditto / mostr","JSON messages",8100,81
+2026H1,"ditto / mostr","Pasted tokens",200,2
+2026H1,"ditto / mostr","Text, bulk keys with repeated template",1005100,10051
+2026H1,"ditto / mostr","Text, bulk keys without repeated template",1595800,15958
+2026H1,"ditto / mostr","Text, keys under 1,000 posts in the half-year",1227900,12279
+2026H1,"ditto / mostr","Text, many small keys with proof-of-work target 1",300,3
+2026H1,"nostr.dler.com","Bridged",1254100,12541
+2026H1,"nostr.dler.com","Counters and timestamps",200,2
+2026H1,"nostr.dler.com","Encoded payloads",139000,1390
+2026H1,"nostr.dler.com","JSON messages",30900,309
+2026H1,"nostr.dler.com","Text, bulk keys with repeated template",2600,26
+2026H1,"nostr.dler.com","Text, bulk keys without repeated template",2900,29
+2026H1,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",11700,117
+2026H1,"other relays","Bridged",6000,60
+2026H1,"other relays","Counters and timestamps",100,1
+2026H1,"other relays","Encoded payloads",200,2
+2026H1,"other relays","JSON messages",100,1
+2026H1,"other relays","Pasted tokens",100,1
+2026H1,"other relays","Text, bulk keys with repeated template",4500,45
+2026H1,"other relays","Text, bulk keys without repeated template",59900,599
+2026H1,"other relays","Text, keys under 1,000 posts in the half-year",84200,842
+2026H2,"all archives (old posts)","Bridged",4962300,49623
+2026H2,"all archives (old posts)","Counters and timestamps",3200,32
+2026H2,"all archives (old posts)","Encoded payloads",1707400,17074
+2026H2,"all archives (old posts)","JSON messages",429000,4290
+2026H2,"all archives (old posts)","Pasted tokens",300,3
+2026H2,"all archives (old posts)","Text, bulk keys with repeated template",1441800,14418
+2026H2,"all archives (old posts)","Text, bulk keys without repeated template",1480500,14805
+2026H2,"all archives (old posts)","Text, keys under 1,000 posts in the half-year",1163200,11632
+2026H2,"all archives (old posts)","Text, many small keys with proof-of-work target 1",100,1
+2026H2,"archive.purplerelay.com","Bridged",500,5
+2026H2,"archive.purplerelay.com","Encoded payloads",1104600,11046
+2026H2,"archive.purplerelay.com","JSON messages",45900,459
+2026H2,"archive.purplerelay.com","Text, bulk keys with repeated template",29100,291
+2026H2,"archive.purplerelay.com","Text, bulk keys without repeated template",38600,386
+2026H2,"archive.purplerelay.com","Text, keys under 1,000 posts in the half-year",24200,242
+2026H2,"ditto / mostr","Bridged",3220800,32208
+2026H2,"ditto / mostr","Counters and timestamps",2100,21
+2026H2,"ditto / mostr","Encoded payloads",550900,5509
+2026H2,"ditto / mostr","JSON messages",3400,34
+2026H2,"ditto / mostr","Pasted tokens",300,3
+2026H2,"ditto / mostr","Text, bulk keys with repeated template",1219300,12193
+2026H2,"ditto / mostr","Text, bulk keys without repeated template",1194200,11942
+2026H2,"ditto / mostr","Text, keys under 1,000 posts in the half-year",871800,8718
+2026H2,"ditto / mostr","Text, many small keys with proof-of-work target 1",100,1
+2026H2,"fresh (live, 23 Oct - 24 Nov 2026)","Bridged",2642200,26422
+2026H2,"fresh (live, 23 Oct - 24 Nov 2026)","Copied tweets",20006300,200063
+2026H2,"fresh (live, 23 Oct - 24 Nov 2026)","Counters and timestamps",2390300,23903
+2026H2,"fresh (live, 23 Oct - 24 Nov 2026)","Encoded payloads",11709200,117092
+2026H2,"fresh (live, 23 Oct - 24 Nov 2026)","JSON messages",2646600,26466
+2026H2,"fresh (live, 23 Oct - 24 Nov 2026)","Text, bulk keys with repeated template",982100,9821
+2026H2,"fresh (live, 23 Oct - 24 Nov 2026)","Text, bulk keys without repeated template",819200,8192
+2026H2,"fresh (live, 23 Oct - 24 Nov 2026)","Text, keys under 1,000 posts in the half-year",1248400,12484
+2026H2,"nostr.dler.com","Bridged",1676900,16769
+2026H2,"nostr.dler.com","Counters and timestamps",1100,11
+2026H2,"nostr.dler.com","Encoded payloads",24800,248
+2026H2,"nostr.dler.com","JSON messages",339200,3392
+2026H2,"nostr.dler.com","Text, bulk keys with repeated template",163900,1639
+2026H2,"nostr.dler.com","Text, bulk keys without repeated template",182500,1825
+2026H2,"nostr.dler.com","Text, keys under 1,000 posts in the half-year",140100,1401
+2026H2,"other relays","Bridged",64100,641
+2026H2,"other relays","Encoded payloads",27100,271
+2026H2,"other relays","JSON messages",40500,405
+2026H2,"other relays","Text, bulk keys with repeated template",29500,295
+2026H2,"other relays","Text, bulk keys without repeated template",65200,652
+2026H2,"other relays","Text, keys under 1,000 posts in the half-year",127100,1271

@@ -1,0 +1,49 @@
+{
+ "campaign_domains": 6,
+ "families": {
+  "Text, bulk keys": {
+   "posts": 13334,
+   "flagged": 5398,
+   "keys": 548,
+   "by_rule": {
+    "T1 shared template": 1780,
+    "T5 templated key": 4425,
+    "T3 protocol-shaped text": 140,
+    "T4 machine tag": 797,
+    "T4 bot client tag": 603,
+    "T6 campaign link domain": 2196,
+    "T2 same text from throwaway keys": 37
+   },
+   "not_flagged": 7936,
+   "flagged_pct": 40.5
+  },
+  "Text, ordinary keys": {
+   "posts": 14881,
+   "flagged": 8790,
+   "keys": 7503,
+   "by_rule": {
+    "T1 shared template": 3383,
+    "T5 templated key": 1171,
+    "T4 machine tag": 626,
+    "T2 same text from throwaway keys": 1967,
+    "T3 protocol-shaped text": 1921,
+    "T6 campaign link domain": 5552,
+    "T4 bot client tag": 118
+   },
+   "not_flagged": 6091,
+   "flagged_pct": 59.1
+  },
+  "Text, very high-volume keys": {
+   "posts": 2282,
+   "flagged": 1731,
+   "keys": 7,
+   "by_rule": {
+    "T4 bot client tag": 544,
+    "T5 templated key": 1731,
+    "T4 machine tag": 188
+   },
+   "not_flagged": 551,
+   "flagged_pct": 75.9
+  }
+ }
+}

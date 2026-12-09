@@ -1,0 +1,915 @@
+{
+ "sample": {
+  "fresh_posts_with_deliveries": 424443,
+  "deliveries": 2021198,
+  "deliveries_by_server": 1792296,
+  "hostnames": 1811,
+  "servers": 1770,
+  "hostnames_delivering": 802,
+  "hostnames_with_50_posts": 536,
+  "servers_with_50_posts": 502,
+  "hostnames_with_1_to_49_posts": 266,
+  "hostnames_per_post_mean": 4.76,
+  "hostnames_per_post_median": 2,
+  "on_one_hostname_pct": 26.4,
+  "servers_per_post_mean": 4.22,
+  "posts_by_group_pct": {
+   "Copied tweets": 47.1,
+   "Machine payloads": 39.5,
+   "Bridged": 6.2,
+   "Text": 7.2
+  },
+  "largest_servers_pct_of_posts": {
+   "nostr.dler.com": 65.9,
+   "testr.nymble.world": 47.2,
+   "multiplexer.huszonegy.world": 29.6,
+   "relay.ditto.pub": 26.9,
+   "relay.dreamith.to": 21.9,
+   "relay.primal.net": 20.6
+  }
+ },
+ "mix_of_relays_with_50_posts": {
+  "relays": 536,
+  "without_machine_payloads": 333,
+  "without_copied_tweets": 522,
+  "one_group_at_least_90_pct": 388
+ },
+ "classes": [
+  {
+   "class": "Tweet-copy relay",
+   "hostnames": 1,
+   "servers": 1,
+   "with_50_posts": 1,
+   "share_of_deliveries_pct": 9.9,
+   "share_first_delivered_pct": 47
+  },
+  {
+   "class": "Machine-payload relay",
+   "hostnames": 16,
+   "servers": 15,
+   "with_50_posts": 16,
+   "share_of_deliveries_pct": 16.4,
+   "share_first_delivered_pct": 14.7
+  },
+  {
+   "class": "Bridge relay",
+   "hostnames": 11,
+   "servers": 11,
+   "with_50_posts": 11,
+   "share_of_deliveries_pct": 1.4,
+   "share_first_delivered_pct": 3.4
+  },
+  {
+   "class": "Aggregator, mirror or proxy",
+   "hostnames": 13,
+   "servers": 13,
+   "with_50_posts": 10,
+   "share_of_deliveries_pct": 34.9,
+   "share_first_delivered_pct": 2.7
+  },
+  {
+   "class": "Large general relay",
+   "hostnames": 14,
+   "servers": 12,
+   "with_50_posts": 14,
+   "share_of_deliveries_pct": 24.3,
+   "share_first_delivered_pct": 24.7
+  },
+  {
+   "class": "Small general relay",
+   "hostnames": 391,
+   "servers": 369,
+   "with_50_posts": 391,
+   "share_of_deliveries_pct": 9,
+   "share_first_delivered_pct": 5.3
+  },
+  {
+   "class": "Personal, invite-only or web-of-trust relay",
+   "hostnames": 663,
+   "servers": 660,
+   "with_50_posts": 64,
+   "share_of_deliveries_pct": 3.2,
+   "share_first_delivered_pct": 2.1
+  },
+  {
+   "class": "Paid relay",
+   "hostnames": 76,
+   "servers": 69,
+   "with_50_posts": 18,
+   "share_of_deliveries_pct": 0.7,
+   "share_first_delivered_pct": 0.1
+  },
+  {
+   "class": "Special-purpose relay (refuses kind 1)",
+   "hostnames": 216,
+   "servers": 215,
+   "with_50_posts": 11,
+   "share_of_deliveries_pct": 0.1,
+   "share_first_delivered_pct": 0
+  },
+  {
+   "class": "Near-empty relay",
+   "hostnames": 99,
+   "servers": 97,
+   "with_50_posts": 0,
+   "share_of_deliveries_pct": 0.1,
+   "share_first_delivered_pct": 0
+  },
+  {
+   "class": "Silent relay",
+   "hostnames": 217,
+   "servers": 215,
+   "with_50_posts": 0,
+   "share_of_deliveries_pct": 0,
+   "share_first_delivered_pct": 0
+  },
+  {
+   "class": "Unreachable relay",
+   "hostnames": 94,
+   "servers": 94,
+   "with_50_posts": 0,
+   "share_of_deliveries_pct": 0,
+   "share_first_delivered_pct": 0
+  }
+ ],
+ "members": {
+  "Tweet-copy relay": [
+   "testr.nymble.world"
+  ],
+  "Machine-payload relay": [
+   "chat-relay.zap-work.com",
+   "relay2.ngengine.org",
+   "relay2.veganostr.com",
+   "relay.veganostr.com",
+   "no.str.cr",
+   "relayone.geektank.ai",
+   "relay.artx.market",
+   "relay.carlos-cdb.top",
+   "relay.lanacoin-eternity.com",
+   "relay.manneken.brussels",
+   "relay01.lnfi.network",
+   "relay02.lnfi.network",
+   "relay.satmaxt.xyz",
+   "nostr.quali.chat",
+   "relay.lana-eternity.com",
+   "dev.relay.stream"
+  ],
+  "Bridge relay": [
+   "nostr.data.haus",
+   "relay.momostr.pink",
+   "nostr.21crypto.ch",
+   "nostr.thebiglake.org",
+   "relay.cyberguy.fyi",
+   "relay.nostrops.com",
+   "hasky.chat",
+   "nostr.chaima.info",
+   "relay.pornstr.net",
+   "relay.wisp.talk",
+   "nostr.twinkle.lol"
+  ],
+  "Aggregator, mirror or proxy": [
+   "nostr.dler.com",
+   "multiplexer.huszonegy.world",
+   "relay.dreamith.to",
+   "espelho.girino.org",
+   "relay.ohstr.com",
+   "nr.yay.so",
+   "soloco.nl",
+   "nproxy.kristapsk.lv",
+   "offchain.bostr.online",
+   "damus.bostr.online",
+   "bostr.erechorse.com",
+   "prl.plus",
+   "relays.diggoo.com"
+  ],
+  "Large general relay": [
+   "relay.ditto.pub",
+   "relay.mostr.pub",
+   "relay.primal.net",
+   "relay.snort.social",
+   "memlay.v0l.io",
+   "relay.damus.io",
+   "lnbits.sgn.space",
+   "top.testrelay.top",
+   "nostr.infero.net",
+   "relay.nostr.net",
+   "nos.lol",
+   "relay.nostrfeed.com",
+   "relay.fountain.fm",
+   "nostr.me"
+  ]
+ },
+ "by_type": {
+  "All fresh posts": {
+   "posts": 424443,
+   "share_of_fresh_pct": 100,
+   "keys_estimate": 3498917,
+   "relays_mean": 4.87,
+   "relays_median": 2,
+   "on_one_relay_pct": 26.4,
+   "first_delivered_by_pct": {
+    "testr.nymble.world": 47,
+    "relay.primal.net": 10.4,
+    "relay.ditto.pub": 7.1,
+    "relay.snort.social": 4.2,
+    "no.str.cr": 3.9
+   },
+   "relays_first_for_a_post": 465,
+   "relay_holding_most": "nostr.dler.com",
+   "it_holds_pct": 65.9,
+   "left_without_its_30_largest_relays_pct": 17.6
+  },
+  "Copied tweets": {
+   "posts": 200063,
+   "share_of_fresh_pct": 47.1,
+   "keys_estimate": 3147277,
+   "relays_mean": 1.67,
+   "relays_median": 2,
+   "on_one_relay_pct": 33.2,
+   "first_delivered_by_pct": {
+    "testr.nymble.world": 99.8,
+    "nostr.dler.com": 0.2
+   },
+   "relays_first_for_a_post": 2,
+   "relay_holding_most": "testr.nymble.world",
+   "it_holds_pct": 100,
+   "left_without_its_30_largest_relays_pct": 0
+  },
+  "Encoded payloads": {
+   "posts": 117092,
+   "share_of_fresh_pct": 27.6,
+   "keys_estimate": 1907,
+   "relays_mean": 8.75,
+   "relays_median": 9,
+   "on_one_relay_pct": 0,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 25.9,
+    "relay.ditto.pub": 16.4,
+    "no.str.cr": 14,
+    "relay.snort.social": 10,
+    "relay.lanacoin-eternity.com": 8.7
+   },
+   "relays_first_for_a_post": 50,
+   "relay_holding_most": "nostr.dler.com",
+   "it_holds_pct": 82.1,
+   "left_without_its_30_largest_relays_pct": 3.6
+  },
+  "Encoded: drift.gits.net names": {
+   "posts": 66601,
+   "share_of_fresh_pct": 15.7,
+   "keys_estimate": 2,
+   "relays_mean": 9.47,
+   "relays_median": 9,
+   "on_one_relay_pct": 0,
+   "first_delivered_by_pct": {
+    "relay.ditto.pub": 26.5,
+    "no.str.cr": 24.7,
+    "relay.snort.social": 17.5,
+    "relay.lanacoin-eternity.com": 15.3,
+    "relay.manneken.brussels": 5
+   },
+   "relays_first_for_a_post": 32,
+   "relay_holding_most": "nostr.dler.com",
+   "it_holds_pct": 82.7,
+   "left_without_its_30_largest_relays_pct": 5.2
+  },
+  "Encoded: xvd-stat blobs": {
+   "posts": 49503,
+   "share_of_fresh_pct": 11.7,
+   "keys_estimate": 1,
+   "relays_mean": 7.8,
+   "relays_median": 8,
+   "on_one_relay_pct": 0,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 59.9,
+    "relay.damus.io": 15.4,
+    "espelho.girino.org": 8.5,
+    "wot.mwaters.net": 8.5,
+    "multiplexer.huszonegy.world": 4
+   },
+   "relays_first_for_a_post": 15,
+   "relay_holding_most": "multiplexer.huszonegy.world",
+   "it_holds_pct": 99.9,
+   "left_without_its_30_largest_relays_pct": 0
+  },
+  "JSON messages": {
+   "posts": 26466,
+   "share_of_fresh_pct": 6.2,
+   "keys_estimate": 17750,
+   "relays_mean": 3.45,
+   "relays_median": 1,
+   "on_one_relay_pct": 50.3,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 16,
+    "relay.snort.social": 8.1,
+    "espelho.girino.org": 3,
+    "nostr-01.uid.ovh": 1.7,
+    "nr.yay.so": 1.5
+   },
+   "relays_first_for_a_post": 136,
+   "relay_holding_most": "nostr.dler.com",
+   "it_holds_pct": 37.1,
+   "left_without_its_30_largest_relays_pct": 67
+  },
+  "Bridged": {
+   "posts": 26422,
+   "share_of_fresh_pct": 6.2,
+   "keys_estimate": 66410,
+   "relays_mean": 4.29,
+   "relays_median": 3,
+   "on_one_relay_pct": 24,
+   "first_delivered_by_pct": {
+    "relay.ditto.pub": 38.6,
+    "relay.momostr.pink": 27.5,
+    "nostr.data.haus": 21.3,
+    "poster.place": 3.8,
+    "relay.poster.place": 3.5
+   },
+   "relays_first_for_a_post": 49,
+   "relay_holding_most": "nostr.dler.com",
+   "it_holds_pct": 62.5,
+   "left_without_its_30_largest_relays_pct": 9.9
+  },
+  "Counters and timestamps": {
+   "posts": 23903,
+   "share_of_fresh_pct": 5.6,
+   "keys_estimate": 11428,
+   "relays_mean": 1.02,
+   "relays_median": 1,
+   "on_one_relay_pct": 99.7,
+   "first_delivered_by_pct": {
+    "relay01.lnfi.network": 50,
+    "relay02.lnfi.network": 49.9,
+    "r.ydg.works": 0,
+    "yabu.me": 0,
+    "x.kojira.io": 0
+   },
+   "relays_first_for_a_post": 8,
+   "relay_holding_most": "relay01.lnfi.network",
+   "it_holds_pct": 50.2,
+   "left_without_its_30_largest_relays_pct": 0
+  },
+  "JSON: ziwei hooks": {
+   "posts": 18061,
+   "share_of_fresh_pct": 4.3,
+   "keys_estimate": 1,
+   "relays_mean": 1.54,
+   "relays_median": 1,
+   "on_one_relay_pct": 73.6,
+   "first_delivered_by_pct": {
+    "nostr-01.uid.ovh": 2.5,
+    "nr.yay.so": 2.1,
+    "relay.getsafebox.app": 1.5,
+    "nostr.hifish.org": 1.5,
+    "relay2.angor.io": 1.5
+   },
+   "relays_first_for_a_post": 113,
+   "relay_holding_most": "nostr.dler.com",
+   "it_holds_pct": 16.9,
+   "left_without_its_30_largest_relays_pct": 64.2
+  },
+  "Bridged: Fediverse": {
+   "posts": 16146,
+   "share_of_fresh_pct": 3.8,
+   "keys_estimate": 45829,
+   "relays_mean": 5.55,
+   "relays_median": 5,
+   "on_one_relay_pct": 13.8,
+   "first_delivered_by_pct": {
+    "relay.ditto.pub": 63.1,
+    "relay.momostr.pink": 17.9,
+    "poster.place": 6.2,
+    "relay.poster.place": 5.8,
+    "relay.dreamith.to": 2.2
+   },
+   "relays_first_for_a_post": 29,
+   "relay_holding_most": "multiplexer.huszonegy.world",
+   "it_holds_pct": 71.8,
+   "left_without_its_30_largest_relays_pct": 13.6
+  },
+  "Text, ordinary keys": {
+   "posts": 14881,
+   "share_of_fresh_pct": 3.5,
+   "keys_estimate": 253601,
+   "relays_mean": 16.5,
+   "relays_median": 7,
+   "on_one_relay_pct": 9.7,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 31.4,
+    "relay.snort.social": 11.5,
+    "nos.lol": 6.2,
+    "espelho.girino.org": 5.1,
+    "relay.damus.io": 4.6
+   },
+   "relays_first_for_a_post": 361,
+   "relay_holding_most": "nostr.dler.com",
+   "it_holds_pct": 75.5,
+   "left_without_its_30_largest_relays_pct": 59.9
+  },
+  "Text, bulk keys": {
+   "posts": 13334,
+   "share_of_fresh_pct": 3.1,
+   "keys_estimate": 548,
+   "relays_mean": 15.4,
+   "relays_median": 10,
+   "on_one_relay_pct": 4.7,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 32,
+    "relay.snort.social": 14.5,
+    "articles.layer3.news": 8.1,
+    "relay.damus.io": 5.7,
+    "nos.lol": 4.9
+   },
+   "relays_first_for_a_post": 241,
+   "relay_holding_most": "multiplexer.huszonegy.world",
+   "it_holds_pct": 81.6,
+   "left_without_its_30_largest_relays_pct": 50.1
+  },
+  "JSON: other": {
+   "posts": 8405,
+   "share_of_fresh_pct": 2,
+   "keys_estimate": 17749,
+   "relays_mean": 7.54,
+   "relays_median": 6,
+   "on_one_relay_pct": 0.1,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 50.3,
+    "relay.snort.social": 24.6,
+    "espelho.girino.org": 9.5,
+    "relay.damus.io": 4,
+    "nostr-pub.wellorder.net": 2.7
+   },
+   "relays_first_for_a_post": 36,
+   "relay_holding_most": "relay.primal.net",
+   "it_holds_pct": 94,
+   "left_without_its_30_largest_relays_pct": 10.5
+  },
+  "Bridged: RSS": {
+   "posts": 5758,
+   "share_of_fresh_pct": 1.4,
+   "keys_estimate": 989,
+   "relays_mean": 2.65,
+   "relays_median": 3,
+   "on_one_relay_pct": 21.2,
+   "first_delivered_by_pct": {
+    "nostr.data.haus": 98,
+    "relay.ohstr.com": 0.8,
+    "yabu.me": 0.6,
+    "r.ydg.works": 0.2,
+    "nostr-01.yakihonne.com": 0.2
+   },
+   "relays_first_for_a_post": 18,
+   "relay_holding_most": "nostr.data.haus",
+   "it_holds_pct": 98.7,
+   "left_without_its_30_largest_relays_pct": 1
+  },
+  "Bridged: web": {
+   "posts": 4517,
+   "share_of_fresh_pct": 1.1,
+   "keys_estimate": 19592,
+   "relays_mean": 1.85,
+   "relays_median": 1,
+   "on_one_relay_pct": 63.9,
+   "first_delivered_by_pct": {
+    "relay.momostr.pink": 97,
+    "nos.lol": 1.3,
+    "r.ydg.works": 0.4,
+    "relay.primal.net": 0.3,
+    "nostr.dler.com": 0.2
+   },
+   "relays_first_for_a_post": 23,
+   "relay_holding_most": "relay.momostr.pink",
+   "it_holds_pct": 97.1,
+   "left_without_its_30_largest_relays_pct": 2.8
+  },
+  "Text, very high-volume keys": {
+   "posts": 2282,
+   "share_of_fresh_pct": 0.5,
+   "keys_estimate": 7,
+   "relays_mean": 12.84,
+   "relays_median": 13,
+   "on_one_relay_pct": 0.2,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 27.9,
+    "relay.bostr.online": 15.1,
+    "relay.damus.io": 11.9,
+    "relay.snort.social": 11.4,
+    "relay.nostr.net": 7.6
+   },
+   "relays_first_for_a_post": 33,
+   "relay_holding_most": "multiplexer.huszonegy.world",
+   "it_holds_pct": 89.4,
+   "left_without_its_30_largest_relays_pct": 59.1
+  },
+  "Encoded: other": {
+   "posts": 988,
+   "share_of_fresh_pct": 0.2,
+   "keys_estimate": 1904,
+   "relays_mean": 7.41,
+   "relays_median": 7,
+   "on_one_relay_pct": 0.1,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 64.2,
+    "espelho.girino.org": 16.9,
+    "relay.ditto.pub": 5.6,
+    "relay.damus.io": 4.5,
+    "relay.snort.social": 2.5
+   },
+   "relays_first_for_a_post": 22,
+   "relay_holding_most": "multiplexer.huszonegy.world",
+   "it_holds_pct": 97.5,
+   "left_without_its_30_largest_relays_pct": 1.1
+  },
+  "Bridged: Bluesky": {
+   "posts": 1,
+   "share_of_fresh_pct": 0,
+   "keys_estimate": 1,
+   "relays_mean": 14,
+   "relays_median": 14,
+   "on_one_relay_pct": 0,
+   "first_delivered_by_pct": {
+    "nos.lol": 100
+   },
+   "relays_first_for_a_post": 1,
+   "relay_holding_most": "nostr.dler.com",
+   "it_holds_pct": 100,
+   "left_without_its_30_largest_relays_pct": 0
+  },
+  "Text, ordinary keys, key has a relay list": {
+   "posts": 3256,
+   "share_of_fresh_pct": 0.8,
+   "keys_estimate": 12032,
+   "relays_mean": 48.43,
+   "relays_median": 23,
+   "on_one_relay_pct": 0.5,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 12.5,
+    "relay.snort.social": 10.5,
+    "nos.lol": 7.8,
+    "relay.damus.io": 7.4,
+    "relay.ditto.pub": 7
+   },
+   "relays_first_for_a_post": 256,
+   "relay_holding_most": "multiplexer.huszonegy.world",
+   "it_holds_pct": 94,
+   "left_without_its_30_largest_relays_pct": 95.1
+  },
+  "Text, ordinary keys, key has no relay list": {
+   "posts": 11625,
+   "share_of_fresh_pct": 2.7,
+   "keys_estimate": 241568,
+   "relays_mean": 7.56,
+   "relays_median": 6,
+   "on_one_relay_pct": 12.3,
+   "first_delivered_by_pct": {
+    "relay.primal.net": 36.7,
+    "relay.snort.social": 11.8,
+    "espelho.girino.org": 6,
+    "nos.lol": 5.7,
+    "multiplexer.huszonegy.world": 4.4
+   },
+   "relays_first_for_a_post": 225,
+   "relay_holding_most": "nostr.dler.com",
+   "it_holds_pct": 73.1,
+   "left_without_its_30_largest_relays_pct": 34.8
+  }
+ },
+ "large_general_relays_by_period": [
+  {
+   "relay": "relay.ditto.pub",
+   "whole_scan": {
+    "posts": 114027,
+    "drift_pct": 27.9,
+    "xvd_stat_pct": 43.1,
+    "machine_pct": 71.9,
+    "ordinary_text_pct": 8.2
+   },
+   "before_1_nov": {
+    "posts": 7820,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 0.3,
+    "ordinary_text_pct": 22.9
+   },
+   "from_6_nov": {
+    "posts": 100684,
+    "drift_pct": 31.6,
+    "xvd_stat_pct": 48.9,
+    "machine_pct": 81.4,
+    "ordinary_text_pct": 6.5
+   }
+  },
+  {
+   "relay": "relay.mostr.pub",
+   "whole_scan": {
+    "posts": 114019,
+    "drift_pct": 27.9,
+    "xvd_stat_pct": 43.1,
+    "machine_pct": 71.9,
+    "ordinary_text_pct": 8.2
+   },
+   "before_1_nov": {
+    "posts": 7819,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 0.3,
+    "ordinary_text_pct": 22.9
+   },
+   "from_6_nov": {
+    "posts": 100677,
+    "drift_pct": 31.6,
+    "xvd_stat_pct": 48.9,
+    "machine_pct": 81.4,
+    "ordinary_text_pct": 6.4
+   }
+  },
+  {
+   "relay": "relay.primal.net",
+   "whole_scan": {
+    "posts": 87277,
+    "drift_pct": 10.5,
+    "xvd_stat_pct": 55.5,
+    "machine_pct": 76.1,
+    "ordinary_text_pct": 10.8
+   },
+   "before_1_nov": {
+    "posts": 5920,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 37.7,
+    "ordinary_text_pct": 22.3
+   },
+   "from_6_nov": {
+    "posts": 76198,
+    "drift_pct": 12.1,
+    "xvd_stat_pct": 63.5,
+    "machine_pct": 82.2,
+    "ordinary_text_pct": 9.5
+   }
+  },
+  {
+   "relay": "relay.snort.social",
+   "whole_scan": {
+    "posts": 45608,
+    "drift_pct": 68.5,
+    "xvd_stat_pct": 0,
+    "machine_pct": 75.9,
+    "ordinary_text_pct": 9.8
+   },
+   "before_1_nov": {
+    "posts": 4515,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 28.8,
+    "ordinary_text_pct": 28.3
+   },
+   "from_6_nov": {
+    "posts": 38600,
+    "drift_pct": 81,
+    "xvd_stat_pct": 0,
+    "machine_pct": 84.6,
+    "ordinary_text_pct": 6.3
+   }
+  },
+  {
+   "relay": "memlay.v0l.io",
+   "whole_scan": {
+    "posts": 45599,
+    "drift_pct": 68.5,
+    "xvd_stat_pct": 0,
+    "machine_pct": 75.9,
+    "ordinary_text_pct": 9.8
+   },
+   "before_1_nov": {
+    "posts": 4515,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 28.8,
+    "ordinary_text_pct": 28.3
+   },
+   "from_6_nov": {
+    "posts": 38591,
+    "drift_pct": 81,
+    "xvd_stat_pct": 0,
+    "machine_pct": 84.6,
+    "ordinary_text_pct": 6.3
+   }
+  },
+  {
+   "relay": "relay.damus.io",
+   "whole_scan": {
+    "posts": 18356,
+    "drift_pct": 0,
+    "xvd_stat_pct": 66.4,
+    "machine_pct": 74.7,
+    "ordinary_text_pct": 12.2
+   },
+   "before_1_nov": {
+    "posts": 1781,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 25.9,
+    "ordinary_text_pct": 36.7
+   },
+   "from_6_nov": {
+    "posts": 15118,
+    "drift_pct": 0,
+    "xvd_stat_pct": 80.6,
+    "machine_pct": 85.4,
+    "ordinary_text_pct": 6.5
+   }
+  },
+  {
+   "relay": "lnbits.sgn.space",
+   "whole_scan": {
+    "posts": 11891,
+    "drift_pct": 5.8,
+    "xvd_stat_pct": 66.9,
+    "machine_pct": 79.7,
+    "ordinary_text_pct": 10.4
+   },
+   "before_1_nov": {
+    "posts": 12,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 8.3,
+    "ordinary_text_pct": 58.3
+   },
+   "from_6_nov": {
+    "posts": 11878,
+    "drift_pct": 5.8,
+    "xvd_stat_pct": 67,
+    "machine_pct": 79.8,
+    "ordinary_text_pct": 10.3
+   }
+  },
+  {
+   "relay": "top.testrelay.top",
+   "whole_scan": {
+    "posts": 11749,
+    "drift_pct": 11.1,
+    "xvd_stat_pct": 55.4,
+    "machine_pct": 75.4,
+    "ordinary_text_pct": 12.4
+   },
+   "before_1_nov": {
+    "posts": 1212,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 30.3,
+    "ordinary_text_pct": 30.6
+   },
+   "from_6_nov": {
+    "posts": 10409,
+    "drift_pct": 12.5,
+    "xvd_stat_pct": 62.5,
+    "machine_pct": 81.4,
+    "ordinary_text_pct": 9.9
+   }
+  },
+  {
+   "relay": "nostr.infero.net",
+   "whole_scan": {
+    "posts": 9988,
+    "drift_pct": 0,
+    "xvd_stat_pct": 59.6,
+    "machine_pct": 70.5,
+    "ordinary_text_pct": 14.2
+   },
+   "before_1_nov": {
+    "posts": 1584,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 27.5,
+    "ordinary_text_pct": 35.5
+   },
+   "from_6_nov": {
+    "posts": 7546,
+    "drift_pct": 0,
+    "xvd_stat_pct": 78.8,
+    "machine_pct": 84.7,
+    "ordinary_text_pct": 7.1
+   }
+  },
+  {
+   "relay": "relay.nostr.net",
+   "whole_scan": {
+    "posts": 9248,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 16,
+    "ordinary_text_pct": 23.4
+   },
+   "before_1_nov": {
+    "posts": 3511,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 18.1,
+    "ordinary_text_pct": 33
+   },
+   "from_6_nov": {
+    "posts": 2558,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 15.2,
+    "ordinary_text_pct": 17
+   }
+  },
+  {
+   "relay": "nos.lol",
+   "whole_scan": {
+    "posts": 7237,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 7,
+    "ordinary_text_pct": 51.9
+   },
+   "before_1_nov": {
+    "posts": 2510,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 9.3,
+    "ordinary_text_pct": 44.6
+   },
+   "from_6_nov": {
+    "posts": 3361,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 5.3,
+    "ordinary_text_pct": 57.7
+   }
+  },
+  {
+   "relay": "relay.nostrfeed.com",
+   "whole_scan": {
+    "posts": 5866,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 22.1,
+    "ordinary_text_pct": 30.9
+   },
+   "before_1_nov": {
+    "posts": 1502,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 19.6,
+    "ordinary_text_pct": 32.6
+   },
+   "from_6_nov": {
+    "posts": 2870,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 23.4,
+    "ordinary_text_pct": 31.2
+   }
+  },
+  {
+   "relay": "relay.fountain.fm",
+   "whole_scan": {
+    "posts": 5306,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 6.9,
+    "ordinary_text_pct": 35.7
+   },
+   "before_1_nov": {
+    "posts": 1354,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 8.3,
+    "ordinary_text_pct": 35.8
+   },
+   "from_6_nov": {
+    "posts": 3196,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 5.8,
+    "ordinary_text_pct": 34
+   }
+  },
+  {
+   "relay": "nostr.me",
+   "whole_scan": {
+    "posts": 4687,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 10.5,
+    "ordinary_text_pct": 51.2
+   },
+   "before_1_nov": {
+    "posts": 440,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 15.9,
+    "ordinary_text_pct": 35.5
+   },
+   "from_6_nov": {
+    "posts": 2910,
+    "drift_pct": 0,
+    "xvd_stat_pct": 0,
+    "machine_pct": 7.9,
+    "ordinary_text_pct": 57.8
+   }
+  }
+ ]
+}

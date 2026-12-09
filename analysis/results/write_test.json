@@ -1,0 +1,107 @@
+{
+ "relays": {
+  "tried": 1755,
+  "not_reached": 313,
+  "connected": 1442,
+  "accepted": 433,
+  "refused": 949,
+  "no_answer": 60
+ },
+ "accepted": {
+  "all": {
+   "accepted": 433,
+   "of": 1442,
+   "pct": 30
+  },
+  "state no restriction in their relay document": {
+   "accepted": 401,
+   "of": 984,
+   "pct": 40.8
+  },
+  "state login, payment or restricted writes": {
+   "accepted": 20,
+   "of": 396,
+   "pct": 5.1
+  },
+  "run strfry or nostr-rs-relay": {
+   "accepted": 278,
+   "of": 673,
+   "pct": 41.3
+  },
+  "run personal or invite-only software": {
+   "accepted": 1,
+   "of": 178,
+   "pct": 0.6
+  },
+  "among the 30 busiest relays of the census": {
+   "accepted": 20,
+   "of": 26,
+   "pct": 76.9
+  }
+ },
+ "census_events_median": {
+  "accepted": 29245,
+  "not_accepted": 2
+ },
+ "after_10_minutes": {
+  "asked": {
+   "relays": 1161,
+   "answered": 1119
+  },
+  "by_address": {
+   "0": 59,
+   "1": 298,
+   "2": 47,
+   "3-9": 15,
+   "10+": 14,
+   "median": 1,
+   "mean": 1.96,
+   "more_than_one": 76,
+   "more_than_one_pct": 17.6
+  },
+  "by_server": {
+   "0": 59,
+   "1": 318,
+   "2": 39,
+   "3-9": 13,
+   "10+": 4,
+   "median": 1,
+   "mean": 1.59,
+   "more_than_one": 56,
+   "more_than_one_pct": 12.9
+  },
+  "on_two_or_more_servers_one_being_nostr_dler_com": 41,
+  "most_servers": [
+   [
+    "bcast.seutoba.com.br",
+    94
+   ],
+   [
+    "bcast.girino.org",
+    82
+   ],
+   [
+    "sendit.nosflare.com",
+    59
+   ]
+  ]
+ },
+ "after_24_hours": {
+  "asked": {
+   "relays": 1180,
+   "answered": 1134
+  },
+  "by_address": {
+   "0": 70,
+   "1": 289,
+   "2": 44,
+   "3-9": 26,
+   "10+": 4,
+   "median": 1,
+   "mean": 1.87,
+   "more_than_one": 74,
+   "more_than_one_pct": 17.1
+  },
+  "copies_of_10_minutes_still_in_place": 741
+ }
+}

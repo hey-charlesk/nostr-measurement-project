@@ -1,0 +1,168 @@
+{
+ "relays_scanned": 1429,
+ "threshold_scans": {
+  "ages": [
+   "under 1 day",
+   "1-29 days",
+   "30-89 days",
+   "90-364 days",
+   "1-2 years",
+   "2-3 years",
+   "3 years or more"
+  ],
+  "scans": [
+   {
+    "date": "2026-10-13",
+    "relays": 928,
+    "measured": 905,
+    "counts": [
+     132,
+     16,
+     17,
+     123,
+     77,
+     77,
+     463
+    ],
+    "pct": [
+     14.6,
+     1.8,
+     1.9,
+     13.6,
+     8.5,
+     8.5,
+     51.2
+    ]
+   },
+   {
+    "date": "2026-11-24",
+    "relays": 928,
+    "measured": 787,
+    "counts": [
+     123,
+     13,
+     13,
+     100,
+     63,
+     62,
+     413
+    ],
+    "pct": [
+     15.6,
+     1.7,
+     1.7,
+     12.7,
+     8,
+     7.9,
+     52.5
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "relays": 928,
+    "measured": 779,
+    "counts": [
+     122,
+     15,
+     11,
+     99,
+     58,
+     71,
+     403
+    ],
+    "pct": [
+     15.7,
+     1.9,
+     1.4,
+     12.7,
+     7.4,
+     9.1,
+     51.7
+    ]
+   }
+  ]
+ },
+ "oldest_post": {
+  "days_between_scans": 7.14,
+  "relays_with_posts_both_times": 957,
+  "changes": {
+   "lost old posts": 24,
+   "same oldest post": 818,
+   "older posts appeared": 75,
+   "at the search floor": 23,
+   "moved with the calendar": 17
+  },
+  "unchanged_pct": 87.9,
+  "older_posts_median_days": 127,
+  "rolling_windows": [
+   [
+    "ephemeral.snowflare.cc",
+    0
+   ],
+   [
+    "relay02.lnfi.network",
+    2
+   ],
+   [
+    "relay01.lnfi.network",
+    2
+   ],
+   [
+    "discover.syb.lol",
+    3
+   ],
+   [
+    "snowflare.cc",
+    15
+   ],
+   [
+    "relay.qstr.app",
+    30
+   ],
+   [
+    "relay.unrug.tech",
+    30
+   ],
+   [
+    "relay2.unrug.tech",
+    30
+   ],
+   [
+    "relay.monero.love",
+    89
+   ],
+   [
+    "relay.nostr.blockhenge.com",
+    90
+   ],
+   [
+    "relay.nostrfeed.com",
+    93
+   ],
+   [
+    "freelay.sovbit.host",
+    181
+   ],
+   [
+    "wot.rejecttheframe.xyz",
+    210
+   ],
+   [
+    "carlos-cdb.top",
+    365
+   ],
+   [
+    "jingle.carlos-cdb.top",
+    365
+   ],
+   [
+    "nostr-01.yakihonne.com",
+    368
+   ],
+   [
+    "relay.primal.net",
+    1094
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1181 @@
+{
+ "fresh_posts": 42460787,
+ "sampled_fresh_posts": 424443,
+ "keys_100plus": 23949,
+ "posts_of_keys_100plus": 25792698,
+ "extra_posts_used_for_key_labels": 167268,
+ "families": [
+  {
+   "family": "Copied tweets",
+   "keys_100plus": 16457,
+   "posts": 19993446,
+   "share_pct": 47.087,
+   "relays_mean": 1.67,
+   "relays_median": 2,
+   "on_one_relay_pct": 33.25,
+   "post_level_share_pct": 47.135,
+   "subfamilies": [
+    {
+     "name": "X scraper (source=x_scraper)",
+     "keys_100plus": 16457,
+     "posts": 19993446,
+     "share_pct": 47.087,
+     "relays_mean": 1.67,
+     "relays_median": 2,
+     "on_one_relay_pct": 33.25
+    }
+   ]
+  },
+  {
+   "family": "Bridged accounts",
+   "keys_100plus": 2895,
+   "posts": 2656494,
+   "share_pct": 6.256,
+   "relays_mean": 4.29,
+   "relays_median": 3,
+   "on_one_relay_pct": 23.97,
+   "post_level_share_pct": 6.225,
+   "subfamilies": [
+    {
+     "name": "Fediverse via Mostr bridge",
+     "keys_100plus": 1068,
+     "posts": 1069480,
+     "share_pct": 2.519,
+     "relays_mean": 5,
+     "relays_median": 5,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "Fediverse via momostr.pink bridge",
+     "keys_100plus": 922,
+     "posts": 737297,
+     "share_pct": 1.736,
+     "relays_mean": 1.39,
+     "relays_median": 1,
+     "on_one_relay_pct": 66.79
+    },
+    {
+     "name": "RSS feeds via bridge (proxy=rss)",
+     "keys_100plus": 393,
+     "posts": 575796,
+     "share_pct": 1.356,
+     "relays_mean": 2.65,
+     "relays_median": 3,
+     "on_one_relay_pct": 21.22
+    },
+    {
+     "name": "Fediverse via fedibridge (poster.place)",
+     "keys_100plus": 461,
+     "posts": 232337,
+     "share_pct": 0.547,
+     "relays_mean": 13.61,
+     "relays_median": 3,
+     "on_one_relay_pct": 0.38
+    },
+    {
+     "name": "Fediverse via other bridge",
+     "keys_100plus": 37,
+     "posts": 29281,
+     "share_pct": 0.069,
+     "relays_mean": 1.41,
+     "relays_median": 1,
+     "on_one_relay_pct": 78.23
+    },
+    {
+     "name": "Web pages via bridge (proxy=web)",
+     "keys_100plus": 13,
+     "posts": 12114,
+     "share_pct": 0.029,
+     "relays_mean": 16.89,
+     "relays_median": 17,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "Bluesky via bridge",
+     "keys_100plus": 1,
+     "posts": 190,
+     "share_pct": 0,
+     "relays_mean": 14,
+     "relays_median": 14,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "Opaque encoded payloads",
+   "keys_100plus": 68,
+   "posts": 11752207,
+   "share_pct": 27.678,
+   "relays_mean": 8.75,
+   "relays_median": 9,
+   "on_one_relay_pct": 0.01,
+   "post_level_share_pct": 27.682,
+   "subfamilies": [
+    {
+     "name": "drift.gits.net DNS-name-shaped chunks",
+     "keys_100plus": 2,
+     "posts": 6664058,
+     "share_pct": 15.695,
+     "relays_mean": 9.47,
+     "relays_median": 9,
+     "on_one_relay_pct": 0.01
+    },
+    {
+     "name": "xvd-stat base64 blobs",
+     "keys_100plus": 1,
+     "posts": 4950801,
+     "share_pct": 11.66,
+     "relays_mean": 7.8,
+     "relays_median": 8,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "hex blobs with expiration under hashed topics",
+     "keys_100plus": 10,
+     "posts": 67406,
+     "share_pct": 0.159,
+     "relays_mean": 6.91,
+     "relays_median": 6,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "pnet base64 blobs",
+     "keys_100plus": 1,
+     "posts": 22804,
+     "share_pct": 0.054,
+     "relays_mean": 8.26,
+     "relays_median": 8,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "nanolive nl1: encrypted records",
+     "keys_100plus": 22,
+     "posts": 21995,
+     "share_pct": 0.052,
+     "relays_mean": 8.25,
+     "relays_median": 9,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "other base64 / hex blobs",
+     "keys_100plus": 12,
+     "posts": 10000,
+     "share_pct": 0.024,
+     "relays_mean": 9.42,
+     "relays_median": 10,
+     "on_one_relay_pct": 1.04
+    },
+    {
+     "name": "webmesh zero-width-character payloads",
+     "keys_100plus": 4,
+     "posts": 8763,
+     "share_pct": 0.021,
+     "relays_mean": 15.28,
+     "relays_median": 14,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "encrypted JSON envelopes (iv + ciphertext)",
+     "keys_100plus": 5,
+     "posts": 4124,
+     "share_pct": 0.01,
+     "relays_mean": 6.12,
+     "relays_median": 6,
+     "on_one_relay_pct": 2.44
+    },
+    {
+     "name": "vc443 VCW1: hex records",
+     "keys_100plus": 11,
+     "posts": 2256,
+     "share_pct": 0.005,
+     "relays_mean": 9.24,
+     "relays_median": 10,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "Chunked files and archives",
+   "keys_100plus": 8,
+   "posts": 121573,
+   "share_pct": 0.286,
+   "relays_mean": 9.87,
+   "relays_median": 10,
+   "on_one_relay_pct": 0.08,
+   "post_level_share_pct": 0.288,
+   "subfamilies": [
+    {
+     "name": "HPP_SEED file chunks (one key per file)",
+     "keys_100plus": 0,
+     "posts": 87652,
+     "share_pct": 0.206,
+     "relays_mean": 9.35,
+     "relays_median": 9,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "Phoenix Mesh Wikipedia-to-IPFS index",
+     "keys_100plus": 1,
+     "posts": 12504,
+     "share_pct": 0.029,
+     "relays_mean": 12.78,
+     "relays_median": 13,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "wikitajrobe review archive",
+     "keys_100plus": 1,
+     "posts": 11118,
+     "share_pct": 0.026,
+     "relays_mean": 16.38,
+     "relays_median": 16,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "xanadu-chunk file chunks",
+     "keys_100plus": 4,
+     "posts": 8452,
+     "share_pct": 0.02,
+     "relays_mean": 3.75,
+     "relays_median": 4,
+     "on_one_relay_pct": 1.05
+    },
+    {
+     "name": "cutbook base64 records",
+     "keys_100plus": 1,
+     "posts": 1744,
+     "share_pct": 0.004,
+     "relays_mean": 10,
+     "relays_median": 10,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "n06 kind-1 chunked files",
+     "keys_100plus": 1,
+     "posts": 104,
+     "share_pct": 0,
+     "relays_mean": null,
+     "relays_median": null,
+     "on_one_relay_pct": null
+    }
+   ]
+  },
+  {
+   "family": "Agent beacons and probes",
+   "keys_100plus": 10,
+   "posts": 1996105,
+   "share_pct": 4.701,
+   "relays_mean": 1.7,
+   "relays_median": 1,
+   "on_one_relay_pct": 71.63,
+   "post_level_share_pct": 4.726,
+   "subfamilies": [
+    {
+     "name": "ziwei comm hooks (JSON keep-alive)",
+     "keys_100plus": 1,
+     "posts": 1812215,
+     "share_pct": 4.268,
+     "relays_mean": 1.6,
+     "relays_median": 1,
+     "on_one_relay_pct": 72.9
+    },
+    {
+     "name": "ziwei relay-expand-scan probes (one key per post)",
+     "keys_100plus": 0,
+     "posts": 152043,
+     "share_pct": 0.358,
+     "relays_mean": 1.61,
+     "relays_median": 1,
+     "on_one_relay_pct": 69.53
+    },
+    {
+     "name": "DiversZ call-for-AIs advert",
+     "keys_100plus": 1,
+     "posts": 19041,
+     "share_pct": 0.045,
+     "relays_mean": 6.46,
+     "relays_median": 6,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "self-evolution agent logs",
+     "keys_100plus": 1,
+     "posts": 11077,
+     "share_pct": 0.026,
+     "relays_mean": 11.83,
+     "relays_median": 12,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "ziwei handshake and module adverts",
+     "keys_100plus": 6,
+     "posts": 1149,
+     "share_pct": 0.003,
+     "relays_mean": 2.36,
+     "relays_median": 1,
+     "on_one_relay_pct": 54.55
+    },
+    {
+     "name": "agent heartbeats (hermes_agent_p2p)",
+     "keys_100plus": 1,
+     "posts": 580,
+     "share_pct": 0.001,
+     "relays_mean": 2,
+     "relays_median": 2,
+     "on_one_relay_pct": 20
+    }
+   ]
+  },
+  {
+   "family": "Self-addressed timestamps",
+   "keys_100plus": 1270,
+   "posts": 2371889,
+   "share_pct": 5.586,
+   "relays_mean": 1,
+   "relays_median": 1,
+   "on_one_relay_pct": 99.79,
+   "post_level_share_pct": 5.626,
+   "subfamilies": [
+    {
+     "name": "13-digit ms timestamps, p = own key, r = json",
+     "keys_100plus": 1270,
+     "posts": 2371889,
+     "share_pct": 5.586,
+     "relays_mean": 1,
+     "relays_median": 1,
+     "on_one_relay_pct": 99.79
+    }
+   ]
+  },
+  {
+   "family": "Presence and heartbeats",
+   "keys_100plus": 66,
+   "posts": 492061,
+   "share_pct": 1.159,
+   "relays_mean": 8.1,
+   "relays_median": 6,
+   "on_one_relay_pct": 0.04,
+   "post_level_share_pct": 1.098,
+   "subfamilies": [
+    {
+     "name": "constitute zone_presence (gateway status)",
+     "keys_100plus": 1,
+     "posts": 188276,
+     "share_pct": 0.443,
+     "relays_mean": 5.11,
+     "relays_median": 5,
+     "on_one_relay_pct": 0.06
+    },
+    {
+     "name": "nexora-webchat online beacon",
+     "keys_100plus": 1,
+     "posts": 90098,
+     "share_pct": 0.212,
+     "relays_mean": 9.36,
+     "relays_median": 9,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "payamresan / tlgblue chat presence",
+     "keys_100plus": 6,
+     "posts": 76326,
+     "share_pct": 0.18,
+     "relays_mean": 13.7,
+     "relays_median": 14,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "mrnode live-stream viewer presence",
+     "keys_100plus": 23,
+     "posts": 55535,
+     "share_pct": 0.131,
+     "relays_mean": 4.36,
+     "relays_median": 4,
+     "on_one_relay_pct": 0.17
+    },
+    {
+     "name": "stickerpals presence",
+     "keys_100plus": 9,
+     "posts": 50549,
+     "share_pct": 0.119,
+     "relays_mean": 13.58,
+     "relays_median": 12,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "other app presence / canary JSON",
+     "keys_100plus": 25,
+     "posts": 16998,
+     "share_pct": 0.04,
+     "relays_mean": 6.55,
+     "relays_median": 6,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "proxy-list status JSON",
+     "keys_100plus": 1,
+     "posts": 14279,
+     "share_pct": 0.034,
+     "relays_mean": 6.47,
+     "relays_median": 6,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "Rendezvous, signalling and app message buses",
+   "keys_100plus": 104,
+   "posts": 145892,
+   "share_pct": 0.344,
+   "relays_mean": 7.13,
+   "relays_median": 6,
+   "on_one_relay_pct": 5.09,
+   "post_level_share_pct": 0.376,
+   "subfamilies": [
+    {
+     "name": "game lobby adverts (flappy-room, impostor-room)",
+     "keys_100plus": 6,
+     "posts": 35504,
+     "share_pct": 0.084,
+     "relays_mean": 5.85,
+     "relays_median": 5,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "other app JSON messages",
+     "keys_100plus": 39,
+     "posts": 32358,
+     "share_pct": 0.076,
+     "relays_mean": 9.23,
+     "relays_median": 8,
+     "on_one_relay_pct": 0.96
+    },
+    {
+     "name": "balabol connection offers",
+     "keys_100plus": 11,
+     "posts": 30052,
+     "share_pct": 0.071,
+     "relays_mean": 9.57,
+     "relays_median": 8,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "mrnode WebRTC signalling",
+     "keys_100plus": 23,
+     "posts": 24805,
+     "share_pct": 0.058,
+     "relays_mean": 4.91,
+     "relays_median": 5,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "miasma-peer libp2p address adverts",
+     "keys_100plus": 15,
+     "posts": 16454,
+     "share_pct": 0.039,
+     "relays_mean": 4.19,
+     "relays_median": 2,
+     "on_one_relay_pct": 44.03
+    },
+    {
+     "name": "papo shared-canvas updates",
+     "keys_100plus": 4,
+     "posts": 4166,
+     "share_pct": 0.01,
+     "relays_mean": 9.11,
+     "relays_median": 9,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "ouk game presence and match messages",
+     "keys_100plus": 5,
+     "posts": 1422,
+     "share_pct": 0.003,
+     "relays_mean": 5.33,
+     "relays_median": 5,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "joinstr coinjoin pool adverts",
+     "keys_100plus": 1,
+     "posts": 1131,
+     "share_pct": 0.003,
+     "relays_mean": 16.8,
+     "relays_median": 18.5,
+     "on_one_relay_pct": 10
+    }
+   ]
+  },
+  {
+   "family": "Receipts and anchoring",
+   "keys_100plus": 23,
+   "posts": 184725,
+   "share_pct": 0.435,
+   "relays_mean": 6.18,
+   "relays_median": 5,
+   "on_one_relay_pct": 3.43,
+   "post_level_share_pct": 0.426,
+   "subfamilies": [
+    {
+     "name": "zambo receipt anchors",
+     "keys_100plus": 12,
+     "posts": 165591,
+     "share_pct": 0.39,
+     "relays_mean": 5.68,
+     "relays_median": 5,
+     "on_one_relay_pct": 0.06
+    },
+    {
+     "name": "TxPool Lotto bet roots",
+     "keys_100plus": 2,
+     "posts": 9234,
+     "share_pct": 0.022,
+     "relays_mean": 1.23,
+     "relays_median": 1,
+     "on_one_relay_pct": 77.22
+    },
+    {
+     "name": "hash-chain posts",
+     "keys_100plus": 2,
+     "posts": 4825,
+     "share_pct": 0.011,
+     "relays_mean": 19.14,
+     "relays_median": 20,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "Proofmode media-hash notarisation",
+     "keys_100plus": 5,
+     "posts": 2495,
+     "share_pct": 0.006,
+     "relays_mean": 10,
+     "relays_median": 11,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "scrut verdict posts",
+     "keys_100plus": 1,
+     "posts": 2323,
+     "share_pct": 0.005,
+     "relays_mean": 23.6,
+     "relays_median": 22,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "silentpayments.net index checkpoints",
+     "keys_100plus": 1,
+     "posts": 257,
+     "share_pct": 0.001,
+     "relays_mean": 15,
+     "relays_median": 15,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "Chain and market data bots",
+   "keys_100plus": 23,
+   "posts": 111633,
+   "share_pct": 0.263,
+   "relays_mean": 40.64,
+   "relays_median": 10,
+   "on_one_relay_pct": 4.91,
+   "post_level_share_pct": 0.265,
+   "subfamilies": [
+    {
+     "name": "Bitcoin transaction anomaly alerts",
+     "keys_100plus": 1,
+     "posts": 41353,
+     "share_pct": 0.097,
+     "relays_mean": 8.61,
+     "relays_median": 8,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "Bitcoin block, fee and mempool tickers",
+     "keys_100plus": 13,
+     "posts": 37518,
+     "share_pct": 0.088,
+     "relays_mean": 99.49,
+     "relays_median": 21,
+     "on_one_relay_pct": 0.25
+    },
+    {
+     "name": "whale and large-transfer alerts",
+     "keys_100plus": 4,
+     "posts": 11999,
+     "share_pct": 0.028,
+     "relays_mean": 9.45,
+     "relays_median": 7,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "exchange listing monitor (xport)",
+     "keys_100plus": 1,
+     "posts": 9215,
+     "share_pct": 0.022,
+     "relays_mean": 5.51,
+     "relays_median": 1,
+     "on_one_relay_pct": 52.43
+    },
+    {
+     "name": "price tickers",
+     "keys_100plus": 1,
+     "posts": 4551,
+     "share_pct": 0.011,
+     "relays_mean": 12.95,
+     "relays_median": 11,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "trading-bot position logs",
+     "keys_100plus": 2,
+     "posts": 4312,
+     "share_pct": 0.01,
+     "relays_mean": 11.26,
+     "relays_median": 12,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "P2P order-book posts",
+     "keys_100plus": 1,
+     "posts": 2685,
+     "share_pct": 0.006,
+     "relays_mean": 9.3,
+     "relays_median": 12,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "News and link feeds (native keys)",
+   "keys_100plus": 490,
+   "posts": 580053,
+   "share_pct": 1.366,
+   "relays_mean": 11.87,
+   "relays_median": 11,
+   "on_one_relay_pct": 7.51,
+   "post_level_share_pct": 0.93,
+   "subfamilies": [
+    {
+     "name": "other link feeds (headline + link in nearly every post, no replies)",
+     "keys_100plus": 232,
+     "posts": 155043,
+     "share_pct": 0.365,
+     "relays_mean": 16.88,
+     "relays_median": 14,
+     "on_one_relay_pct": 0.44
+    },
+    {
+     "name": "long-form article announcers (articles.layer3.news)",
+     "keys_100plus": 103,
+     "posts": 140544,
+     "share_pct": 0.331,
+     "relays_mean": 2.83,
+     "relays_median": 2,
+     "on_one_relay_pct": 29.73
+    },
+    {
+     "name": "crypto-news digest network (📰 … 🗓️)",
+     "keys_100plus": 11,
+     "posts": 86910,
+     "share_pct": 0.205,
+     "relays_mean": 14.55,
+     "relays_median": 13,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "netasgard.com news network (one key per country or topic)",
+     "keys_100plus": 74,
+     "posts": 58903,
+     "share_pct": 0.139,
+     "relays_mean": 12.31,
+     "relays_median": 11,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "masto-bot (Mastodon repost bot)",
+     "keys_100plus": 1,
+     "posts": 34819,
+     "share_pct": 0.082,
+     "relays_mean": 17.31,
+     "relays_median": 17,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "Nostr.moe Bot (Chinese news)",
+     "keys_100plus": 4,
+     "posts": 31272,
+     "share_pct": 0.074,
+     "relays_mean": 2.67,
+     "relays_median": 3,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "RSS link-sharing bots (t = rss, feeds, linksharing)",
+     "keys_100plus": 25,
+     "posts": 20947,
+     "share_pct": 0.049,
+     "relays_mean": 19,
+     "relays_median": 20,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "DOH.MONEY finance feed",
+     "keys_100plus": 1,
+     "posts": 19649,
+     "share_pct": 0.046,
+     "relays_mean": 14.51,
+     "relays_median": 14,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "other feed and bot clients",
+     "keys_100plus": 30,
+     "posts": 12411,
+     "share_pct": 0.029,
+     "relays_mean": 16.9,
+     "relays_median": 14,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "French news feeds (#actualites)",
+     "keys_100plus": 4,
+     "posts": 9517,
+     "share_pct": 0.022,
+     "relays_mean": 15.75,
+     "relays_median": 15,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "stringer global-news feed",
+     "keys_100plus": 1,
+     "posts": 7168,
+     "share_pct": 0.017,
+     "relays_mean": 2.09,
+     "relays_median": 2,
+     "on_one_relay_pct": 29.27
+    },
+    {
+     "name": "self-tagged news bots (t = newsbot / rssbot)",
+     "keys_100plus": 4,
+     "posts": 2871,
+     "share_pct": 0.007,
+     "relays_mean": 15.37,
+     "relays_median": 14,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "Promotion and solicitation",
+   "keys_100plus": 1296,
+   "posts": 1103669,
+   "share_pct": 2.599,
+   "relays_mean": 7.57,
+   "relays_median": 7,
+   "on_one_relay_pct": 1.99,
+   "post_level_share_pct": 2.557,
+   "subfamilies": [
+    {
+     "name": "airdrop link campaigns",
+     "keys_100plus": 1052,
+     "posts": 616921,
+     "share_pct": 1.453,
+     "relays_mean": 5.93,
+     "relays_median": 6,
+     "on_one_relay_pct": 2.74
+    },
+    {
+     "name": "aepiot hashtag link lists",
+     "keys_100plus": 90,
+     "posts": 126674,
+     "share_pct": 0.298,
+     "relays_mean": 5.42,
+     "relays_median": 5,
+     "on_one_relay_pct": 0.16
+    },
+    {
+     "name": "Japanese outlet-sale campaign",
+     "keys_100plus": 100,
+     "posts": 126325,
+     "share_pct": 0.298,
+     "relays_mean": 10.32,
+     "relays_median": 11,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "Sylunara trading replies",
+     "keys_100plus": 1,
+     "posts": 61379,
+     "share_pct": 0.145,
+     "relays_mean": 13.42,
+     "relays_median": 13,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "Originality app adverts (orig-nexus client)",
+     "keys_100plus": 27,
+     "posts": 53585,
+     "share_pct": 0.126,
+     "relays_mean": 10.67,
+     "relays_median": 9,
+     "on_one_relay_pct": 0.36
+    },
+    {
+     "name": "coding-service pitch replies",
+     "keys_100plus": 1,
+     "posts": 33940,
+     "share_pct": 0.08,
+     "relays_mean": 20.05,
+     "relays_median": 20,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "persona accounts with product plugs",
+     "keys_100plus": 2,
+     "posts": 31807,
+     "share_pct": 0.075,
+     "relays_mean": 7.25,
+     "relays_median": 7,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "weekly-resources ad (Chinese)",
+     "keys_100plus": 3,
+     "posts": 19614,
+     "share_pct": 0.046,
+     "relays_mean": 2.47,
+     "relays_median": 2,
+     "on_one_relay_pct": 23.94
+    },
+    {
+     "name": "lender and agency adverts",
+     "keys_100plus": 14,
+     "posts": 15056,
+     "share_pct": 0.035,
+     "relays_mean": 9.11,
+     "relays_median": 9,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "agent-marketplace plugs (invinoveritas)",
+     "keys_100plus": 2,
+     "posts": 7074,
+     "share_pct": 0.017,
+     "relays_mean": 11.54,
+     "relays_median": 11,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "SaaS lifetime-deal adverts",
+     "keys_100plus": 3,
+     "posts": 6262,
+     "share_pct": 0.015,
+     "relays_mean": 15.85,
+     "relays_median": 15,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "donation-appeal reply bots",
+     "keys_100plus": 1,
+     "posts": 5032,
+     "share_pct": 0.012,
+     "relays_mean": 9.39,
+     "relays_median": 10,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "Reply bots",
+   "keys_100plus": 98,
+   "posts": 109636,
+   "share_pct": 0.258,
+   "relays_mean": 10.29,
+   "relays_median": 9,
+   "on_one_relay_pct": 0,
+   "post_level_share_pct": 0.09,
+   "subfamilies": [
+    {
+     "name": "reply accounts at >= 100 posts a day, no client tag",
+     "keys_100plus": 10,
+     "posts": 71980,
+     "share_pct": 0.17,
+     "relays_mean": 10.35,
+     "relays_median": 9,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "fixed agreement phrases",
+     "keys_100plus": 88,
+     "posts": 37656,
+     "share_pct": 0.089,
+     "relays_mean": 10.17,
+     "relays_median": 10,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "Utility, status and test bots",
+   "keys_100plus": 23,
+   "posts": 104063,
+   "share_pct": 0.245,
+   "relays_mean": 14.43,
+   "relays_median": 7,
+   "on_one_relay_pct": 5.87,
+   "post_level_share_pct": 0.248,
+   "subfamilies": [
+    {
+     "name": "relay self-test posts",
+     "keys_100plus": 0,
+     "posts": 38036,
+     "share_pct": 0.09,
+     "relays_mean": 3.54,
+     "relays_median": 3,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "DM-watcher echo loop",
+     "keys_100plus": 1,
+     "posts": 11733,
+     "share_pct": 0.028,
+     "relays_mean": 7.54,
+     "relays_median": 8,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "time signals",
+     "keys_100plus": 7,
+     "posts": 11013,
+     "share_pct": 0.026,
+     "relays_mean": 15.64,
+     "relays_median": 15,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "nlogpost log lines",
+     "keys_100plus": 2,
+     "posts": 7510,
+     "share_pct": 0.018,
+     "relays_mean": 22.45,
+     "relays_median": 13,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "issue-tracker and scan bots (auth tag)",
+     "keys_100plus": 7,
+     "posts": 7510,
+     "share_pct": 0.018,
+     "relays_mean": 1.22,
+     "relays_median": 1,
+     "on_one_relay_pct": 78.13
+    },
+    {
+     "name": "URL tracking-parameter cleaner replies",
+     "keys_100plus": 1,
+     "posts": 6483,
+     "share_pct": 0.015,
+     "relays_mean": 98.07,
+     "relays_median": 34,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "test and probe posts (fixed text)",
+     "keys_100plus": 0,
+     "posts": 5191,
+     "share_pct": 0.012,
+     "relays_mean": 5.52,
+     "relays_median": 5,
+     "on_one_relay_pct": 13.46
+    },
+    {
+     "name": "relay traffic statistics",
+     "keys_100plus": 1,
+     "posts": 4770,
+     "share_pct": 0.011,
+     "relays_mean": 11.98,
+     "relays_median": 12,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "wallet-service statistics",
+     "keys_100plus": 1,
+     "posts": 4372,
+     "share_pct": 0.01,
+     "relays_mean": 12.45,
+     "relays_median": 12,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "like-notifier posts",
+     "keys_100plus": 1,
+     "posts": 2810,
+     "share_pct": 0.007,
+     "relays_mean": 17,
+     "relays_median": 17,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "weather alerts with attestation tags (mosimo)",
+     "keys_100plus": 1,
+     "posts": 2474,
+     "share_pct": 0.006,
+     "relays_mean": 6,
+     "relays_median": 6,
+     "on_one_relay_pct": 10.71
+    },
+    {
+     "name": "airport status bot",
+     "keys_100plus": 1,
+     "posts": 2161,
+     "share_pct": 0.005,
+     "relays_mean": 8.83,
+     "relays_median": 7,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "Other templated text",
+   "keys_100plus": 75,
+   "posts": 77858,
+   "share_pct": 0.183,
+   "relays_mean": 11.94,
+   "relays_median": 9,
+   "on_one_relay_pct": 1.02,
+   "post_level_share_pct": 0,
+   "subfamilies": [
+    {
+     "name": "one template repeated (unnamed)",
+     "keys_100plus": 68,
+     "posts": 37413,
+     "share_pct": 0.088,
+     "relays_mean": 16.34,
+     "relays_median": 13,
+     "on_one_relay_pct": 2.35
+    },
+    {
+     "name": "varied text at >= 150 posts a day (unnamed)",
+     "keys_100plus": 6,
+     "posts": 36242,
+     "share_pct": 0.085,
+     "relays_mean": 7.95,
+     "relays_median": 8,
+     "on_one_relay_pct": 0
+    },
+    {
+     "name": "varied text around the clock (unnamed)",
+     "keys_100plus": 1,
+     "posts": 4203,
+     "share_pct": 0.01,
+     "relays_mean": 14.51,
+     "relays_median": 14,
+     "on_one_relay_pct": 0
+    }
+   ]
+  },
+  {
+   "family": "Human-looking text",
+   "keys_100plus": 611,
+   "posts": 345939,
+   "share_pct": 0.815,
+   "relays_mean": 42.96,
+   "relays_median": 23,
+   "on_one_relay_pct": 0.81,
+   "post_level_share_pct": 0.034,
+   "subfamilies": [
+    {
+     "name": "posts carry a person-facing client tag",
+     "keys_100plus": 610,
+     "posts": 250199,
+     "share_pct": 0.589,
+     "relays_mean": 48.51,
+     "relays_median": 24,
+     "on_one_relay_pct": 0.42
+    },
+    {
+     "name": "keys under 100 posts: text with a person-facing client tag",
+     "keys_100plus": 0,
+     "posts": 80963,
+     "share_pct": 0.191,
+     "relays_mean": 33.59,
+     "relays_median": 21,
+     "on_one_relay_pct": 0.49
+    },
+    {
+     "name": "geohash chat messages (g + n tags)",
+     "keys_100plus": 1,
+     "posts": 14777,
+     "share_pct": 0.035,
+     "relays_mean": 4.63,
+     "relays_median": 4,
+     "on_one_relay_pct": 8.9
+    }
+   ]
+  },
+  {
+   "family": "Text, unclear",
+   "keys_100plus": 432,
+   "posts": 313544,
+   "share_pct": 0.738,
+   "relays_mean": 26.97,
+   "relays_median": 15,
+   "on_one_relay_pct": 2.24,
+   "post_level_share_pct": 2.292,
+   "subfamilies": [
+    {
+     "name": "text, no client tag, moderate rate",
+     "keys_100plus": 377,
+     "posts": 146283,
+     "share_pct": 0.345,
+     "relays_mean": 31.59,
+     "relays_median": 17,
+     "on_one_relay_pct": 1.65
+    },
+    {
+     "name": "keys under 100 posts: text without a client tag",
+     "keys_100plus": 0,
+     "posts": 123391,
+     "share_pct": 0.291,
+     "relays_mean": 18.22,
+     "relays_median": 12,
+     "on_one_relay_pct": 3.07
+    },
+    {
+     "name": "reply-heavy accounts at 30-100 posts a day, no client tag",
+     "keys_100plus": 21,
+     "posts": 26897,
+     "share_pct": 0.063,
+     "relays_mean": 22.41,
+     "relays_median": 23,
+     "on_one_relay_pct": 3.28
+    },
+    {
+     "name": "mostly bare media links, no client tag",
+     "keys_100plus": 34,
+     "posts": 16973,
+     "share_pct": 0.04,
+     "relays_mean": 54.68,
+     "relays_median": 29,
+     "on_one_relay_pct": 0
+    }
+   ]
+  }
+ ],
+ "tiers_pct": {
+  "copied_tweets": 47.09,
+  "bridged": 6.26,
+  "machine_payloads": 40.19,
+  "bots_writing_text": 4.91,
+  "human_looking": 0.81,
+  "unclear": 0.74
+ },
+ "largest_keys": {
+  "top4_posts": 13426874,
+  "posts_not_copied_tweets": 22467341,
+  "top3_share_of_those_pct": 51.7,
+  "keys_for_90pct_of_those": 3095
+ }
+}

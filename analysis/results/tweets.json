@@ -1,0 +1,322 @@
+{
+ "sample": {
+  "fresh_posts": 424443,
+  "copied_tweets": 200063,
+  "share_of_fresh_pct": 47.14,
+  "copied_tweets_among_old_posts": 0,
+  "old_posts": 766309,
+  "producer": {
+   "client_one_pct": 100,
+   "source_x_scraper_pct": 100,
+   "t_twitter_pct": 100,
+   "tag_orders": 9,
+   "list_tag_pct": 99.24,
+   "card_preview_pct": 17.79,
+   "imeta_pct": 61.15,
+   "thumb_pct": 12.41,
+   "url_handle_id_and_time_disagree": 0,
+   "score_formula_max_error": 4.9999707130155e-7,
+   "first_relay_origin_pct": 99.801,
+   "first_relay_second_pct": 0.199
+  },
+  "keys": {
+   "keys": 155453,
+   "handles": 155453,
+   "key_handle_conflicts": 0,
+   "copy_keys_with_other_posts": 0,
+   "notes_with_e_p_or_q_tag": 0
+  },
+  "tweet_types": {
+   "starts_with_rt": 3,
+   "reply_pct": 0.84,
+   "empty_text_pct": 2.39,
+   "photo_or_video_pct": 43.5,
+   "video_pct": 12.41,
+   "link_card_pct": 17.79,
+   "text_only_pct": 38.85
+  },
+  "scripts_pct": {
+   "Latin": 57.87,
+   "Japanese": 29.41,
+   "Arabic": 3.54,
+   "no letters": 3.11,
+   "Thai": 1.73,
+   "Korean": 1.36,
+   "Chinese": 0.99,
+   "Devanagari": 0.72,
+   "Cyrillic": 0.52
+  },
+  "lists": {
+   "lists": 14360,
+   "notes_by_list_creation_pct": {
+    "2025": 2.98,
+    "2026": 0.63,
+    "2016-2024": 40.79,
+    "2025-01-22": 15.02,
+    "2025-01-23": 20.73,
+    "before 2016": 19.09
+   }
+  },
+  "live_notes": {
+   "notes": 185815,
+   "views": {
+    "p10": 3,
+    "p50": 47,
+    "p90": 949,
+    "p99": 10938
+   },
+   "under_10_views_pct": 22.22,
+   "zero_likes_pct": 57.83,
+   "zero_retweets_pct": 82.63,
+   "list_path_delay_s": {
+    "p10": 297,
+    "p50": 1672,
+    "p90": 3462,
+    "p99": 8543
+   },
+   "within_1h_pct": 92.72
+  },
+  "relays": {
+   "relays_per_copy_mean": 1.668,
+   "on_one_relay_pct": 33.25,
+   "copies_with_deliveries_in_scan": 200063,
+   "on_origin_pct": 99.97,
+   "on_second_pct": 66.79,
+   "copies_on_a_third_host": 5,
+   "second_follows_origin_ms": 1411,
+   "within_10s_pct": 95.22,
+   "copies_share_of_origin_deliveries_pct": 99.79,
+   "copies_share_of_second_deliveries_pct": 47.78,
+   "other_fresh_posts_on_origin_pct": 0.19,
+   "other_fresh_posts_on_second_pct": 65.09
+  },
+  "other_routes_from_x": {
+   "fresh": {
+    "A other mirror bot (proxy tag points at X)": 26,
+    "B Fediverse service that mirrors X accounts": 37,
+    "E bridged post linking to X": 291,
+    "F ordinary key linking to X": 41,
+    "G bulk key linking to X": 57,
+    "H X media or t.co link only": 24,
+    "all": 476
+   },
+   "old": {
+    "A other mirror bot (proxy tag points at X)": 84,
+    "B Fediverse service that mirrors X accounts": 436,
+    "C nitter RSS feed": 14,
+    "D own-tweet import tool": 7,
+    "E bridged post linking to X": 2615,
+    "F ordinary key linking to X": 2716,
+    "G bulk key linking to X": 755,
+    "H X media or t.co link only": 1996,
+    "all": 8623
+   }
+  }
+ },
+ "census": {
+  "notes": 19987561,
+  "first_copy": "2026-11-01T19:07:27.033Z",
+  "key_prefixes": 3160633,
+  "handles": 3160634,
+  "no_list_notes": 155296,
+  "notes_per_key": {
+   "mean": 6.32,
+   "p50": 2,
+   "p90": 11,
+   "p99": 62,
+   "max": 11622,
+   "keys_with_one_note_pct": 39.35,
+   "keys_making_half_pct": 5.31
+  },
+  "lists": {
+   "lists": 17659,
+   "notes_per_list": {
+    "p10": 31,
+    "p50": 526,
+    "p90": 2121,
+    "max": 341524
+   },
+   "lists_making_half": 2329,
+   "by_creation": {
+    "2025": {
+     "lists": 529,
+     "notes": 597794
+    },
+    "2026": {
+     "lists": 437,
+     "notes": 125000
+    },
+    "2016-2024": {
+     "lists": 6908,
+     "notes": 8155414
+    },
+    "2025-01-22": {
+     "lists": 1633,
+     "notes": 3003924
+    },
+    "before 2016": {
+     "lists": 5620,
+     "notes": 3804072
+    },
+    "2025-01-23": {
+     "lists": 2532,
+     "notes": 4146061
+    }
+   }
+  },
+  "list_path_delay_from_2_nov": {
+   "notes": 18407816,
+   "p10_s": 293,
+   "p50_s": 1668,
+   "p90_s": 3459,
+   "p99_s": 8554,
+   "within_1h_pct": 92.8
+  },
+  "daily": [
+   {
+    "day": "2026-11-01",
+    "notes": 1424449,
+    "active_keys": 681051,
+    "new_keys": 681051
+   },
+   {
+    "day": "2026-11-02",
+    "notes": 518828,
+    "active_keys": 288551,
+    "new_keys": 203013
+   },
+   {
+    "day": "2026-11-03",
+    "notes": 340856,
+    "active_keys": 151211,
+    "new_keys": 79035
+   },
+   {
+    "day": "2026-11-04",
+    "notes": 302202,
+    "active_keys": 161576,
+    "new_keys": 89782
+   },
+   {
+    "day": "2026-11-05",
+    "notes": 352541,
+    "active_keys": 151274,
+    "new_keys": 60109
+   },
+   {
+    "day": "2026-11-06",
+    "notes": 377332,
+    "active_keys": 180856,
+    "new_keys": 81782
+   },
+   {
+    "day": "2026-11-07",
+    "notes": 576789,
+    "active_keys": 278300,
+    "new_keys": 125538
+   },
+   {
+    "day": "2026-11-08",
+    "notes": 761394,
+    "active_keys": 367941,
+    "new_keys": 161097
+   },
+   {
+    "day": "2026-11-09",
+    "notes": 928292,
+    "active_keys": 438718,
+    "new_keys": 169493
+   },
+   {
+    "day": "2026-11-10",
+    "notes": 1118155,
+    "active_keys": 513486,
+    "new_keys": 180541
+   },
+   {
+    "day": "2026-11-11",
+    "notes": 1278464,
+    "active_keys": 578778,
+    "new_keys": 185839
+   },
+   {
+    "day": "2026-11-12",
+    "notes": 1349371,
+    "active_keys": 617247,
+    "new_keys": 177155
+   },
+   {
+    "day": "2026-11-13",
+    "notes": 1503634,
+    "active_keys": 662686,
+    "new_keys": 174118
+   },
+   {
+    "day": "2026-11-14",
+    "notes": 24475,
+    "active_keys": 8545,
+    "new_keys": 1190
+   },
+   {
+    "day": "2026-11-15",
+    "notes": 12670,
+    "active_keys": 1257,
+    "new_keys": 12
+   },
+   {
+    "day": "2026-11-16",
+    "notes": 346364,
+    "active_keys": 185046,
+    "new_keys": 37898
+   },
+   {
+    "day": "2026-11-17",
+    "notes": 1165107,
+    "active_keys": 534578,
+    "new_keys": 120649
+   },
+   {
+    "day": "2026-11-18",
+    "notes": 1078097,
+    "active_keys": 512791,
+    "new_keys": 106076
+   },
+   {
+    "day": "2026-11-19",
+    "notes": 1158147,
+    "active_keys": 534188,
+    "new_keys": 97741
+   },
+   {
+    "day": "2026-11-20",
+    "notes": 811019,
+    "active_keys": 398470,
+    "new_keys": 68747
+   },
+   {
+    "day": "2026-11-21",
+    "notes": 1175321,
+    "active_keys": 559452,
+    "new_keys": 109143
+   },
+   {
+    "day": "2026-11-22",
+    "notes": 1158055,
+    "active_keys": 544272,
+    "new_keys": 96321
+   },
+   {
+    "day": "2026-11-23",
+    "notes": 1114184,
+    "active_keys": 520892,
+    "new_keys": 77024
+   },
+   {
+    "day": "2026-11-24",
+    "notes": 1111815,
+    "active_keys": 518874,
+    "new_keys": 77279
+   }
+  ]
+ }
+}

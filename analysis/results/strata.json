@@ -1,0 +1,220 @@
+{
+ "all fresh posts": {
+  "posts": 424443,
+  "share_of_fresh": "100.0",
+  "from_keys_with_a_relay_list": "23.2",
+  "posts_per_day_estimate": 1298239,
+  "keys_estimate": 3498917,
+  "mean": "4.87",
+  "median": 2,
+  "networks_mean": "2.82",
+  "single_relay": "26.4",
+  "top_relay": "nostr.dler.com",
+  "top_relay_share": "65.9",
+  "relays_over_5_6": 21,
+  "left_top30_relays": "17.6",
+  "left_top10_networks": "13.9",
+  "repeat_deliveries": "79.5",
+  "exact": {
+   "posts": 42460787,
+   "keys": 3511908,
+   "deliveries": 206011128,
+   "mean": "4.85"
+  },
+  "copies_by_network": [
+   [
+    "CLOUDFLARENET",
+    "40.2"
+   ],
+   [
+    "HINET",
+    "13.9"
+   ],
+   [
+    "DIGITALOCEAN-ASN",
+    "12.4"
+   ],
+   [
+    "HETZNER-AS",
+    "6.8"
+   ],
+   [
+    "GigaNet-HU",
+    "6.1"
+   ]
+  ],
+  "cap": {
+   "5": {
+    "random": "15.7",
+    "spread": "16.6"
+   },
+   "10": {
+    "random": "17.5",
+    "spread": "17.5"
+   },
+   "20": {
+    "random": "17.6",
+    "spread": "17.6"
+   },
+   "none": {
+    "random": "17.6",
+    "spread": "17.6"
+   }
+  },
+  "merged": {
+   "relay_id": {
+    "mean": "4.87",
+    "median": 2,
+    "left_top30": "17.6"
+   },
+   "hostname": {
+    "mean": "4.76",
+    "median": 2,
+    "left_top30": "17.2"
+   },
+   "server": {
+    "mean": "4.22",
+    "median": 2,
+    "left_top30": "14.0"
+   }
+  }
+ },
+ "text, ordinary keys": {
+  "posts": 14881,
+  "share_of_fresh": "3.5",
+  "from_keys_with_a_relay_list": "21.9",
+  "posts_per_day_estimate": 45516,
+  "keys_estimate": 253601,
+  "mean": "16.50",
+  "median": 7,
+  "networks_mean": "6.08",
+  "single_relay": "9.7",
+  "top_relay": "nostr.dler.com",
+  "top_relay_share": "75.5",
+  "relays_over_5_6": 40,
+  "left_top30_relays": "59.9",
+  "left_top10_networks": "50.2",
+  "repeat_deliveries": "93.9",
+  "cap": {
+   "5": {
+    "random": "49.2",
+    "spread": "53.5"
+   },
+   "10": {
+    "random": "57.8",
+    "spread": "59.2"
+   },
+   "20": {
+    "random": "59.9",
+    "spread": "59.9"
+   },
+   "none": {
+    "random": "59.9",
+    "spread": "59.9"
+   }
+  }
+ },
+ "text, ordinary keys, not template-flagged": {
+  "posts": 6091,
+  "share_of_fresh": "1.4",
+  "from_keys_with_a_relay_list": "50.7",
+  "posts_per_day_estimate": 18630,
+  "keys_estimate": 46260,
+  "mean": "31.26",
+  "median": 16,
+  "networks_mean": "10.37",
+  "single_relay": "2.6",
+  "top_relay": "multiplexer.huszonegy.world",
+  "top_relay_share": "87.9",
+  "relays_over_5_6": 83,
+  "left_top30_relays": "86.2",
+  "left_top10_networks": "76.0",
+  "repeat_deliveries": "96.8",
+  "cap": {
+   "5": {
+    "random": "67.1",
+    "spread": "73.3"
+   },
+   "10": {
+    "random": "81.6",
+    "spread": "84.9"
+   },
+   "20": {
+    "random": "86.2",
+    "spread": "86.2"
+   },
+   "none": {
+    "random": "86.2",
+    "spread": "86.2"
+   }
+  }
+ },
+ "text, ordinary keys, with a relay list": {
+  "posts": 3256,
+  "share_of_fresh": "0.8",
+  "from_keys_with_a_relay_list": "100.0",
+  "posts_per_day_estimate": 9959,
+  "keys_estimate": 12032,
+  "mean": "48.43",
+  "median": 23,
+  "networks_mean": "14.55",
+  "single_relay": "0.5",
+  "top_relay": "multiplexer.huszonegy.world",
+  "top_relay_share": "94.0",
+  "relays_over_5_6": 259,
+  "left_top30_relays": "95.1",
+  "left_top10_networks": "89.0",
+  "repeat_deliveries": "97.9"
+ },
+ "text, ordinary keys, no relay list": {
+  "posts": 11625,
+  "share_of_fresh": "2.7",
+  "from_keys_with_a_relay_list": "0.0",
+  "posts_per_day_estimate": 35557,
+  "keys_estimate": 241568,
+  "mean": "7.56",
+  "median": 6,
+  "networks_mean": "3.71",
+  "single_relay": "12.3",
+  "top_relay": "nostr.dler.com",
+  "top_relay_share": "73.1",
+  "relays_over_5_6": 21,
+  "left_top30_relays": "34.8",
+  "left_top10_networks": "28.9",
+  "repeat_deliveries": "86.8"
+ },
+ "earlier tag-only definition": {
+  "posts": 20539,
+  "share_of_fresh": "4.8",
+  "from_keys_with_a_relay_list": "14.3",
+  "posts_per_day_estimate": 62822,
+  "keys_estimate": 283430,
+  "mean": "11.33",
+  "median": 6,
+  "networks_mean": "4.57",
+  "single_relay": "28.4",
+  "top_relay": "nostr.dler.com",
+  "top_relay_share": "59.5",
+  "relays_over_5_6": 39,
+  "left_top30_relays": "43.1",
+  "left_top10_networks": "39.5",
+  "repeat_deliveries": "91.2",
+  "merged": {
+   "relay_id": {
+    "mean": "11.33",
+    "median": 6,
+    "left_top30": "43.1"
+   },
+   "hostname": {
+    "mean": "10.76",
+    "median": 6,
+    "left_top30": "40.2"
+   },
+   "server": {
+    "mean": "9.52",
+    "median": 5,
+    "left_top30": "37.6"
+   }
+  }
+ }
+}

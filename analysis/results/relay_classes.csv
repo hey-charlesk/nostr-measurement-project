@@ -1,0 +1,1812 @@
+host,server,class,sampled_posts,copied_tweets,encoded,structured,bridged,text_bulk,text_ordinary,first_delivered
+nostr.dler.com,nostr.dler.com,"Aggregator, mirror or proxy",279671,133617,96104,9828,16506,12387,11229,718
+testr.nymble.world,testr.nymble.world,"Tweet-copy relay",200418,199995,0,0,0,153,270,199666
+multiplexer.huszonegy.world,multiplexer.huszonegy.world,"Aggregator, mirror or proxy",125747,2,82242,7678,11788,12922,11115,2978
+relay.ditto.pub,relay.ditto.pub,"Large general relay",114027,2,81984,25,11747,10968,9301,16002
+relay.mostr.pub,relay.ditto.pub,"Large general relay",114019,2,81984,25,11745,10967,9296,14163
+relay.dreamith.to,relay.dreamith.to,"Aggregator, mirror or proxy",92924,1,59325,4359,11025,10217,7997,512
+relay.primal.net,relay.primal.net,"Large general relay",87277,2,58535,7901,1014,10425,9400,44126
+espelho.girino.org,espelho.girino.org,"Aggregator, mirror or proxy",79983,1,54102,6193,729,9613,9345,6413
+relay.ohstr.com,relay.ohstr.com,"Aggregator, mirror or proxy",50711,0,33417,4857,3142,6115,3180,161
+relay.snort.social,relay.snort.social,"Large general relay",45608,1,31297,3321,1197,5339,4453,6508
+memlay.v0l.io,relay.snort.social,"Large general relay",45599,1,31291,3320,1197,5339,4451,11249
+nr.yay.so,nr.yay.so,"Aggregator, mirror or proxy",40752,0,27568,2847,3073,4040,3224,470
+chat-relay.zap-work.com,chat-relay.zap-work.com,"Machine-payload relay",35362,0,34606,265,1,194,296,526
+relay2.ngengine.org,relay2.ngengine.org,"Machine-payload relay",35010,0,34603,0,0,177,230,1639
+relay2.veganostr.com,relay2.veganostr.com,"Machine-payload relay",34942,0,34463,0,1,179,299,153
+relay.veganostr.com,relay2.veganostr.com,"Machine-payload relay",34602,0,34128,0,1,178,295,187
+no.str.cr,no.str.cr,"Machine-payload relay",34315,0,33464,4,1,318,528,16463
+relayone.geektank.ai,relayone.geektank.ai,"Machine-payload relay",33917,0,33564,0,0,102,251,186
+relay.artx.market,relay.artx.market,"Machine-payload relay",27673,0,26849,308,0,174,342,2732
+relay.carlos-cdb.top,relay.carlos-cdb.top,"Machine-payload relay",25396,0,25202,0,0,64,130,0
+soloco.nl,soloco.nl,"Aggregator, mirror or proxy",24792,0,20610,972,233,1568,1409,17
+relay.damus.io,relay.damus.io,"Large general relay",18356,0,12411,1292,21,2391,2241,9726
+wot.mwaters.net,wot.mwaters.net,"Personal, invite-only or web-of-trust relay",15828,0,12022,12,107,2231,1456,4404
+relay.lanacoin-eternity.com,relay.lanacoin-eternity.com,"Machine-payload relay",12537,0,12048,0,0,206,283,10223
+relay.manneken.brussels,relay.manneken.brussels,"Machine-payload relay",12432,0,12048,0,0,135,249,3306
+relay01.lnfi.network,relay01.lnfi.network,"Machine-payload relay",12142,0,0,12124,0,0,18,12092
+relay02.lnfi.network,relay02.lnfi.network,"Machine-payload relay",12108,0,0,12084,0,4,20,12068
+lnbits.sgn.space,lnbits.sgn.space,"Large general relay",11891,0,9002,472,97,1087,1233,11
+top.testrelay.top,top.testrelay.top,"Large general relay",11749,0,7898,958,54,1383,1456,7
+relay.satmaxt.xyz,relay.satmaxt.xyz,"Machine-payload relay",11135,0,10802,0,0,115,218,1094
+nostr.infero.net,nostr.infero.net,"Large general relay",9988,0,6104,934,16,1512,1422,222
+relay.nostr.net,relay.nostr.net,"Large general relay",9248,0,15,1464,974,4630,2165,706
+nostr.data.haus,nostr.data.haus,"Bridge relay",8425,0,0,299,6669,952,505,5944
+relay.momostr.pink,relay.momostr.pink,"Bridge relay",7941,0,0,0,7293,240,408,7308
+nos.lol,nos.lol,"Large general relay",7237,0,29,474,174,2807,3753,1791
+wot.codingarena.top,wot.codingarena.top,"Personal, invite-only or web-of-trust relay",6102,0,0,12,108,3349,2633,5
+nproxy.kristapsk.lv,nproxy.kristapsk.lv,"Aggregator, mirror or proxy",5925,0,10,1961,250,2287,1417,150
+relay.nostrfeed.com,relay.nostrfeed.com,"Large general relay",5866,0,1,1298,56,2696,1815,293
+nostr.quali.chat,nostr.quali.chat,"Machine-payload relay",5481,0,4838,218,0,150,275,223
+nostrelay.yeghro.com,nostrelay.yeghro.com,"Paid relay",5332,0,0,129,111,2498,2594,24
+relay.fountain.fm,relay.fountain.fm,"Large general relay",5306,0,1,363,17,3033,1892,9
+relay.poster.place,relay.poster.place,"Personal, invite-only or web-of-trust relay",5087,0,0,0,1958,1057,2072,981
+poster.place,poster.place,"Personal, invite-only or web-of-trust relay",5075,0,0,0,1955,1053,2067,1057
+relay.lana-eternity.com,relay.lana-eternity.com,"Machine-payload relay",5019,0,4750,0,0,116,153,1117
+nostr.me,nostr.me,"Large general relay",4687,0,23,467,62,1736,2399,24
+wot.makenomistakes.ca,wot.makenomistakes.ca,"Personal, invite-only or web-of-trust relay",4417,0,0,0,60,2013,2344,134
+nostr.oxtr.dev,nostr.oxtr.dev,"Small general relay",4024,1,14,340,19,2854,796,127
+nostr.0xtr.dev,nostr.oxtr.dev,"Small general relay",4014,1,14,340,19,2848,792,183
+offchain.pub,offchain.pub,"Small general relay",3975,0,112,602,74,1789,1398,825
+offchain.bostr.online,offchain.pub,"Aggregator, mirror or proxy",3963,0,112,601,72,1789,1389,48
+primus.nostr1.com,primus.nostr1.com,"Paid relay",3793,0,0,0,59,1202,2532,7
+bitcoiner.social,bitcoiner.social,"Small general relay",3185,0,57,348,114,1243,1423,143
+nostr.bitcoiner.social,bitcoiner.social,"Small general relay",3169,0,57,348,114,1230,1420,134
+nostrelites.org,nostrelites.org,"Personal, invite-only or web-of-trust relay",2805,0,0,12,70,1436,1287,160
+wot.sudocarlos.com,wot.sudocarlos.com,"Personal, invite-only or web-of-trust relay",2786,0,0,0,17,1004,1765,49
+nostr.mom,nostr.mom,"Small general relay",2748,0,14,241,39,940,1514,491
+nostr.azzamo.net,nostr.azzamo.net,"Small general relay",2662,0,1143,1,869,214,435,108
+wot.tamby.mjex.me,wot.tamby.mjex.me,"Personal, invite-only or web-of-trust relay",2228,0,0,9,66,1001,1152,57
+articles.layer3.news,articles.layer3.news,"Small general relay",2165,0,0,303,1,1253,608,1618
+nostr.21crypto.ch,nostr.21crypto.ch,"Bridge relay",1924,0,0,286,989,221,428,286
+relay.terlaos.com,relay.terlaos.com,"Personal, invite-only or web-of-trust relay",1881,0,0,0,1,619,1261,11
+x.kojira.io,x.kojira.io,"Small general relay",1802,0,0,21,151,934,696,71
+relay.nostr.wirednet.jp,relay.nostr.wirednet.jp,"Small general relay",1801,0,0,284,0,806,711,430
+nostr.bitcoinist.org,nostr.bitcoinist.org,"Personal, invite-only or web-of-trust relay",1792,1,3,0,176,1058,554,0
+nostr-pub.wellorder.net,nostr-pub.wellorder.net,"Small general relay",1785,0,2,560,95,601,527,146
+nostr-dev.wellorder.net,nostr-pub.wellorder.net,"Small general relay",1784,0,2,560,94,601,527,174
+relay.wellorder.net,nostr-pub.wellorder.net,"Small general relay",1784,0,2,560,95,601,526,145
+nostr-verified.wellorder.net,nostr-pub.wellorder.net,"Small general relay",1783,0,2,560,95,600,526,142
+yabu.me,yabu.me,"Small general relay",1775,0,0,21,147,938,669,327
+staging.yabu.me,yabu.me,"Small general relay",1770,0,0,21,147,938,664,334
+r.ydg.works,r.ydg.works,"Personal, invite-only or web-of-trust relay",1751,0,0,21,151,921,658,120
+nostriches.club,nostriches.club,"Small general relay",1637,0,0,1,695,366,575,23
+plebchain.club,nostriches.club,"Small general relay",1633,0,0,1,688,367,577,4
+nostr-check.me,nostriches.club,"Small general relay",1625,0,0,1,692,363,569,13
+nostrcheck.me,nostriches.club,"Small general relay",1619,0,0,1,684,368,566,5
+nostr.thebiglake.org,nostr.thebiglake.org,"Bridge relay",1606,0,0,205,913,178,310,333
+relay.satlantis.io,relay.satlantis.io,"Small general relay",1576,0,205,304,3,667,397,340
+relay.cyberguy.fyi,relay.cyberguy.fyi,"Bridge relay",1574,0,0,0,1037,252,285,5
+relay.angor.io,relay.angor.io,"Small general relay",1569,0,0,286,0,927,356,282
+relay.lexingtonbitcoin.org,relay.lexingtonbitcoin.org,"Personal, invite-only or web-of-trust relay",1538,0,0,0,1,457,1080,10
+relay.nostrops.com,relay.nostrops.com,"Bridge relay",1475,0,0,0,1091,188,196,130
+relay.nostriches.club,nostriches.club,"Small general relay",1431,0,0,0,568,329,534,28
+relay.nostr-check.me,nostriches.club,"Small general relay",1419,0,0,1,552,323,543,13
+relay.nostrverse.net,nostriches.club,"Small general relay",1375,0,0,1,538,319,517,15
+fanfares.nostr1.com,fanfares.nostr1.com,"Small general relay",1354,0,0,4,0,1000,350,161
+relay.npubhaus.com,relay.npubhaus.com,"Small general relay",1324,0,0,0,542,314,468,4
+relay.nostrcheck.me,relay.nostrcheck.me,"Small general relay",1308,0,0,1,514,316,477,1
+relay.plebchain.club,nostriches.club,"Small general relay",1307,0,0,1,524,320,462,5
+hasky.chat,hasky.chat,"Bridge relay",1296,0,0,0,934,149,213,3
+nostr.chaima.info,nostr.chaima.info,"Bridge relay",1241,0,0,161,659,171,250,140
+temp.iris.to,temp.iris.to,"Small general relay",1237,0,0,1,0,839,397,180
+relay.pornstr.net,relay.pornstr.net,"Bridge relay",1229,0,0,0,918,131,180,0
+vault.iris.to,vault.iris.to,"Small general relay",1218,0,0,0,0,847,371,105
+archive.purplerelay.com,archive.purplerelay.com,"Small general relay",1213,0,0,11,0,721,481,1
+nostr-01.yakihonne.com,nostr-01.yakihonne.com,"Small general relay",1187,0,0,4,13,433,737,106
+nostr-01.uid.ovh,nostr-01.uid.ovh,"Small general relay",1027,0,1,448,1,228,349,199
+nostr-02.uid.ovh,nostr-01.uid.ovh,"Small general relay",1026,0,1,448,1,228,348,151
+relay.nmail.li,nostr-01.uid.ovh,"Small general relay",1026,0,1,448,1,228,348,112
+relay.coinos.io,relay.coinos.io,"Small general relay",976,0,787,0,1,84,104,68
+relay.wisp.talk,relay.wisp.talk,"Bridge relay",957,0,0,0,488,119,350,15
+greenart7c3.feeds.relay.tools,greenart7c3.feeds.relay.tools,"Small general relay",891,0,0,223,1,270,397,225
+relay.deepmarks.org,relay.deepmarks.org,"Personal, invite-only or web-of-trust relay",887,0,0,0,362,102,423,1
+nostr.sathoarder.com,nostr.sathoarder.com,"Small general relay",876,0,0,304,0,186,386,291
+nostr.hifish.org,nostr.hifish.org,"Small general relay",864,0,2,324,0,199,339,306
+njump.me,njump.me,"Special-purpose relay (refuses kind 1)",840,3,93,124,42,221,357,2
+relay2.angor.io,relay2.angor.io,"Small general relay",830,0,0,318,0,165,347,289
+bucket.coracle.social,bucket.coracle.social,"Small general relay",829,0,0,305,1,166,357,314
+relay.sigit.io,relay.sigit.io,"Small general relay",808,0,0,291,0,180,337,277
+relay.nostr.com,relay.nostr.com,"Small general relay",800,0,0,1,2,339,458,146
+relay.getsafebox.app,relay.getsafebox.app,"Small general relay",798,0,0,325,0,147,326,299
+nostr.tac.lol,nostr.tac.lol,"Small general relay",791,0,0,291,0,166,334,271
+nostr-rs-relay.dev.fedibtc.com,nostr-rs-relay.dev.fedibtc.com,"Small general relay",785,0,0,280,0,176,329,261
+relay.pprgb.app,relay.pprgb.app,"Small general relay",775,0,589,0,0,81,105,8
+denimroad.feeds.relay.tools,denimroad.feeds.relay.tools,"Small general relay",774,0,0,229,0,232,313,294
+relay.gittr.space,relay.gittr.space,"Personal, invite-only or web-of-trust relay",772,0,0,247,0,225,300,287
+nostr.stakey.net,nostr.stakey.net,"Small general relay",768,0,97,215,0,131,325,230
+nostr.middling.mydns.jp,nostr.middling.mydns.jp,"Small general relay",767,0,0,288,0,161,318,244
+relay.degmods.com,relay.degmods.com,"Small general relay",764,0,0,297,0,152,315,270
+nostr-02.yakihonne.com,nostr-02.yakihonne.com,"Small general relay",761,0,0,0,10,244,507,131
+relay.guggero.org,relay.guggero.org,"Small general relay",756,0,0,260,0,158,338,249
+pipe.imwald.eu,pipe.imwald.eu,"Small general relay",748,0,0,0,17,212,519,6
+relay.notoshi.win,relay.notoshi.win,"Small general relay",734,0,0,301,0,173,260,300
+relay-rpi.edufeed.org,relay-rpi.edufeed.org,"Personal, invite-only or web-of-trust relay",733,0,0,317,0,109,307,294
+relay.btcforplebs.com,relay.btcforplebs.com,"Small general relay",727,0,0,202,0,206,319,213
+nostr.n7ekb.net,nostr.n7ekb.net,"Small general relay",715,0,0,287,0,142,286,269
+relay.mccormick.cx,relay.mccormick.cx,"Small general relay",714,0,0,245,0,158,311,223
+relay.ru.ac.th,relay.ru.ac.th,"Small general relay",712,0,0,264,0,176,272,243
+nostr.rtvslawenia.com,nostr.rtvslawenia.com,"Small general relay",711,0,0,279,0,159,273,227
+relay.nos.social,relay.nos.social,"Small general relay",700,0,1,0,15,275,409,97
+purplerelay.com,purplerelay.com,"Small general relay",691,0,0,7,0,398,286,32
+free.relayted.de,free.relayted.de,"Small general relay",683,0,0,300,0,99,284,277
+relay.shadowbip.com,relay.shadowbip.com,"Small general relay",683,0,0,217,0,178,288,217
+slick.mjex.me,slick.mjex.me,"Small general relay",683,0,0,242,0,141,300,102
+relay.nortis.tech,relay.nortis.tech,"Personal, invite-only or web-of-trust relay",682,0,0,0,187,197,298,20
+relay.laantungir.net,relay.laantungir.net,"Paid relay",679,0,0,207,0,154,318,189
+relay.nostrconnect.com,relay.nostrconnect.com,"Small general relay",676,0,0,206,0,178,292,121
+relay.nostriot.com,relay.nostrconnect.com,"Small general relay",676,0,0,206,0,178,292,57
+nostr.rblb.it,nostr.rblb.it,"Small general relay",655,0,0,190,0,182,283,191
+nostr.snowbla.de,nostr.snowbla.de,"Small general relay",652,0,0,277,0,127,248,250
+relayone.soundhsa.com,relayone.soundhsa.com,"Small general relay",651,0,0,283,0,108,260,265
+cs-relay.nostrdev.com,cs-relay.nostrdev.com,"Small general relay",649,0,0,297,1,122,229,244
+rdc.feeds.relay.tools,rdc.feeds.relay.tools,"Personal, invite-only or web-of-trust relay",648,0,0,0,7,192,449,1
+nostr.davenov.com,nostr.davenov.com,"Small general relay",640,0,0,233,0,152,255,106
+nostr.linky.fit,nostr.davenov.com,"Small general relay",639,0,0,233,0,152,254,126
+nostr.satoshi-mall.com,nostr.satoshi-mall.com,"Small general relay",632,0,0,241,0,150,241,195
+dm-test-strfry-discovery.samt.st,dm-test-strfry-discovery.samt.st,"Small general relay",631,0,0,300,0,153,178,247
+nostr.computingcache.com,nostr.computingcache.com,"Small general relay",630,0,0,206,0,147,277,208
+nr1.hakodate.city,nr1.hakodate.city,"Small general relay",627,0,0,219,0,174,234,221
+relay.kilombino.com,relay.kilombino.com,"Small general relay",625,0,0,134,0,208,283,149
+bridge.tagomago.me,bridge.tagomago.me,"Small general relay",620,0,0,228,0,152,240,227
+nostr-relay.xbytez.io,nostr-relay.xbytez.io,"Small general relay",615,0,0,229,0,144,242,153
+nostrcity-club.fly.dev,nostrcity-club.fly.dev,"Small general relay",603,0,0,223,0,139,241,220
+cdn.satellite.earth,cdn.satellite.earth,"Small general relay",601,0,0,265,0,128,208,219
+nostr.islandarea.net,nostr.islandarea.net,"Small general relay",600,0,0,232,0,142,226,233
+premium.primal.net,premium.primal.net,"Paid relay",594,0,0,0,0,101,493,29
+dm-test-nostr-rs-42-disabled.samt.st,dm-test-nostr-rs-42-disabled.samt.st,"Small general relay",583,0,0,237,0,149,197,240
+chat.boom.money,chat.boom.money,"Small general relay",581,0,0,214,0,153,214,216
+dm-test-strfry-generic.samt.st,dm-test-strfry-generic.samt.st,"Small general relay",578,0,0,220,0,156,202,221
+wheat.happytavern.co,wheat.happytavern.co,"Small general relay",576,0,0,0,11,96,469,9
+nostr.wecsats.io,nostr.wecsats.io,"Small general relay",567,0,0,228,0,154,185,229
+wheat.oslim.dev,wheat.happytavern.co,"Small general relay",565,0,0,0,12,93,460,9
+nostr.twinkle.lol,nostr.twinkle.lol,"Bridge relay",563,0,0,1,291,52,219,294
+relay.gulugulu.moe,relay.gulugulu.moe,"Small general relay",548,0,3,0,1,173,371,58
+damus.bostr.online,damus.bostr.online,"Aggregator, mirror or proxy",546,0,1,152,1,191,201,78
+dm-test-nostr-rs-42-enabled.samt.st,dm-test-nostr-rs-42-enabled.samt.st,"Small general relay",545,0,0,210,0,147,188,210
+poe.feeds.relay.tools,poe.feeds.relay.tools,"Small general relay",523,0,0,0,1,124,398,2
+relay.bitmacro.cloud,relay.bitmacro.cloud,"Small general relay",521,0,0,0,249,82,190,0
+nostr.0x7e.xyz,nostr.0x7e.xyz,"Small general relay",519,0,0,136,0,140,243,157
+laantungir.net,laantungir.net,"Paid relay",514,0,0,190,0,112,212,33
+relay.s-w.art,relay.s-w.art,"Small general relay",512,0,0,0,0,208,304,1
+relay.sharegap.net,relay.sharegap.net,"Small general relay",512,0,0,0,0,207,305,1
+ec1.f7z.io,ec1.f7z.io,"Small general relay",511,0,0,210,0,114,187,212
+relay.illuminodes.com,relay.illuminodes.com,"Small general relay",506,0,0,0,0,196,310,0
+bbw-nostr.xyz,bbw-nostr.xyz,"Small general relay",503,0,0,202,0,108,193,203
+relay.divine.video,relay.divine.video,"Small general relay",502,0,0,0,0,211,291,27
+nostr-relay.cbrx.io,nostr-relay.cbrx.io,"Small general relay",500,0,0,0,0,192,308,0
+newlay.relay.tools,newlay.relay.tools,"Personal, invite-only or web-of-trust relay",499,0,0,0,6,162,331,0
+nostr.nodesmap.com,nostr.nodesmap.com,"Small general relay",499,0,0,181,0,134,184,183
+relay.nostrhub.fr,relay.nostrhub.fr,"Small general relay",496,0,0,0,0,167,329,30
+relay.nostx.io,relay.nostx.io,"Small general relay",494,0,0,0,0,227,267,20
+relay.gasteazi.net,relay.gasteazi.net,"Small general relay",489,0,0,1,0,187,301,2
+relayrs.notoshi.win,relayrs.notoshi.win,"Small general relay",485,0,0,1,0,206,278,1
+nostr.malin.onl,nostr.malin.onl,"Small general relay",477,0,0,0,0,191,286,3
+relay.tapestry.ninja,relay.tapestry.ninja,"Small general relay",477,0,0,4,0,158,315,48
+relay.wavlake.com,relay.wavlake.com,"Small general relay",476,0,0,0,1,169,306,3
+21milionidinostr.duckdns.org,21milionidinostr.duckdns.org,"Small general relay",474,0,0,183,0,97,194,186
+noshole.feeds.relay.tools,noshole.feeds.relay.tools,"Personal, invite-only or web-of-trust relay",474,0,0,0,11,91,372,5
+relay-dev.gulugulu.moe,relay-dev.gulugulu.moe,"Small general relay",473,0,1,0,0,188,284,5
+relay.bostr.online,relay.bostr.online,"Personal, invite-only or web-of-trust relay",469,0,0,0,0,442,27,448
+syb.lol,syb.lol,"Small general relay",469,0,0,1,0,180,288,0
+relay1.plor.dev,relay1.plor.dev,"Small general relay",467,0,0,5,0,160,302,32
+nostr.easycryptosend.it,nostr.easycryptosend.it,"Small general relay",463,0,0,222,0,108,133,215
+nostr.red5d.dev,nostr.red5d.dev,"Small general relay",458,0,0,0,0,171,287,0
+relay.agora.social,relay.agora.social,"Small general relay",456,0,0,188,0,85,183,162
+relay.nostrmap.net,relay.nostrmap.net,"Small general relay",454,0,0,1,0,176,277,28
+relay.bnos.space,relay.bnos.space,"Small general relay",453,0,0,0,0,171,282,1
+strfry.bonsai.com,strfry.bonsai.com,"Small general relay",453,0,0,0,0,184,269,4
+relay.zone667.com,relay.zone667.com,"Small general relay",449,0,0,166,0,76,207,159
+nostr.alex71btc.com,nostr.alex71btc.com,"Small general relay",448,0,0,226,0,87,135,229
+nostr-spike-production.up.railway.app,nostr-spike-production.up.railway.app,"Small general relay",447,0,0,0,0,235,212,113
+relay.ngengine.org,relay.ngengine.org,"Small general relay",442,0,0,1,0,175,266,0
+relay.mappingbitcoin.com,relay.mappingbitcoin.com,"Small general relay",439,0,0,0,0,181,258,0
+relay.lanavault.space,relay.lanavault.space,"Small general relay",436,0,1,0,0,157,278,2
+nostr.eu.freedomrelay.dev,nostr.eu.freedomrelay.dev,"Small general relay",433,0,0,241,0,61,131,247
+relay.digitalhowl.ch,relay.digitalhowl.ch,"Small general relay",433,0,0,0,0,180,253,0
+nostr.overmind.lol,nostr.overmind.lol,"Small general relay",429,0,0,0,0,180,249,0
+relay-dev.satlantis.io,relay-dev.satlantis.io,"Small general relay",428,0,0,0,0,173,255,7
+relay.bitos.space,relay.bitos.space,"Small general relay",428,0,0,0,0,163,265,0
+relay.piazza.today,relay.piazza.today,"Small general relay",427,0,0,0,0,144,283,32
+relay.islandbitcoin.com,relay.islandbitcoin.com,"Small general relay",426,0,0,0,0,146,280,5
+relay.nostar.org,relay.nostar.org,"Small general relay",424,0,0,0,0,173,251,1
+nostr.spicyz.io,nostr.spicyz.io,"Small general relay",422,0,0,0,0,172,250,4
+relay.398ja.xyz,relay.398ja.xyz,"Small general relay",417,0,2,1,0,148,266,1
+nostr.satoshisfrens.win,nostr.satoshisfrens.win,"Small general relay",415,0,0,0,0,180,235,1
+relay.libernet.app,relay.libernet.app,"Small general relay",414,0,0,2,0,92,320,13
+nostrich.zonemix.tech,nostrich.zonemix.tech,"Small general relay",412,0,0,0,0,175,237,0
+relay.coinos.pro,relay.coinos.pro,"Small general relay",411,0,0,0,1,164,246,0
+relay.fundstr.me,relay.fundstr.me,"Small general relay",411,0,0,0,0,145,266,3
+relay.samt.st,relay.samt.st,"Small general relay",411,0,0,0,0,154,257,2
+relay.agentry.com,relay.agentry.com,"Small general relay",410,0,0,0,1,165,244,0
+relay.satsmarkt.club,relay.satsmarkt.club,"Small general relay",408,0,0,0,0,169,239,1
+relay.fiatdenier.com,relay.fiatdenier.com,"Small general relay",404,0,0,0,0,151,253,5
+relay.qstr.app,relay.qstr.app,"Small general relay",404,0,46,0,0,135,223,5
+nostr.88mph.life,nostr.88mph.life,"Small general relay",399,0,0,0,1,153,245,2
+spamspamspamspam.rest,spamspamspamspam.rest,"Small general relay",399,0,0,0,0,160,239,1
+194.195.222.47,194.195.222.47,"Small general relay",398,0,0,0,0,156,242,0
+linode.progserver.site,194.195.222.47,"Small general relay",398,0,0,0,0,156,242,8
+nostr.mineracks.com,nostr.mineracks.com,"Small general relay",398,0,0,0,0,127,271,0
+relay.conduit.market,relay.conduit.market,"Small general relay",398,0,0,4,0,152,242,19
+relay.keykeeper.world,relay.keykeeper.world,"Small general relay",397,0,0,0,0,181,216,1
+nostrelay.circum.space,nostrelay.circum.space,"Small general relay",396,0,0,5,0,62,329,35
+nostr.liberty.fans,nostr.liberty.fans,"Small general relay",394,0,0,0,0,112,282,4
+wm.feeds.relay.tools,wm.feeds.relay.tools,"Personal, invite-only or web-of-trust relay",393,0,0,0,7,98,288,0
+cloud.feeds.relay.tools,cloud.feeds.relay.tools,"Personal, invite-only or web-of-trust relay",392,0,0,0,11,96,285,0
+conduit-congee.fly.dev,conduit-congee.fly.dev,"Small general relay",389,0,0,4,0,149,236,12
+nostr-relay.zimage.com,nostr-relay.zimage.com,"Small general relay",385,0,0,1,0,150,234,0
+nostr.superfriends.online,nostr.superfriends.online,"Small general relay",384,0,0,0,0,84,300,9
+relay.nostr.dev.br,relay.nostr.dev.br,"Small general relay",384,0,0,1,0,152,231,0
+nostr-relay.corb.net,nostr-relay.corb.net,"Small general relay",383,0,0,0,0,145,238,0
+nostr.app.runonflux.io,nostr.app.runonflux.io,"Small general relay",383,0,0,0,0,138,245,0
+n.kojira.io,n.kojira.io,"Small general relay",381,0,0,198,0,88,95,207
+relay.beginningend.com,relay.beginningend.com,"Small general relay",381,0,0,0,1,138,242,0
+freelay.sovbit.host,freelay.sovbit.host,"Small general relay",376,0,0,0,0,51,325,30
+dragon-orange.exe.xyz,dragon-orange.exe.xyz,"Small general relay",375,0,0,0,0,166,209,23
+relay.paywithflash.com,relay.paywithflash.com,"Small general relay",370,0,0,0,0,156,214,0
+relay.nostrian-conquest.com,relay.nostrian-conquest.com,"Small general relay",369,0,0,0,0,136,233,1
+wot.utxo.one,wot.utxo.one,"Personal, invite-only or web-of-trust relay",369,0,0,0,0,107,262,45
+ephemeral.snowflare.cc,ephemeral.snowflare.cc,"Small general relay",366,0,0,0,0,169,197,1
+xn.hashstr.com,xn.hashstr.com,"Small general relay",365,0,0,0,0,166,199,1
+relay.lotek-distro.com,relay.lotek-distro.com,"Small general relay",361,0,0,0,0,169,192,1
+relay.nostrdam.com,relay.nostrdam.com,"Small general relay",361,0,0,0,0,143,218,0
+relay.bowlafterbowl.com,relay.bowlafterbowl.com,"Small general relay",358,0,0,0,0,128,230,1
+satsage.xyz,satsage.xyz,"Personal, invite-only or web-of-trust relay",353,0,0,0,0,137,216,4
+mihhdu.org,mihhdu.org,"Small general relay",351,0,0,0,0,67,284,2
+relay.hjkl.zip,relay.hjkl.zip,"Small general relay",351,0,0,0,0,154,197,1
+relay.budabit.club,relay.budabit.club,"Small general relay",350,0,0,210,0,65,75,211
+schnorr.me,schnorr.me,"Small general relay",350,0,0,0,0,75,275,12
+wot.nostr.net,wot.nostr.net,"Personal, invite-only or web-of-trust relay",350,0,0,0,0,127,223,8
+relay.earthly.city,relay.earthly.city,"Small general relay",345,0,0,0,0,135,210,1
+relay.i9.eti.br,relay.i9.eti.br,"Small general relay",345,0,0,0,0,156,189,1
+relay.paulstephenborile.com,relay.paulstephenborile.com,"Small general relay",345,0,0,0,0,135,210,6
+relay.sincensura.org,relay.sincensura.org,"Small general relay",345,0,0,0,0,134,211,1
+nostrrelay.taylorperron.com,nostrrelay.taylorperron.com,"Small general relay",342,0,0,1,0,130,211,31
+wot.shaving.kiwi,wot.shaving.kiwi,"Personal, invite-only or web-of-trust relay",342,0,0,0,0,155,187,38
+relay.hackshed.dev,relay.hackshed.dev,"Small general relay",341,0,0,0,0,148,193,0
+relay.nostr.blockhenge.com,relay.nostr.blockhenge.com,"Small general relay",341,0,0,0,0,119,222,0
+nostr.sovereignservices.xyz,nostr.sovereignservices.xyz,"Small general relay",339,0,0,0,0,153,186,0
+relay.kaleidoswap.com,relay.kaleidoswap.com,"Small general relay",339,0,0,0,0,125,214,1
+dev-relay.nostr.space,dev-relay.nostr.space,"Small general relay",338,0,0,227,0,56,55,190
+relays.land,relays.land,"Small general relay",337,0,0,0,0,122,215,0
+relay.t6x.host,relay.t6x.host,"Small general relay",335,0,0,0,0,116,219,2
+public.crostr.com,public.crostr.com,"Small general relay",334,0,0,0,0,87,247,2
+nostr.2h2o.io,nostr.2h2o.io,"Small general relay",333,0,0,0,0,145,188,5
+relay.grigic.org,relay.grigic.org,"Small general relay",333,0,0,0,0,152,181,2
+nostr.hetuniversum.nl,nostr.hetuniversum.nl,"Small general relay",331,0,0,0,0,153,178,0
+relay.mostro.network,relay.mostro.network,"Small general relay",331,0,0,0,0,123,208,6
+relay.underorion.se,relay.underorion.se,"Small general relay",330,0,0,0,0,120,210,5
+nostr.planix.org,nostr.planix.org,"Small general relay",328,0,0,0,0,146,182,0
+relay.routstr.com,relay.routstr.com,"Small general relay",324,0,0,0,0,120,204,2
+nostr.christiansass.de,nostr.christiansass.de,"Small general relay",323,0,0,0,0,130,193,0
+nostr.relay.hedwig.sh,nostr.relay.hedwig.sh,"Small general relay",321,0,0,0,0,144,177,0
+relay.lacrypta.ar,relay.lacrypta.ar,"Small general relay",321,0,0,83,0,101,137,83
+test.relays.nuts.cash,test.relays.nuts.cash,"Small general relay",321,0,0,1,0,134,186,0
+testnet.samt.st,testnet.samt.st,"Small general relay",320,0,0,0,0,142,178,0
+wot.nostr.party,wot.nostr.party,"Personal, invite-only or web-of-trust relay",320,0,0,0,0,112,208,37
+nostr.carroarmato0.be,nostr.carroarmato0.be,"Small general relay",316,0,0,0,1,104,211,29
+nostr.yutakobayashi.com,nostr.yutakobayashi.com,"Small general relay",316,0,0,0,0,135,181,1
+cordn.feeds.relay.tools,cordn.feeds.relay.tools,"Personal, invite-only or web-of-trust relay",315,0,0,0,0,50,265,23
+nostr.incomplete.io,nostr.incomplete.io,"Small general relay",315,0,0,0,0,133,182,0
+relay2.orangesync.tech,relay2.orangesync.tech,"Small general relay",315,0,0,0,0,111,204,0
+ec2.f7z.io,ec2.f7z.io,"Small general relay",313,0,0,1,0,132,180,0
+nostr.petrkr.net,nostr.petrkr.net,"Small general relay",311,0,0,0,0,113,198,1
+nostr.trepechov.com,nostr.trepechov.com,"Small general relay",311,0,0,0,0,136,175,0
+relay.solomonstr.com,relay.solomonstr.com,"Small general relay",311,0,0,1,0,128,182,0
+coolfeed.feeds.relay.tools,coolfeed.feeds.relay.tools,"Personal, invite-only or web-of-trust relay",309,0,0,0,0,43,266,0
+nostr.wine,nostr.wine,"Paid relay",307,0,0,0,0,59,248,6
+us.nostr.wine,nostr.wine,"Paid relay",307,0,0,0,0,59,248,4
+relay1.privkey.io,relay1.privkey.io,"Small general relay",305,0,0,0,0,113,192,5
+relay.satsapp.me,relay.satsapp.me,"Small general relay",304,0,0,0,0,124,180,0
+talon.quest,talon.quest,"Small general relay",303,0,0,0,0,141,162,0
+relay.decentralia.fr,relay.decentralia.fr,"Small general relay",301,0,0,0,0,55,246,0
+theforest.nostr1.com,theforest.nostr1.com,"Paid relay",301,0,0,0,0,32,269,39
+nostr.mad-social.net,nostr.mad-social.net,"Small general relay",300,0,0,0,0,125,175,0
+relay.caciquewellness.com,relay.caciquewellness.com,"Small general relay",298,0,0,1,0,126,171,1
+relay.novospes.com,relay.novospes.com,"Small general relay",295,0,0,0,0,135,160,1
+relay.directsponsor.net,relay.directsponsor.net,"Small general relay",293,0,1,0,0,125,167,1
+hotrightnow.nostr1.com,hotrightnow.nostr1.com,"Small general relay",291,0,0,0,0,46,245,8
+relay.masize.com,relay.masize.com,"Small general relay",289,0,0,0,0,121,168,0
+news-zh-node2.relay.stream,news-zh-node2.relay.stream,"Personal, invite-only or web-of-trust relay",287,0,0,0,0,282,5,218
+relay.stream,relay.stream,"Personal, invite-only or web-of-trust relay",287,0,0,0,0,282,5,69
+sec01.nostr1.com,sec01.nostr1.com,"Small general relay",287,0,0,1,9,107,170,0
+nostr.bitcoinx.gr,nostr.bitcoinx.gr,"Small general relay",285,0,0,0,0,125,160,2
+nostr.aphelion.network,nostr.aphelion.network,"Small general relay",282,0,0,0,0,111,171,2
+relay.gorrdy.cz,relay.gorrdy.cz,"Small general relay",282,0,0,1,0,107,174,0
+relay.loveisbitcoin.com,relay.loveisbitcoin.com,"Small general relay",282,0,0,0,0,113,169,1
+nostr.bond,nostr.bond,"Small general relay",275,0,0,0,0,54,221,0
+nostr.debate.report,nostr.debate.report,"Small general relay",274,0,0,1,0,109,164,2
+relay.edufeed.org,relay.edufeed.org,"Small general relay",273,0,0,0,0,31,242,0
+nostr.pro.aw,nostr.pro.aw,"Small general relay",270,0,0,0,0,151,119,79
+relay.mleku.dev,relay.mleku.dev,"Small general relay",267,0,0,0,0,100,167,3
+relay.orly.dev,relay.mleku.dev,"Small general relay",267,0,0,0,0,100,167,2
+relay.monostr.com,relay.monostr.com,"Small general relay",261,0,0,0,1,72,188,12
+nostr.zoracle.org,nostr.zoracle.org,"Small general relay",260,0,0,0,0,119,141,1
+relay1.xfire.to,relay1.xfire.to,"Small general relay",260,0,0,0,0,108,152,0
+wot.nostr.place,wot.nostr.place,"Personal, invite-only or web-of-trust relay",258,0,0,0,1,115,142,0
+relay.hazeem.xyz,relay.hazeem.xyz,"Small general relay",257,0,0,0,0,128,129,0
+nostr.synalysis.com,nostr.synalysis.com,"Personal, invite-only or web-of-trust relay",256,0,0,0,0,99,157,0
+relay.astrolabe.finance,relay.astrolabe.finance,"Small general relay",253,0,0,0,0,111,142,0
+strfry.moestr.online,strfry.moestr.online,"Small general relay",253,0,0,0,0,102,151,2
+relay.decentnewsroom.com,relay.decentnewsroom.com,"Small general relay",252,0,0,0,0,85,167,0
+bread.nostrsms.com,bread.nostrsms.com,"Small general relay",250,0,0,58,2,26,164,57
+nostr.overpay.com,nostr.overpay.com,"Small general relay",250,0,177,10,3,21,39,1
+wot.sebastix.social,wot.sebastix.social,"Personal, invite-only or web-of-trust relay",250,0,0,0,0,102,148,0
+dev.relay.stream,dev.relay.stream,"Machine-payload relay",248,0,0,241,0,0,7,241
+baunilha.ie.apps.lnvps.cloud,strfry.moestr.online,"Small general relay",246,0,0,0,0,102,144,1
+relay.nostr.place,relay.nostr.place,"Small general relay",244,0,0,0,0,49,195,0
+bendernostur.duckdns.org,bendernostur.duckdns.org,"Small general relay",243,0,0,0,0,110,133,1
+porchlight.social,porchlight.social,"Small general relay",241,0,0,0,0,103,138,0
+relay.flashapp.me,relay.flashapp.me,"Small general relay",238,0,0,103,0,52,83,102
+nexus.libernet.app,nexus.libernet.app,"Personal, invite-only or web-of-trust relay",235,0,0,2,0,61,172,4
+shotover.onesandzeros.nz,shotover.onesandzeros.nz,"Small general relay",235,0,0,0,0,92,143,0
+nostr.wild-vibes.ts.net,nostr.wild-vibes.ts.net,"Small general relay",232,0,0,118,0,41,73,98
+relay.mitosystem.net,relay.mitosystem.net,"Paid relay",231,0,0,0,0,79,152,7
+relay.bullishbounty.com,relay.bullishbounty.com,"Small general relay",230,0,0,0,0,88,142,1
+relay.mypathtofire.de,relay.mypathtofire.de,"Small general relay",229,0,0,0,0,57,172,1
+relay2.nostrasia.net,relay2.nostrasia.net,"Small general relay",225,0,0,0,0,91,134,1
+wot.yesnostr.net,wot.yesnostr.net,"Personal, invite-only or web-of-trust relay",223,0,0,0,0,67,156,0
+relay.duck1123.com,relay.duck1123.com,"Small general relay",218,0,0,0,0,89,129,0
+relay.nostr.black,relay.nostr.black,"Small general relay",218,0,0,0,0,96,122,4
+relay.favillakey.io,relay.favillakey.io,"Small general relay",216,0,0,0,0,78,138,1
+relay.wasabiwallet.io,relay.wasabiwallet.io,"Small general relay",215,0,0,0,0,81,134,2
+nexus-il.libernet.app,nexus-il.libernet.app,"Small general relay",213,0,0,2,0,70,141,0
+relay.chatbett.de,relay.chatbett.de,"Small general relay",213,0,0,0,0,98,115,0
+wot.brightbolt.xyz,wot.brightbolt.xyz,"Small general relay",213,0,0,0,0,47,166,1
+relay.nostrnostr.net,relay.nostrnostr.net,"Small general relay",210,0,0,0,0,94,116,0
+wot.relayted.de,wot.relayted.de,"Personal, invite-only or web-of-trust relay",209,0,0,0,0,40,169,3
+relay.klabo.world,relay.klabo.world,"Small general relay",199,0,0,0,0,62,137,1
+bruh.samt.st,bruh.samt.st,"Small general relay",198,0,0,0,0,86,112,0
+relay2.0xprivacy.online,relay2.0xprivacy.online,"Small general relay",198,0,0,0,0,84,114,0
+nostr.tbxnetworx.de,nostr.tbxnetworx.de,"Small general relay",197,0,0,0,0,78,119,0
+relay.substation.ninja,relay.substation.ninja,"Small general relay",197,0,0,0,0,101,96,4
+relay.getvia.xyz,relay.getvia.xyz,"Special-purpose relay (refuses kind 1)",196,0,0,0,0,85,111,1
+relay.statedmission.com,relay.statedmission.com,"Small general relay",195,0,0,0,0,104,91,0
+relay.hivescope.xyz,relay.hivescope.xyz,"Small general relay",194,0,0,0,0,64,130,14
+scores.brainstorm.world,scores.brainstorm.world,"Small general relay",194,0,0,0,0,74,120,0
+nostr.now,nostr.now,"Small general relay",193,0,0,0,0,76,117,15
+relay.nostr.space,relay.nostr.space,"Small general relay",193,0,0,0,0,72,121,19
+groups.beginningend.com,groups.beginningend.com,"Small general relay",192,0,0,0,0,68,124,2
+airfry.utxo.one,airfry.utxo.one,"Small general relay",191,0,0,0,0,83,108,8
+relay.tnsor.network,relay.tnsor.network,"Small general relay",190,0,0,0,0,86,104,1
+relay.cypherguide.org,relay.cypherguide.org,"Small general relay",188,0,0,0,0,74,114,0
+r.senx.io,r.senx.io,"Small general relay",187,0,0,0,0,68,119,0
+relay.haruki7049.dev,relay.haruki7049.dev,"Small general relay",187,0,0,0,0,101,86,6
+nostr.self-determined.de,nostr.self-determined.de,"Small general relay",184,0,0,28,0,53,103,18
+nostras.app,nostras.app,"Small general relay",184,0,0,0,0,71,113,0
+relay1.nostrchat.io,relay1.nostrchat.io,"Small general relay",184,0,0,45,0,48,91,44
+relay.carlismo.mx,relay.carlismo.mx,"Small general relay",183,0,0,0,0,75,108,0
+wot.rejecttheframe.xyz,wot.rejecttheframe.xyz,"Personal, invite-only or web-of-trust relay",183,0,0,0,0,81,102,6
+nostr.huszonegy.world,nostr.huszonegy.world,"Small general relay",182,0,0,0,0,42,140,1
+openrelay.ziomc.com,openrelay.ziomc.com,"Small general relay",182,0,0,0,0,67,115,3
+relay.colombiap2p.com,relay.colombiap2p.com,"Small general relay",182,0,0,0,0,73,109,0
+spurline.safebox.dev,spurline.safebox.dev,"Small general relay",180,0,0,0,0,78,102,0
+relay.olas.app,relay.olas.app,"Small general relay",179,0,0,0,0,114,65,17
+relayop.feeds.relay.tools,relayop.feeds.relay.tools,"Small general relay",178,0,0,0,37,37,104,3
+nostr21.com,nostr21.com,"Paid relay",176,0,0,0,0,42,134,9
+relay.aarpia.com,relay.aarpia.com,"Small general relay",176,0,0,0,0,72,104,0
+relay.orangem.art,relay.orangem.art,"Small general relay",171,0,0,0,0,73,98,0
+relay.innblock.space,relay.innblock.space,"Small general relay",168,0,0,0,0,75,93,4
+ynostr.yael.at,ynostr.yael.at,"Small general relay",168,0,0,0,0,49,119,0
+inbox.stservices.io,inbox.stservices.io,"Small general relay",167,0,0,0,0,78,89,0
+relay.goodmorningbitcoin.com,relay.goodmorningbitcoin.com,"Personal, invite-only or web-of-trust relay",164,0,0,0,0,35,129,0
+relay.shychat.lol,relay.shychat.lol,"Small general relay",164,0,0,0,0,73,91,0
+relay.silentmode.st,relay.silentmode.st,"Small general relay",164,0,0,0,0,72,92,0
+nostr.tail67ca90.ts.net,nostr.tail67ca90.ts.net,"Small general relay",160,0,0,0,0,64,96,0
+relay.pacsarcade.org,relay.pacsarcade.org,"Small general relay",160,0,0,0,0,77,83,1
+wot.dergigi.com,wot.dergigi.com,"Personal, invite-only or web-of-trust relay",160,0,0,0,0,57,103,1
+relay.noeudlibre.fr,relay.noeudlibre.fr,"Small general relay",159,0,0,0,0,26,133,2
+n-e96dea.hallissy.email,n-e96dea.hallissy.email,"Small general relay",158,0,0,0,0,83,75,0
+nostria.at,nostria.at,"Small general relay",158,0,0,0,0,76,82,1
+spatia-arcana.com,spatia-arcana.com,"Personal, invite-only or web-of-trust relay",156,0,0,0,0,32,124,13
+torly.smesh.lol,torly.smesh.lol,"Small general relay",156,0,0,0,0,66,90,2
+grammstr-nostr-relay.fly.dev,grammstr-nostr-relay.fly.dev,"Small general relay",154,0,0,0,0,67,87,0
+relay.44billion.net,relay.44billion.net,"Small general relay",154,0,0,0,0,73,81,1
+relay.grammstr.com,grammstr-nostr-relay.fly.dev,"Small general relay",154,0,0,0,0,67,87,0
+relay.liberbitworld.org,relay.liberbitworld.org,"Small general relay",153,0,0,0,0,67,86,0
+nostr.pbfs.io,nostr.pbfs.io,"Small general relay",150,0,0,0,0,102,48,0
+relay.monero.love,relay.monero.love,"Small general relay",149,0,0,0,0,58,91,3
+relay.merovingian.chat,relay.merovingian.chat,"Small general relay",147,0,0,0,0,73,74,0
+relay.riochndr.com,relay.riochndr.com,"Small general relay",147,0,0,0,0,71,76,0
+relay.blueztv.com,relay.blueztv.com,"Small general relay",146,0,0,1,0,79,66,0
+relay.czas.plus,relay.czas.plus,"Small general relay",146,0,0,1,0,67,78,0
+nostr.wawasoft.net,nostr.wawasoft.net,"Small general relay",143,0,0,0,4,71,68,4
+relay.atsocy.com,relay.atsocy.com,"Small general relay",143,0,0,0,0,72,71,0
+macmini-umbrel.tail027f52.ts.net,macmini-umbrel.tail027f52.ts.net,"Small general relay",142,0,0,0,0,48,94,0
+proxy.nostr-relay.app,proxy.nostr-relay.app,"Small general relay",141,0,0,0,0,51,90,0
+nostr.mtrj.cz,nostr.mtrj.cz,"Personal, invite-only or web-of-trust relay",139,0,0,0,0,26,113,0
+nostr.trevena.info,nostr.trevena.info,"Small general relay",139,0,0,0,0,74,65,0
+nostr.woodpeckersnest.space,nostr.woodpeckersnest.space,"Small general relay",138,0,0,0,0,62,76,0
+relay.plebeian.market,relay.plebeian.market,"Small general relay",138,0,0,0,0,54,84,0
+nostr.2b9t.xyz,nostr.2b9t.xyz,"Small general relay",137,0,0,34,0,37,66,31
+virshawn.feeds.relay.tools,virshawn.feeds.relay.tools,"Small general relay",136,0,0,0,3,55,78,1
+relay.crovaxon.de,relay.crovaxon.de,"Small general relay",133,0,0,1,0,66,66,0
+relay.shosho.live,relay.shosho.live,"Personal, invite-only or web-of-trust relay",133,0,0,0,0,19,114,3
+eune1.relay.camelus.app,eune1.relay.camelus.app,"Small general relay",132,0,0,58,0,14,60,56
+relay.artio.inf.unibe.ch,relay.artio.inf.unibe.ch,"Small general relay",132,0,0,1,0,46,85,0
+relay.gamestr.io,relay.gamestr.io,"Small general relay",132,0,0,0,0,62,70,3
+140.f7z.io,140.f7z.io,"Personal, invite-only or web-of-trust relay",131,0,0,0,0,16,115,1
+relay.95.111.207.130.sslip.io,relay.95.111.207.130.sslip.io,"Small general relay",131,0,0,0,0,62,69,0
+relay.epochshield.com,relay.epochshield.com,"Small general relay",131,0,0,0,0,109,22,8
+relay.staging.plebeian.market,relay.staging.plebeian.market,"Small general relay",131,0,0,0,0,50,81,2
+nip85-staging.nosfabrica.com,nip85-staging.nosfabrica.com,"Small general relay",130,0,0,0,0,61,69,0
+nostr.tabordalab.com,nostr.tabordalab.com,"Small general relay",130,0,0,0,0,64,66,0
+relay.skate-spots.org,relay.skate-spots.org,"Small general relay",126,0,0,62,0,23,41,62
+nostr.fbxl.net,nostr.fbxl.net,"Personal, invite-only or web-of-trust relay",122,0,0,0,0,95,27,5
+undr.baalors.com,undr.baalors.com,"Small general relay",122,0,0,0,0,57,65,0
+nostr.laconfrerie.org,nostr.laconfrerie.org,"Small general relay",114,0,0,0,0,57,57,0
+data-space.world,data-space.world,"Special-purpose relay (refuses kind 1)",112,0,0,0,0,53,59,0
+tapestry.brainstorm.world,tapestry.brainstorm.world,"Small general relay",111,0,0,0,0,48,63,0
+relay.xlop.cz,relay.xlop.cz,"Small general relay",110,0,0,0,0,56,54,0
+veil.contact,veil.contact,"Small general relay",110,0,0,0,0,27,83,0
+chat.fernandodeoliveira.me,chat.fernandodeoliveira.me,"Small general relay",108,0,0,0,0,56,52,0
+relay.vrtmrz.net,relay.vrtmrz.net,"Small general relay",108,0,0,0,0,42,66,0
+us2.a4a.network,us2.a4a.network,"Special-purpose relay (refuses kind 1)",107,0,0,0,0,49,58,0
+relay.trustr.ing,relay.trustr.ing,"Small general relay",106,0,0,0,0,40,66,0
+njump.to,njump.to,"Special-purpose relay (refuses kind 1)",105,0,8,17,3,29,48,0
+nrl.ceskar.xyz,nrl.ceskar.xyz,"Small general relay",105,0,0,0,0,49,56,0
+pyramid.fiatjaf.com,pyramid.fiatjaf.com,"Personal, invite-only or web-of-trust relay",105,0,0,0,0,13,92,8
+relay.kizuna-miki.com,relay.kizuna-miki.com,"Small general relay",103,0,0,0,0,47,56,0
+savedd-sip-relay.savedd-sip-relay.workers.dev,savedd-sip-relay.savedd-sip-relay.workers.dev,"Small general relay",103,0,0,0,0,55,48,0
+relay.threenine.services,relay.threenine.services,"Small general relay",102,0,0,0,0,45,57,1
+wot.girino.org,wot.girino.org,"Personal, invite-only or web-of-trust relay",102,0,0,0,1,41,60,3
+atlas.nostr.land,atlas.nostr.land,"Paid relay",101,0,0,0,0,0,101,2
+eden.nostr.land,atlas.nostr.land,"Paid relay",101,0,0,0,0,0,101,4
+nfdb.noswhere.com,atlas.nostr.land,"Paid relay",101,0,0,0,0,0,101,0
+nostr.land,atlas.nostr.land,"Paid relay",101,0,0,0,0,0,101,0
+nostr.semisol.dev,atlas.nostr.land,"Paid relay",101,0,0,0,0,0,101,1
+puravida.nostr.land,atlas.nostr.land,"Paid relay",101,0,0,0,0,0,101,0
+relay.moreira.in,relay.moreira.in,"Small general relay",100,0,0,0,0,48,52,0
+us1.a4a.network,us1.a4a.network,"Special-purpose relay (refuses kind 1)",100,0,0,0,0,45,55,1
+relay.lanthings.com,relay.lanthings.com,"Small general relay",99,0,0,0,0,51,48,0
+relay.mwaters.net,relay.mwaters.net,"Personal, invite-only or web-of-trust relay",99,0,0,66,0,18,15,60
+nos.xmark.cc,nos.xmark.cc,"Small general relay",98,0,0,22,0,33,43,25
+nostr-pub.semisol.dev,atlas.nostr.land,"Paid relay",98,0,0,0,0,0,98,0
+relay-eu.pelican360.group,relay-eu.pelican360.group,"Small general relay",97,0,0,0,0,45,52,0
+ru1.a4a.network,ru1.a4a.network,"Special-purpose relay (refuses kind 1)",97,0,0,0,0,38,59,1
+relay.paytaca.com,relay.paytaca.com,"Small general relay",96,0,0,0,0,46,50,0
+relay.pyramid.li,relay.pyramid.li,"Personal, invite-only or web-of-trust relay",96,0,0,0,0,44,52,2
+newlay.sendsats.to,newlay.sendsats.to,"Small general relay",94,0,0,0,0,40,54,0
+strfry.jeannesbryan.my.id,strfry.jeannesbryan.my.id,"Small general relay",94,0,0,0,0,46,48,0
+basspistol.org,basspistol.org,"Personal, invite-only or web-of-trust relay",93,0,0,0,0,19,74,3
+ru2.a4a.network,ru2.a4a.network,"Special-purpose relay (refuses kind 1)",92,0,0,0,0,45,47,1
+r.f7z.io,r.f7z.io,"Personal, invite-only or web-of-trust relay",91,0,0,0,0,9,82,1
+bots.utxo.one,bots.utxo.one,"Personal, invite-only or web-of-trust relay",90,0,0,0,0,8,82,54
+dm.nospeak.chat,dm.nospeak.chat,"Small general relay",90,0,0,0,0,40,50,0
+sg1.a4a.network,sg1.a4a.network,"Special-purpose relay (refuses kind 1)",90,0,0,0,0,39,51,2
+relay.napplet.soy,relay.napplet.soy,"Small general relay",88,0,0,0,0,45,43,0
+relay.iyou.me,relay.iyou.me,"Small general relay",87,0,0,0,0,43,44,1
+nostr.mikoshi.de,nostr.mikoshi.de,"Small general relay",86,0,0,31,0,16,39,34
+relay.phostrich.com,relay.phostrich.com,"Small general relay",86,0,0,0,0,45,41,0
+relay.twentyone.ist,relay.twentyone.ist,"Small general relay",86,0,0,0,0,37,49,0
+relay.jcera.eu,relay.jcera.eu,"Small general relay",85,0,0,0,0,46,39,0
+lnbits.javi.space,lnbits.javi.space,"Small general relay",83,0,0,0,0,35,48,0
+relay5.bitransfer.org,relay5.bitransfer.org,"Small general relay",83,0,0,0,0,42,41,0
+btcpay.sendbitcoin.lol,btcpay.sendbitcoin.lol,"Small general relay",82,0,0,0,0,37,45,0
+nostr.mehdibekhtaoui.com,nostr.mehdibekhtaoui.com,"Small general relay",82,0,0,0,0,39,43,0
+relay.formstr.app,relay.formstr.app,"Small general relay",82,0,0,0,0,16,66,0
+relay.cobranzas.com,relay.cobranzas.com,"Small general relay",81,0,0,0,0,41,40,0
+relay.lanaheartvoice.com,relay.lanaheartvoice.com,"Small general relay",80,0,0,0,0,41,39,0
+relay.nostr.channel,relay.nostr.channel,"Small general relay",80,0,0,0,0,41,39,0
+nostr.azuki.blue,nostr.azuki.blue,"Small general relay",79,0,0,0,0,50,29,27
+nostr.hoppe-relay.it.com,nostr.hoppe-relay.it.com,"Small general relay",78,0,0,0,0,15,63,0
+relay.lovelana.org,relay.lovelana.org,"Small general relay",78,0,0,0,0,40,38,1
+nostr.bgbitcoin.club,nostr.bgbitcoin.club,"Small general relay",77,0,0,1,0,32,44,0
+relay.openspecs.uid.ovh,relay.openspecs.uid.ovh,"Small general relay",77,0,0,0,0,39,38,0
+social.fbxl.net,social.fbxl.net,"Personal, invite-only or web-of-trust relay",77,0,0,0,0,60,17,0
+tekkadan.feeds.relay.tools,tekkadan.feeds.relay.tools,"Small general relay",76,0,0,0,0,10,66,0
+eu1.a4a.network,eu1.a4a.network,"Special-purpose relay (refuses kind 1)",75,0,0,0,0,36,39,0
+relay.layer.systems,relay.layer.systems,"Small general relay",75,0,0,47,0,6,22,41
+eu2.a4a.network,eu2.a4a.network,"Special-purpose relay (refuses kind 1)",74,0,0,0,0,36,38,0
+nostr.dzo-hadar.ts.net,nostr.dzo-hadar.ts.net,"Small general relay",74,0,0,0,0,32,42,4
+public.plume.website,public.plume.website,"Small general relay",74,0,0,0,0,10,64,0
+relay.nostrplebs.com,relay.nostrplebs.com,"Personal, invite-only or web-of-trust relay",74,0,0,0,0,13,61,1
+herbstmeister.com,herbstmeister.com,"Personal, invite-only or web-of-trust relay",73,0,0,0,0,20,53,0
+news.utxo.one,news.utxo.one,"Personal, invite-only or web-of-trust relay",73,0,0,0,0,8,65,35
+pyramid.aaro.cc,herbstmeister.com,"Personal, invite-only or web-of-trust relay",73,0,0,0,0,20,53,0
+relay.dyne.org,relay.dyne.org,"Personal, invite-only or web-of-trust relay",71,0,0,0,0,15,56,5
+relay.artiostr.ch,relay.artiostr.ch,"Small general relay",69,0,0,0,0,48,21,0
+nostr.emerald.show,nostr.emerald.show,"Small general relay",67,0,0,0,0,33,34,0
+paresia.zobrak.net,paresia.zobrak.net,"Small general relay",67,0,0,0,1,22,44,0
+snowflare.cc,snowflare.cc,"Personal, invite-only or web-of-trust relay",67,0,0,0,0,58,9,6
+nestr.nedao.ch,nestr.nedao.ch,"Personal, invite-only or web-of-trust relay",66,0,0,0,0,13,53,0
+nostr.dpinkerton.com,nostr.dpinkerton.com,"Personal, invite-only or web-of-trust relay",66,0,0,0,0,0,66,0
+relay.nostrasia.net,relay.nostrasia.net,"Small general relay",66,0,0,0,0,30,36,0
+nostr.jcera.eu,nostr.jcera.eu,"Small general relay",65,0,0,0,0,37,28,0
+blossom.circum.space,blossom.circum.space,"Small general relay",63,0,0,0,0,29,34,0
+relay.mtube.live,relay.mtube.live,"Small general relay",63,0,0,0,0,34,29,0
+nostr.satsmonitor.org,nostr.satsmonitor.org,"Small general relay",62,0,0,0,0,30,32,0
+notemine.io,notemine.io,"Small general relay",62,0,0,0,0,3,59,0
+relay.21pay.org,relay.21pay.org,"Small general relay",61,0,0,0,0,28,33,1
+pyramid.self-determined.de,pyramid.self-determined.de,"Personal, invite-only or web-of-trust relay",60,0,0,0,0,11,49,0
+relay.chontit.win,relay.chontit.win,"Small general relay",60,0,0,0,0,23,37,0
+wisp.djorivaltech.com,wisp.djorivaltech.com,"Small general relay",60,0,0,0,0,27,33,0
+relay.rebelbase.social,relay.rebelbase.social,"Small general relay",59,0,0,0,0,23,36,0
+relay.spacetomatoes.net,relay.spacetomatoes.net,"Personal, invite-only or web-of-trust relay",58,0,0,0,0,9,49,1
+aquaticchickentheory.nostr1.com,aquaticchickentheory.nostr1.com,"Paid relay",57,0,0,0,0,32,25,1
+relay.binaryrobot.com,relay.binaryrobot.com,"Small general relay",57,0,0,0,0,20,37,0
+relay.bitlyfool.net,relay.bitlyfool.net,"Small general relay",57,0,0,0,0,29,28,0
+strfry.throwawayaccount.com,strfry.throwawayaccount.com,"Small general relay",57,0,0,0,0,30,27,0
+relay.thehakon.com,relay.thehakon.com,"Personal, invite-only or web-of-trust relay",56,0,0,0,0,28,28,0
+start9-work.tail741c87.ts.net,start9-work.tail741c87.ts.net,"Small general relay",56,0,0,0,0,25,31,0
+pow.relays.land,pow.relays.land,"Small general relay",55,0,0,0,0,5,50,0
+nostr.pixell.cloud,nostr.pixell.cloud,"Small general relay",54,0,0,0,0,23,31,1
+relay.nyxmesh.net,relay.nyxmesh.net,"Small general relay",53,0,0,0,0,29,24,0
+2-25-5-92.sslip.io,2-25-5-92.sslip.io,"Small general relay",52,0,0,0,0,27,25,0
+rel4ynostr.immortalist.dpdns.org,rel4ynostr.immortalist.dpdns.org,"Small general relay",51,0,0,0,0,28,23,0
+staging.brainstorm.world,staging.brainstorm.world,"Small general relay",51,0,0,0,0,31,20,1
+nostr-sweden.duckdns.org,nostr-sweden.duckdns.org,"Near-empty relay",49,0,0,0,0,22,27,0
+relay.famillevital.club,relay.famillevital.club,"Near-empty relay",48,0,0,0,0,22,26,1
+relay.bitdevs.tw,relay.bitdevs.tw,"Near-empty relay",47,0,0,0,0,2,45,0
+3-25-79-39.sslip.io,3-25-79-39.sslip.io,"Near-empty relay",46,0,0,0,0,22,24,0
+nostr.nestoris.online,nostr.nestoris.online,"Near-empty relay",46,0,0,0,0,23,23,0
+relay.2020117.xyz,relay.2020117.xyz,"Personal, invite-only or web-of-trust relay",46,0,7,0,0,5,34,4
+nostr-relay.cashstack.nl,nostr-relay.cashstack.nl,"Near-empty relay",45,0,0,0,0,21,24,0
+nostr.aerarium.money,nostr.aerarium.money,"Personal, invite-only or web-of-trust relay",44,0,0,0,0,11,33,0
+nostr.noderunners.network,nostr.noderunners.network,"Personal, invite-only or web-of-trust relay",44,0,0,0,0,0,44,2
+relay.noderunners.network,nostr.noderunners.network,"Personal, invite-only or web-of-trust relay",44,0,0,0,0,0,44,0
+relay.nostrsigil.com,relay.nostrsigil.com,"Near-empty relay",44,0,0,1,0,16,27,0
+inner.sebastix.social,inner.sebastix.social,"Personal, invite-only or web-of-trust relay",43,0,0,0,0,5,38,2
+relay.anchorman.app,relay.anchorman.app,"Near-empty relay",43,0,0,0,0,20,23,0
+relay.anchorman.lol,relay.anchorman.app,"Near-empty relay",43,0,0,0,0,20,23,0
+relay.internationalright-wing.org,relay.internationalright-wing.org,"Near-empty relay",43,0,0,0,0,13,30,1
+relay.nostrfy.org,relay.nostrfy.org,"Near-empty relay",43,0,0,0,0,16,27,3
+relay.reckless.plebeian.app,relay.reckless.plebeian.app,"Near-empty relay",43,0,0,0,0,18,25,1
+nostr.casabitcoin.space,nostr.casabitcoin.space,"Near-empty relay",42,0,0,0,0,22,20,0
+relay.camelus.app,relay.camelus.app,"Near-empty relay",42,0,0,0,0,6,36,1
+relay.wheredoitrain.com,relay.wheredoitrain.com,"Near-empty relay",42,0,0,0,0,20,22,0
+nos.donp.org,nos.donp.org,"Near-empty relay",41,0,0,0,0,13,28,0
+relay.openmind.travel,relay.openmind.travel,"Near-empty relay",40,0,0,0,0,20,20,1
+dev-relay.nostreon.com,dev-relay.nostreon.com,"Near-empty relay",39,0,0,1,0,12,26,1
+nostr.txlyre.website,nostr.txlyre.website,"Near-empty relay",39,0,0,0,0,18,21,0
+nostr.unkn0wn.world,nostr.unkn0wn.world,"Near-empty relay",39,0,0,0,0,15,24,1
+nostr-rs-relay-qj1h.onrender.com,nostr-rs-relay-qj1h.onrender.com,"Near-empty relay",38,0,0,0,0,12,26,0
+rele.speyhard.fi,rele.speyhard.fi,"Near-empty relay",38,0,0,0,0,4,34,0
+bitcoincoin.ch,bitcoincoin.ch,"Near-empty relay",37,0,0,0,0,24,13,0
+relay.nearhood.co.uk,relay.nearhood.co.uk,"Near-empty relay",36,0,0,0,0,4,32,0
+20pl.top,20pl.top,"Near-empty relay",35,0,0,0,0,19,16,0
+r2.xn--h4h0969n85b.ws,r2.xn--h4h0969n85b.ws,"Near-empty relay",35,0,0,0,0,20,15,0
+relay.nostreon.com,relay.nostreon.com,"Near-empty relay",35,0,0,0,0,10,25,0
+nostr.culturanerd.it,nostr.culturanerd.it,"Near-empty relay",34,0,0,0,0,13,21,0
+r1.xn--h4h0969n85b.ws,r1.xn--h4h0969n85b.ws,"Near-empty relay",34,0,0,0,0,19,15,0
+relay.inforsupports.com,relay.inforsupports.com,"Near-empty relay",34,0,0,0,0,13,21,0
+groups.libernet.app,groups.libernet.app,"Near-empty relay",32,0,0,0,0,17,15,0
+news.yard-news.xyz,news.yard-news.xyz,"Personal, invite-only or web-of-trust relay",32,0,0,0,0,32,0,31
+relay.pikasim.com,relay.pikasim.com,"Personal, invite-only or web-of-trust relay",30,0,0,0,0,5,25,3
+n.musicroadmap.com,n.musicroadmap.com,"Near-empty relay",29,0,0,0,0,14,15,1
+node.kommonzenze.de,node.kommonzenze.de,"Near-empty relay",28,0,0,0,0,2,26,3
+borgar.lol,borgar.lol,"Near-empty relay",27,0,0,18,0,1,8,18
+nocipher.top,nocipher.top,"Personal, invite-only or web-of-trust relay",27,0,0,0,0,13,14,0
+relay.minibolt.info,relay.minibolt.info,"Near-empty relay",27,0,0,0,0,0,27,1
+relay.zap.stream,relay.zap.stream,"Personal, invite-only or web-of-trust relay",27,0,0,0,0,19,8,13
+relay.thewired.app,relay.thewired.app,"Near-empty relay",26,0,0,0,0,12,14,1
+strfry-relay.imdev.works,strfry-relay.imdev.works,"Near-empty relay",26,0,0,0,0,13,13,0
+relay-na1.metanomalist.com,relay-na1.metanomalist.com,"Near-empty relay",24,0,0,0,0,5,19,0
+xmr.usenostr.org,xmr.usenostr.org,"Paid relay",24,0,0,0,0,8,16,8
+noornode.nostr1.com,noornode.nostr1.com,"Paid relay",23,0,0,0,0,2,21,3
+syntax-entirely-cas-gasoline.trycloudflare.com,syntax-entirely-cas-gasoline.trycloudflare.com,"Near-empty relay",23,0,0,0,0,11,12,0
+treuzkas.branruz.com,treuzkas.branruz.com,"Near-empty relay",23,0,0,0,0,7,16,3
+nostr.girino.org,nostr.girino.org,"Near-empty relay",22,0,0,0,1,9,12,4
+nostr2.girino.org,nostr.girino.org,"Near-empty relay",22,0,0,0,1,9,12,3
+onosendai.feeds.relay.tools,onosendai.feeds.relay.tools,"Near-empty relay",22,0,0,0,0,1,21,0
+relay.plebeain.com,relay.plebeain.com,"Near-empty relay",22,0,0,0,0,10,12,0
+bcast.girino.org,bcast.girino.org,"Near-empty relay",21,0,0,0,1,8,12,2
+nostr.schneimi.de,nostr.schneimi.de,"Near-empty relay",21,0,0,0,0,9,12,0
+relay.grunq.com,relay.grunq.com,"Near-empty relay",21,0,0,0,0,12,9,0
+stamp-possess-consultancy-poster.trycloudflare.com,stamp-possess-consultancy-poster.trycloudflare.com,"Near-empty relay",21,0,0,0,0,3,18,0
+nostr.ffta.eu,nostr.ffta.eu,"Near-empty relay",20,0,0,0,0,7,13,0
+vidar.nestoris.online,vidar.nestoris.online,"Near-empty relay",19,0,0,0,0,9,10,0
+relay.selfrule.co.za,relay.selfrule.co.za,"Personal, invite-only or web-of-trust relay",18,0,0,0,0,17,1,0
+relay.vantis.ninja,relay.vantis.ninja,"Personal, invite-only or web-of-trust relay",18,0,0,0,0,1,17,0
+chadf.nostr1.com,chadf.nostr1.com,"Near-empty relay",17,0,0,0,0,0,17,12
+relay.basspistol.org,relay.basspistol.org,"Personal, invite-only or web-of-trust relay",17,0,0,0,0,0,17,5
+relay.emre.xyz,relay.emre.xyz,"Personal, invite-only or web-of-trust relay",17,0,0,0,0,0,17,1
+knostr.neutrine.com,knostr.neutrine.com,"Paid relay",16,0,0,0,0,0,16,0
+relay.21mil.me,relay.21mil.me,"Personal, invite-only or web-of-trust relay",16,0,0,0,0,0,16,11
+relay.nostrview.com,relay.nostrview.com,"Paid relay",16,0,0,0,0,0,16,0
+thebarn.nostr1.com,thebarn.nostr1.com,"Near-empty relay",16,0,0,0,0,10,6,1
+trending.relays.land,trending.relays.land,"Special-purpose relay (refuses kind 1)",16,0,0,0,2,0,14,0
+bcast.seutoba.com.br,bcast.seutoba.com.br,"Near-empty relay",15,0,0,0,0,6,9,3
+logen.btcforplebs.com,logen.btcforplebs.com,"Personal, invite-only or web-of-trust relay",15,0,0,0,0,5,10,5
+nostr.kazuiton.com,nostr.kazuiton.com,"Near-empty relay",14,0,0,0,0,10,4,0
+nostr.l484.com,nostr.l484.com,"Near-empty relay",14,0,0,0,0,4,10,0
+orionis.social,orionis.social,"Personal, invite-only or web-of-trust relay",14,0,0,0,0,0,14,5
+relay.anvilrnd.com,relay.anvilrnd.com,"Near-empty relay",14,0,0,0,0,4,10,0
+relay.azzamo.net,relay.azzamo.net,"Paid relay",14,0,0,0,0,0,14,2
+adre.su,adre.su,"Personal, invite-only or web-of-trust relay",13,0,0,0,0,11,2,4
+nostr.yuusyaas.com,nostr.yuusyaas.com,"Personal, invite-only or web-of-trust relay",13,0,0,0,0,4,9,0
+relay.f2b.ee,relay.f2b.ee,"Personal, invite-only or web-of-trust relay",13,0,0,0,0,1,12,0
+relay.letsfo.com,relay.letsfo.com,"Near-empty relay",13,0,0,0,0,11,2,0
+relay.libertas-primordium.com,relay.libertas-primordium.com,"Personal, invite-only or web-of-trust relay",13,0,0,0,0,13,0,1
+relay.pigeoncoin.net,relay.pigeoncoin.net,"Near-empty relay",13,0,0,0,0,5,8,0
+feed.zap.cooking,feed.zap.cooking,"Special-purpose relay (refuses kind 1)",12,0,0,0,0,1,11,0
+nostr-dev.azuki.blue,nostr-dev.azuki.blue,"Near-empty relay",12,0,0,0,0,0,12,0
+nstr.speyhard.com,nstr.speyhard.com,"Near-empty relay",12,0,0,0,0,1,11,0
+relay.mptfire.de,relay.mptfire.de,"Near-empty relay",12,0,0,0,0,0,12,0
+relay.nostrzh.org,relay.nostrzh.org,"Personal, invite-only or web-of-trust relay",12,0,0,0,0,0,12,0
+test-relay.uid.ovh,test-relay.uid.ovh,"Near-empty relay",12,0,0,0,0,5,7,1
+transmiter.czas.plus,transmiter.czas.plus,"Near-empty relay",12,0,0,0,0,5,7,0
+asia.azzamo.net,asia.azzamo.net,"Near-empty relay",11,0,0,0,0,0,11,0
+frelsi.oxtr.dev,frelsi.oxtr.dev,"Near-empty relay",11,0,0,0,0,4,7,0
+nostrrelay.win,nostrrelay.win,"Personal, invite-only or web-of-trust relay",11,0,0,0,0,11,0,8
+relay.scuba323.com,relay.scuba323.com,"Personal, invite-only or web-of-trust relay",11,0,0,0,0,0,11,2
+us.azzamo.net,us.azzamo.net,"Paid relay",11,0,0,0,0,0,11,0
+dare-sydney-ethical-aspect.trycloudflare.com,dare-sydney-ethical-aspect.trycloudflare.com,"Personal, invite-only or web-of-trust relay",10,0,0,0,0,0,10,1
+nerostr.hanshan.io,nerostr.hanshan.io,"Paid relay",10,0,0,0,0,0,10,1
+nostr.decentony.com,nostr.decentony.com,"Paid relay",10,0,0,0,0,0,10,0
+relay.guenoel.fr,relay.guenoel.fr,"Personal, invite-only or web-of-trust relay",10,0,0,0,0,0,10,1
+relay.utxo.one,relay.utxo.one,"Personal, invite-only or web-of-trust relay",10,0,0,0,0,1,9,5
+wot.azzamo.net,wot.azzamo.net,"Personal, invite-only or web-of-trust relay",10,0,0,0,0,3,7,0
+nostr.brackrat.com,nostr.brackrat.com,"Near-empty relay",9,0,0,0,0,4,5,0
+relay-chat.floovoo.com,relay-chat.floovoo.com,"Near-empty relay",9,0,0,0,0,4,5,0
+relay.s1rcloud.cc,relay.s1rcloud.cc,"Personal, invite-only or web-of-trust relay",9,0,0,0,0,0,9,5
+relay.sovbit.host,relay.sovbit.host,"Paid relay",9,0,0,0,0,0,9,0
+bothy-relay.sybenx.workers.dev,bothy-relay.sybenx.workers.dev,"Personal, invite-only or web-of-trust relay",8,0,0,0,0,1,7,0
+ephemeral.mantra.press,ephemeral.mantra.press,"Near-empty relay",8,0,0,0,0,3,5,0
+lang.relays.land,lang.relays.land,"Personal, invite-only or web-of-trust relay",8,0,0,0,0,2,6,3
+node-ior.webhop.me,node-ior.webhop.me,"Near-empty relay",8,0,0,0,0,1,7,0
+nostr.einundzwanzig.space,nostr.einundzwanzig.space,"Personal, invite-only or web-of-trust relay",8,0,0,0,0,0,8,7
+nostr.novacisko.cz,nostr.novacisko.cz,"Near-empty relay",8,0,0,0,0,2,6,0
+nostr.pyblock.xyz,nostr.pyblock.xyz,"Personal, invite-only or web-of-trust relay",8,0,0,0,0,0,8,7
+relay.copylaradio.com,relay.copylaradio.com,"Personal, invite-only or web-of-trust relay",8,0,0,0,0,0,8,5
+vitor.nostr1.com,vitor.nostr1.com,"Near-empty relay",8,0,0,0,0,0,8,1
+bitcoinmajlis.nostr1.com,bitcoinmajlis.nostr1.com,"Paid relay",7,0,0,0,0,0,7,1
+n.bogs.ccwu.cc,n.bogs.ccwu.cc,"Near-empty relay",7,0,0,0,0,4,3,0
+nerostr.xmr.rocks,nerostr.xmr.rocks,"Paid relay",7,0,0,0,0,0,7,1
+nosflare.halisi-536.workers.dev,nosflare.halisi-536.workers.dev,"Near-empty relay",7,0,0,0,0,1,6,1
+nostr.hanshan.io,nostr.hanshan.io,"Personal, invite-only or web-of-trust relay",7,0,0,0,0,0,7,2
+nostrue.com,nostrue.com,"Near-empty relay",7,0,0,0,0,0,7,0
+relay.nostrarabia.com,relay.nostrarabia.com,"Personal, invite-only or web-of-trust relay",7,0,0,0,0,0,7,2
+yestr.me,yestr.me,"Paid relay",7,0,0,0,0,3,4,0
+cellar.nostr.wine,cellar.nostr.wine,"Paid relay",6,0,0,0,0,0,6,1
+christpill.nostr1.com,christpill.nostr1.com,"Near-empty relay",6,0,0,0,1,0,5,1
+inbox.relays.land,inbox.relays.land,"Special-purpose relay (refuses kind 1)",6,0,0,0,0,0,6,0
+nostr.royayeravi.ir,nostr.royayeravi.ir,"Personal, invite-only or web-of-trust relay",6,0,0,0,0,4,2,0
+nostr.xmr.rocks,nostr.xmr.rocks,"Paid relay",6,0,0,0,0,0,6,0
+nostrrelay.smileorange.win,nostrrelay.smileorange.win,"Near-empty relay",6,0,0,0,0,3,3,0
+relay.bitcoindistrict.org,relay.bitcoindistrict.org,"Personal, invite-only or web-of-trust relay",6,0,0,0,0,0,6,1
+relay.satpicks.com,relay.satpicks.com,"Personal, invite-only or web-of-trust relay",6,0,0,0,0,0,6,6
+zencrown.relay2aeon.quest,zencrown.relay2aeon.quest,"Personal, invite-only or web-of-trust relay",6,0,0,0,0,6,0,2
+btc.klendazu.com,btc.klendazu.com,"Personal, invite-only or web-of-trust relay",5,0,0,0,0,2,3,0
+discover.syb.lol,discover.syb.lol,"Special-purpose relay (refuses kind 1)",5,0,0,0,0,0,5,0
+haven.dergigi.com,haven.dergigi.com,"Personal, invite-only or web-of-trust relay",5,0,0,0,0,1,4,0
+melvin.me,melvin.me,"Near-empty relay",5,0,0,0,0,3,2,0
+nostr-x719j411105n.kuboon-tokyo.deno.net,nostr-x719j411105n.kuboon-tokyo.deno.net,"Near-empty relay",5,0,0,0,0,4,1,0
+nostr.1sat.org,nostr.1sat.org,"Paid relay",5,0,0,0,0,0,5,0
+nostr.emanuelemiani.it,nostr.emanuelemiani.it,"Near-empty relay",5,0,0,0,0,0,5,0
+relay.bchnostr.com,relay.bchnostr.com,"Personal, invite-only or web-of-trust relay",5,0,0,0,0,0,5,3
+relay.dergigi.com,relay.dergigi.com,"Personal, invite-only or web-of-trust relay",5,0,0,0,0,1,4,0
+relay.plume.website,relay.plume.website,"Special-purpose relay (refuses kind 1)",5,0,0,0,0,1,4,1
+relay.towardsliberty.com,relay.towardsliberty.com,"Personal, invite-only or web-of-trust relay",5,0,0,0,0,0,5,0
+51.154.60.99,51.154.60.99,"Near-empty relay",4,0,0,0,0,1,3,0
+canoe.rtard.de,canoe.rtard.de,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,4,0,0
+chronicle.dtonon.com,chronicle.dtonon.com,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,0
+haven.girino.org,haven.girino.org,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,0
+nip13.girino.org,nip13.girino.org,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,0
+nostr-relay01.redscrypt.org,nostr-relay01.redscrypt.org,"Near-empty relay",4,0,0,0,0,0,4,0
+nostr.ufm.lol,nostr.ufm.lol,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,2
+ostrify.feeds.relay.tools,ostrify.feeds.relay.tools,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,0
+pareto.nostr1.com,pareto.nostr1.com,"Near-empty relay",4,0,0,0,0,0,4,0
+podtards.com,podtards.com,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,1
+pyr.twinkle.lol,pyr.twinkle.lol,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,0
+refined-amendment-partially-grid.trycloudflare.com,refined-amendment-partially-grid.trycloudflare.com,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,0
+relay.ancapchan.info,relay.ancapchan.info,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,1
+relay.nostr.nu,relay.nostr.nu,"Paid relay",4,0,0,0,0,0,4,0
+relay.ummahrelay.com,relay.ummahrelay.com,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,0
+relay.zapanimations.com,relay.zapanimations.com,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,0,4,1
+wikomaya.feeds.relay.tools,wikomaya.feeds.relay.tools,"Personal, invite-only or web-of-trust relay",4,0,0,0,0,4,0,0
+canoe.derekross.me,canoe.derekross.me,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,1
+mine.yard-news.xyz,mine.yard-news.xyz,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,3,0,3
+murad.rocks,murad.rocks,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,2
+nostr.benderhost.org,nostr.benderhost.org,"Near-empty relay",3,0,0,0,0,2,1,0
+nostr.grooveix.com,nostr.grooveix.com,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,2
+nostr.isolabellart.it.com,nostr.isolabellart.it.com,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,0
+nostrride.io,nostrride.io,"Near-empty relay",3,0,0,3,0,0,0,1
+pub.iqbqioza.com,pub.iqbqioza.com,"Near-empty relay",3,0,0,0,0,0,3,1
+pymd.kamp.site,pymd.kamp.site,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,2
+relay.4evr.ink,relay.4evr.ink,"Near-empty relay",3,0,0,0,0,0,3,3
+relay.anon.dev,relay.anon.dev,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,0
+relay.inkan.cc,relay.inkan.cc,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,0
+relay.kcbitcoiners.com,relay.kcbitcoiners.com,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,3
+relay.mrmave.work,relay.mrmave.work,"Near-empty relay",3,0,0,0,0,1,2,0
+relay.pleb.one,relay.pleb.one,"Near-empty relay",3,0,0,0,0,0,3,1
+relay.raybuni.com,relay.raybuni.com,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,3
+relay.yiff.tech,relay.yiff.tech,"Personal, invite-only or web-of-trust relay",3,0,0,0,0,0,3,2
+aegis.relayted.de,aegis.relayted.de,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,2
+asia.vectorapp.io,asia.vectorapp.io,"Special-purpose relay (refuses kind 1)",2,0,0,0,0,0,2,0
+buttercup.exe.xyz,buttercup.exe.xyz,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,1
+carlos-cdb.top,carlos-cdb.top,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,0
+haven.cyberhornet.net,haven.cyberhornet.net,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,0
+haven.mwaters.net,haven.mwaters.net,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,1
+haven2.girino.org,haven2.girino.org,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,0
+jingle.carlos-cdb.top,jingle.carlos-cdb.top,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,0
+jskitty.cat,jskitty.cat,"Special-purpose relay (refuses kind 1)",2,0,0,0,0,0,2,0
+jskitty.com,jskitty.cat,"Special-purpose relay (refuses kind 1)",2,0,0,0,0,0,2,1
+nostr.pareto.space,nostr.pareto.space,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,0
+nostr.tagomago.me,nostr.tagomago.me,"Near-empty relay",2,0,0,0,0,0,2,0
+relay.22952371.xyz,relay.22952371.xyz,"Near-empty relay",2,0,0,0,0,0,2,2
+relay.aidatanorge.no,relay.aidatanorge.no,"Near-empty relay",2,0,0,0,0,1,1,1
+relay.barattolo.store,relay.barattolo.store,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,2
+relay.cloistr.xyz,relay.cloistr.xyz,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,2
+relay.jeffg.fyi,relay.jeffg.fyi,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,2
+relay.nomadshiba.me,relay.nomadshiba.me,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,0
+relay.nostrcade.com,relay.nostrcade.com,"Special-purpose relay (refuses kind 1)",2,0,0,0,0,0,2,2
+relay.nsnip.io,relay.nsnip.io,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,2
+relay.tchncs.de,relay.tchncs.de,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,0
+relay.tinfoilhash.com,relay.tinfoilhash.com,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,2
+relay.westernbtc.com,relay.westernbtc.com,"Near-empty relay",2,0,0,0,0,0,2,0
+smesh.lol,smesh.lol,"Near-empty relay",2,0,0,0,0,0,2,1
+swarm.hivetalk.org,swarm.hivetalk.org,"Personal, invite-only or web-of-trust relay",2,0,0,0,0,0,2,2
+159-54-134-72.sslip.io,159-54-134-72.sslip.io,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+archive.unrug.tech,archive.unrug.tech,"Special-purpose relay (refuses kind 1)",1,0,0,0,0,0,1,0
+czas.plus,czas.plus,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+czas.top,czas.top,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+demanding-grows-mercy-highest.trycloudflare.com,demanding-grows-mercy-highest.trycloudflare.com,"Near-empty relay",1,0,0,0,0,0,1,0
+fabian.nostr1.com,fabian.nostr1.com,"Near-empty relay",1,0,0,0,0,0,1,0
+finance-medical-heading-officers.trycloudflare.com,finance-medical-heading-officers.trycloudflare.com,"Near-empty relay",1,0,0,0,0,0,1,0
+h.codingarena.top,h.codingarena.top,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+haven.d11n.net,haven.d11n.net,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+haven.downisontheup.ca,haven.downisontheup.ca,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+haven.mananguri.me,haven.mananguri.me,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+haven.nostrfreedom.net,haven.nostrfreedom.net,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+hortopato.cc,hortopato.cc,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+inbox.relay.btcmap.org,inbox.relay.btcmap.org,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+kraftig.nostr1.com,kraftig.nostr1.com,"Near-empty relay",1,0,0,0,0,0,1,0
+nosflare-leefcore.leefcore.workers.dev,nosflare-leefcore.leefcore.workers.dev,"Near-empty relay",1,0,0,0,0,0,1,0
+nostr-relay.sn-media.com,nostr-relay.sn-media.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+nostr.bitcoinplebs.de,nostr.bitcoinplebs.de,"Near-empty relay",1,0,0,0,0,0,1,0
+nostr.cypherpunk.today,nostr.cypherpunk.today,"Special-purpose relay (refuses kind 1)",1,0,0,0,0,0,1,1
+nostr.czas.plus,nostr.czas.plus,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+nostr.d11n.net,nostr.d11n.net,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+nostr.extrabits.io,nostr.extrabits.io,"Paid relay",1,0,0,0,0,0,1,0
+nostr.glowers.club,nostr.glowers.club,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+nostr.hiperbolajanus.com,nostr.hiperbolajanus.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+nostr.pareto.town,nostr.pareto.town,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+nostr.sgn.space,nostr.sgn.space,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+nostr.sudocarlos.com,nostr.sudocarlos.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+nostr.travisshears.com,nostr.travisshears.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+nostr.vps.satsnode.xyz,nostr.vps.satsnode.xyz,"Special-purpose relay (refuses kind 1)",1,0,0,0,0,0,1,1
+nostr.xens.org,nostr.xens.org,"Paid relay",1,0,0,0,0,0,1,0
+nostrchive.bitcoinku.sh,nostrchive.bitcoinku.sh,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+nostrelay.unchainedhome.com,nostrelay.unchainedhome.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+nostrja-kari-http.heguro.com,nostrja-kari-http.heguro.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,1,0,0
+nostrja-kari.heguro.com,nostrja-kari.heguro.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,1,0,0
+p.nostr.bar,p.nostr.bar,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.anmore.me,relay.anmore.me,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+relay.bitfest.uk,relay.bitfest.uk,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.bitmacro.pro,relay.bitmacro.pro,"Paid relay",1,0,0,0,0,0,1,0
+relay.brightbolt.net,relay.brightbolt.net,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+relay.brightbolt.xyz,relay.brightbolt.xyz,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.checkstr.de,relay.checkstr.de,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,1,0,0
+relay.cxplay.org,relay.cxplay.org,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+relay.disobey.dev,relay.disobey.dev,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.gallican.org,relay.gallican.org,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.joinstr.xyz,relay.joinstr.xyz,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,1,0,1
+relay.kyhou.duckdns.org,relay.kyhou.duckdns.org,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.liveinthewoodsfor.win,relay.liveinthewoodsfor.win,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.nikmagan.com,relay.nikmagan.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+relay.noderunnersradio.com,relay.noderunnersradio.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+relay.nostr.hu,relay.nostr.hu,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.nostr.moe,relay.nostr.moe,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.nostrich.vip,relay.nostrich.vip,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.opossumwire.org,relay.opossumwire.org,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.reya.info,relay.reya.info,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.robgarrett.com,relay.robgarrett.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.scrollworks.ai,relay.scrollworks.ai,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay.scrutiny.cloud,relay.scrutiny.cloud,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+relay.unrug.tech,relay.unrug.tech,"Special-purpose relay (refuses kind 1)",1,0,0,0,0,0,1,0
+relay.weeksfamily.me,relay.weeksfamily.me,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay1.blackbyte.nl,relay1.blackbyte.nl,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,1
+relay2.blackbyte.nl,relay2.blackbyte.nl,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+relay2.unrug.tech,relay2.unrug.tech,"Special-purpose relay (refuses kind 1)",1,0,0,0,0,0,1,0
+wot.nostrcloud.com,wot.nostrcloud.com,"Personal, invite-only or web-of-trust relay",1,0,0,0,0,0,1,0
+xmr.ithurtswhenip.ee,xmr.ithurtswhenip.ee,"Paid relay",1,0,0,0,0,0,1,0
+012.run,012.run,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+0x-nostr-relay.fly.dev,0x-nostr-relay.fly.dev,"Silent relay",0,0,0,0,0,0,0,0
+1.dreamcloud.darkbytelabs.com,1.dreamcloud.darkbytelabs.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+159-54-137-97.sslip.io,159-54-137-97.sslip.io,"Silent relay",0,0,0,0,0,0,0,0
+165-227-246-189.sslip.io,165-227-246-189.sslip.io,"Unreachable relay",0,0,0,0,0,0,0,0
+21milioni.communities.buzz.xyz,21milioni.communities.buzz.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+428lab.communities.buzz.xyz,428lab.communities.buzz.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+47.120.69.102,47.120.69.102,"Silent relay",0,0,0,0,0,0,0,0
+757btc.app,757btc.app,"Silent relay",0,0,0,0,0,0,0,0
+87.106.134.247,87.106.134.247,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+89.167.52.249,89.167.52.249,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+93.103.235.48,93.103.235.48,"Silent relay",0,0,0,0,0,0,0,0
+9yo.punipoka.pink,9yo.punipoka.pink,"Silent relay",0,0,0,0,0,0,0,0
+ae3t4h2.oops.wtf,ae3t4h2.oops.wtf,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+aggr.nostr.land,aggr.nostr.land,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+aieauie.spaces.flotilla.social,aieauie.spaces.flotilla.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+airchat.nostr1.com,airchat.nostr1.com,"Paid relay",0,0,0,0,0,0,0,0
+aivideos.slidestr.net,aivideos.slidestr.net,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+akari-inbox.yourlog.workers.dev,akari-inbox.yourlog.workers.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+albany-telephone-fleet-logistics.trycloudflare.com,albany-telephone-fleet-logistics.trycloudflare.com,"Unreachable relay",0,0,0,0,0,0,0,0
+all.btchushbox.com,all.btchushbox.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+amb-relay.edufeed.org,amb-relay.edufeed.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+anon.computer,anon.computer,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+api.pig.gy,api.pig.gy,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+api.tertia.io,api.tertia.io,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+aplaceinthesun.nostr1.com,aplaceinthesun.nostr1.com,"Paid relay",0,0,0,0,0,0,0,0
+armada.arcadesare.fun,armada.arcadesare.fun,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+armada.beyondcoast.xyz,armada.beyondcoast.xyz,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+armada.casual.pizza,armada.casual.pizza,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+armada.chickenserver.org,armada.chickenserver.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+armada.cookiedoom.com,armada.cookiedoom.com,"Silent relay",0,0,0,0,0,0,0,0
+armada.jonny.direct,armada.jonny.direct,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+armada.joseph-nixon.com,armada.joseph-nixon.com,"Silent relay",0,0,0,0,0,0,0,0
+armada.vasbud.fun,armada.vasbud.fun,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+armada.wahl-kanzlei.com,armada.wahl-kanzlei.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+auth.nostr1.com,auth.nostr1.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+axion.tailaca19.ts.net,axion.tailaca19.ts.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+backup.keychat.io,backup.keychat.io,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+banacci.fudawg.org,banacci.fudawg.org,"Silent relay",0,0,0,0,0,0,0,0
+beeswax.hivetalk.org,beeswax.hivetalk.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+bignot.es,bignot.es,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+bitchat.nostr1.com,bitchat.nostr1.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+bitcoin-china.communities.buzz.xyz,bitcoin-china.communities.buzz.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+bitcoinostr.duckdns.org,bitcoinostr.duckdns.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+bitstack.app,bitstack.app,"Paid relay",0,0,0,0,0,0,0,0
+blaastr.com,blaastr.com,"Paid relay",0,0,0,0,0,0,0,0
+blastr.smartflow.social,blastr.smartflow.social,"Paid relay",0,0,0,0,0,0,0,0
+blossom.cruxcoach.org,blossom.cruxcoach.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+blossom.sectiontwo.org,blossom.sectiontwo.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+bobbb.duckdns.org,bobbb.duckdns.org,"Silent relay",0,0,0,0,0,0,0,0
+bookmarks.relays.land,bookmarks.relays.land,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+bostr.erechorse.com,bostr.erechorse.com,"Aggregator, mirror or proxy",0,0,0,0,0,0,0,0
+brooklyn-mpegs-computational-discusses.trycloudflare.com,brooklyn-mpegs-computational-discusses.trycloudflare.com,"Unreachable relay",0,0,0,0,0,0,0,0
+budabit.nostr1.com,budabit.nostr1.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+builders-republic.spaces.coracle.social,builders-republic.spaces.coracle.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+bunker.vanderwarker.family,bunker.vanderwarker.family,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+buzz.100000000seconds.com,buzz.100000000seconds.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+buzz.adaklabs.ir,buzz.adaklabs.ir,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+buzz.akashatech.cloud,buzz.akashatech.cloud,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+buzz.cashu.space,buzz.cashu.space,"Silent relay",0,0,0,0,0,0,0,0
+buzz.einundzwanzig.space,buzz.einundzwanzig.space,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+buzz.k8s.one,buzz.k8s.one,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+buzz.nostr21.net,buzz.nostr21.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+buzz.relay.tools,buzz.relay.tools,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+buzzbuild.communities.buzz.xyz,buzzbuild.communities.buzz.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+cachapa.cc,cachapa.cc,"Silent relay",0,0,0,0,0,0,0,0
+cache.trustr.ing,cache.trustr.ing,"Silent relay",0,0,0,0,0,0,0,0
+cache1.primal.net,cache1.primal.net,"Silent relay",0,0,0,0,0,0,0,0
+cache2.primal.net,cache2.primal.net,"Silent relay",0,0,0,0,0,0,0,0
+cagliostr.compile-error.net,cagliostr.compile-error.net,"Unreachable relay",0,0,0,0,0,0,0,0
+canoe.coracle.social,canoe.coracle.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+carlismo.xyz,carlismo.xyz,"Silent relay",0,0,0,0,0,0,0,0
+cellibacy.scuba323.com,cellibacy.scuba323.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+cfrelay.haorendashu.workers.dev,cfrelay.haorendashu.workers.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+cfrelay.haorendashutest.workers.dev,cfrelay.haorendashutest.workers.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+cfrelay.puhcho.workers.dev,cfrelay.puhcho.workers.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+cfrelay.royalgarter.workers.dev,cfrelay.royalgarter.workers.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+cfrelay.snowcait.workers.dev,cfrelay.snowcait.workers.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+chat.bitcoinwalk.org,chat.bitcoinwalk.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+chat.ekou.app,chat.ekou.app,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+chat.frezzato.fr,chat.frezzato.fr,"Silent relay",0,0,0,0,0,0,0,0
+chat.fujilegend.xyz,chat.fujilegend.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+chat.srcz.one,chat.srcz.one,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+chat.tldr-btc.com,chat.tldr-btc.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+chat.virginiafreedom.tech,chat.virginiafreedom.tech,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+chat.wisp.talk,chat.wisp.talk,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+chillstr.nostr1.com,chillstr.nostr1.com,"Paid relay",0,0,0,0,0,0,0,0
+chorus.bonsai.com,chorus.bonsai.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+chorus.mikedilger.com,chorus.mikedilger.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+ciao.rinbal.de,ciao.rinbal.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+cinder-relay.jt0856.workers.dev,cinder-relay.jt0856.workers.dev,"Silent relay",0,0,0,0,0,0,0,0
+cloud9.feeds.relay.tools,cloud9.feeds.relay.tools,"Unreachable relay",0,0,0,0,0,0,0,0
+cloudflare-nostr-relay.noster.workers.dev,cloudflare-nostr-relay.noster.workers.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+code.srcz.one,code.srcz.one,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+community.ruxit.tech,community.ruxit.tech,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+comrelay.nostrdvm.com,comrelay.nostrdvm.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+crays.relays.nuts.cash,crays.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+creatr.nostr.wine,creatr.nostr.wine,"Silent relay",0,0,0,0,0,0,0,0
+cult.cash,cult.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+custom.fiatjaf.com,custom.fiatjaf.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+cyberspace.nostr1.com,cyberspace.nostr1.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+damus.communities.buzz.xyz,damus.communities.buzz.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+data.relay.vanderwarker.family,data.relay.vanderwarker.family,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+david.nostr1.com,david.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+dcosl.brainstorm.world,dcosl.brainstorm.world,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+deader.org,deader.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+declared-magazine-step-usd.trycloudflare.com,declared-magazine-step-usd.trycloudflare.com,"Unreachable relay",0,0,0,0,0,0,0,0
+desent.xyz,desent.xyz,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+detected-barn-oral-friends.trycloudflare.com,detected-barn-oral-friends.trycloudflare.com,"Unreachable relay",0,0,0,0,0,0,0,0
+dev-premium.nostreon.com,dev-premium.nostreon.com,"Silent relay",0,0,0,0,0,0,0,0
+dev.calendar-relay.edufeed.org,dev.calendar-relay.edufeed.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+dev.relay.aarpia.net,dev.relay.aarpia.net,"Silent relay",0,0,0,0,0,0,0,0
+devrelay.azzamo.net,devrelay.azzamo.net,"Silent relay",0,0,0,0,0,0,0,0
+directory.yabu.me,directory.yabu.me,"Silent relay",0,0,0,0,0,0,0,0
+distinct-reporter-javascript-hopkins.trycloudflare.com,distinct-reporter-javascript-hopkins.trycloudflare.com,"Silent relay",0,0,0,0,0,0,0,0
+dkkc.nostr1.com,dkkc.nostr1.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+dm.edufeed.org,dm.edufeed.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+dm.lana.is,dm.lana.is,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+dm.povoa.no,dm.povoa.no,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+dm.scuba323.com,dm.scuba323.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+dm1.zentext.me,dm1.zentext.me,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+dm2.nostr.box,dm2.nostr.box,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+dm3.npub.cx,dm3.npub.cx,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+dotplan.club,dotplan.club,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+drops.basspistol.org,drops.basspistol.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+edufeed.communities.buzz.xyz,edufeed.communities.buzz.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+el.bpoh.ru,el.bpoh.ru,"Silent relay",0,0,0,0,0,0,0,0
+eostagram.com,eostagram.com,"Silent relay",0,0,0,0,0,0,0,0
+epa-pete-arthritis-advocacy.trycloudflare.com,epa-pete-arthritis-advocacy.trycloudflare.com,"Unreachable relay",0,0,0,0,0,0,0,0
+essayist.decentnewsroom.com,essayist.decentnewsroom.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+eusebioargueta.duckdns.org,eusebioargueta.duckdns.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+explore.nextblock.city,explore.nextblock.city,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+fanfares.communities.buzz.xyz,fanfares.communities.buzz.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+fc-meyenheim.relays.nuts.cash,fc-meyenheim.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+feedback.relays.land,feedback.relays.land,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+feeds.nostrarchives.com,feeds.nostrarchives.com,"Silent relay",0,0,0,0,0,0,0,0
+fiatjaf.com,fiatjaf.com,"Silent relay",0,0,0,0,0,0,0,0
+filter.nostr.wine,filter.nostr.wine,"Paid relay",0,0,0,0,0,0,0,0
+flash.eurostr.eu,flash.eurostr.eu,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+freeewilll.xyz,freeewilll.xyz,"Unreachable relay",0,0,0,0,0,0,0,0
+frens.nostr1.com,frens.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+freyjas.org,freyjas.org,"Silent relay",0,0,0,0,0,0,0,0
+frjosh.nostr1.com,frjosh.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+futarchyhub.com,futarchyhub.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+garden.adamiskandar.com,garden.adamiskandar.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+gerritmn.synology.me,gerritmn.synology.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+git.btcforplebs.com,git.btcforplebs.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.buildinelsalvador.com,git.buildinelsalvador.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.firewisp.de,git.firewisp.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+git.hanshan.io,git.hanshan.io,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.nostrhub.io,git.nostrhub.io,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.paff.club,git.paff.club,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.scuba323.com,git.scuba323.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.shakespeare.diy,git.shakespeare.diy,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.shychat.lol,git.shychat.lol,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.sovit.xyz,git.sovit.xyz,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.sprovoost.nl,git.sprovoost.nl,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.svrgnlabs.com,git.svrgnlabs.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.tomos.education,git.tomos.education,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.upleb.uk,git.upleb.uk,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.wgtunnel.com,git.wgtunnel.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+git.wiskijak.lol,git.wiskijak.lol,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+gitnostr.com,gitnostr.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+gnostr.com,gnostr.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+goskatespots.nostr1.com,goskatespots.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+grasp.budabit.club,grasp.budabit.club,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+grasp.day.ag,grasp.day.ag,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+grasp.nomadshiba.me,grasp.nomadshiba.me,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+grasp.t5.st,grasp.t5.st,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+graz.bitcoinwalk.org,graz.bitcoinwalk.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+greensoul.space,greensoul.space,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+group.einundzwanzig.space,group.einundzwanzig.space,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+groups.edufeed.org,groups.edufeed.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+groups.hzrd149.com,groups.hzrd149.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+groups.lexingtonbitcoin.org,groups.lexingtonbitcoin.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+groups.satsdisco.com,groups.satsdisco.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+groups.sharegap.net,groups.sharegap.net,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+groups.yugoatobe.com,groups.yugoatobe.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+h.600.wtf,h.600.wtf,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.1gn15.com,haven.1gn15.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.aaro.cc,haven.aaro.cc,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.calva.dev,haven.calva.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.danconwaydev.com,haven.danconwaydev.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.eternal.gdn,haven.eternal.gdn,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.infinityover21.org,haven.infinityover21.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.jonmartins.com,haven.jonmartins.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.laoc.xyz,haven.laoc.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.nostrsec.net,haven.nostrsec.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.permanerd.com,haven.permanerd.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.rafaelxmr.com,haven.rafaelxmr.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.relayted.de,haven.relayted.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.ronniesamuel.com,haven.ronniesamuel.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.sdbitcoiners.com,haven.sdbitcoiners.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.slidestr.net,haven.slidestr.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.soundhsa.com,haven.soundhsa.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.sovereignengineering.io,haven.sovereignengineering.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+haven.superfriends.online,haven.superfriends.online,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+hbr.coracle.social,hbr.coracle.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+hiftyco.duckdns.org,hiftyco.duckdns.org,"Unreachable relay",0,0,0,0,0,0,0,0
+hist.nostr.land,hist.nostr.land,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+hodlbod.coracle.social,hodlbod.coracle.social,"Unreachable relay",0,0,0,0,0,0,0,0
+holyfit.scuba323.com,holyfit.scuba323.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+hornetstorage.net,hornetstorage.net,"Unreachable relay",0,0,0,0,0,0,0,0
+hpc-consult.com,hpc-consult.com,"Silent relay",0,0,0,0,0,0,0,0
+hsuite-nostr-relay.hbarsuite.workers.dev,hsuite-nostr-relay.hbarsuite.workers.dev,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+imp.relays.land,imp.relays.land,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+impromptu.relays.land,impromptu.relays.land,"Silent relay",0,0,0,0,0,0,0,0
+inbox-nos-1.azteq.online,inbox-nos-1.azteq.online,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+inbox.azzamo.net,inbox.azzamo.net,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+inbox.bitcoinwalk.org,inbox.bitcoinwalk.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+inbox.cyphernomad.com,inbox.cyphernomad.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+inbox.flectos.com,inbox.flectos.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+inbox.mycelium.social,inbox.mycelium.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+inbox.nostr.wine,inbox.nostr.wine,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+inbox.scuba323.com,inbox.scuba323.com,"Silent relay",0,0,0,0,0,0,0,0
+inbox.spamspamspamspam.rest,inbox.spamspamspamspam.rest,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+index.hzrd149.com,index.hzrd149.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+index.ngit.dev,index.ngit.dev,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+indexer.coracle.social,indexer.coracle.social,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+indexer.nostrarchives.com,indexer.nostrarchives.com,"Silent relay",0,0,0,0,0,0,0,0
+infinity-essentiel.digitalforlifeagency.workers.dev,infinity-essentiel.digitalforlifeagency.workers.dev,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+infinity-radio-relay.digitalforlifeagency.workers.dev,infinity-radio-relay.digitalforlifeagency.workers.dev,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+infinity-signal-relay.digitalforlifeagency.workers.dev,infinity-signal-relay.digitalforlifeagency.workers.dev,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+intact-relay.pages.dev,intact-relay.pages.dev,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+internal.coracle.social,internal.coracle.social,"Unreachable relay",0,0,0,0,0,0,0,0
+invillage-outvillage.com,invillage-outvillage.com,"Silent relay",0,0,0,0,0,0,0,0
+ipv6.nostr.wirednet.jp,ipv6.nostr.wirednet.jp,"Unreachable relay",0,0,0,0,0,0,0,0
+jaunters.basspistol.org,jaunters.basspistol.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+just.my2sats.xyz,just.my2sats.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+kanagrovv.kozow.com,kanagrovv.kozow.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+kasztanowa.bieda.it,kasztanowa.bieda.it,"Silent relay",0,0,0,0,0,0,0,0
+kevinwilliam.nostr1.com,kevinwilliam.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+kingside-easel.exe.xyz,kingside-easel.exe.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+kirsten-swasey.spaces.flotilla.social,kirsten-swasey.spaces.flotilla.social,"Silent relay",0,0,0,0,0,0,0,0
+kiwibuilders.nostr21.net,kiwibuilders.nostr21.net,"Unreachable relay",0,0,0,0,0,0,0,0
+kotukonostr.onrender.com,kotukonostr.onrender.com,"Silent relay",0,0,0,0,0,0,0,0
+kta.kiber-ai.ru,kta.kiber-ai.ru,"Silent relay",0,0,0,0,0,0,0,0
+kyrn-relay-756959197711.us-east1.run.app,kyrn-relay-756959197711.us-east1.run.app,"Unreachable relay",0,0,0,0,0,0,0,0
+laboratory.spaces.flotilla.social,laboratory.spaces.flotilla.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+lacrypta-relay.obelisk.ar,lacrypta-relay.obelisk.ar,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+leeten.basspistol.org,leeten.basspistol.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+lens-demo.feeds.relay.tools,lens-demo.feeds.relay.tools,"Unreachable relay",0,0,0,0,0,0,0,0
+letsbalance.world,letsbalance.world,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+lightweb.opik.net,lightweb.opik.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+livechat.livelier.live,livechat.livelier.live,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+livestream.livelier.live,livestream.livelier.live,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+llbeans.rantingandraving.fyi,llbeans.rantingandraving.fyi,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+lnb.bolverker.com,lnb.bolverker.com,"Silent relay",0,0,0,0,0,0,0,0
+lnbits.l484.com,lnbits.l484.com,"Unreachable relay",0,0,0,0,0,0,0,0
+lnbits.moizen.xyz,lnbits.moizen.xyz,"Silent relay",0,0,0,0,0,0,0,0
+lockbox.relays.land,lockbox.relays.land,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+loli.church,loli.church,"Silent relay",0,0,0,0,0,0,0,0
+lolicon.monster,lolicon.monster,"Silent relay",0,0,0,0,0,0,0,0
+lunchbox.sandwich.farm,lunchbox.sandwich.farm,"Silent relay",0,0,0,0,0,0,0,0
+m.nostr.bar,m.nostr.bar,"Unreachable relay",0,0,0,0,0,0,0,0
+m1-mini.taildeef51.ts.net,m1-mini.taildeef51.ts.net,"Silent relay",0,0,0,0,0,0,0,0
+mac.tailf7c7be.ts.net,mac.tailf7c7be.ts.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+madeira.bitcoinwalk.org,madeira.bitcoinwalk.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+mammut.nostr.info,mammut.nostr.info,"Paid relay",0,0,0,0,0,0,0,0
+marmot.nostr.self-determined.de,marmot.nostr.self-determined.de,"Silent relay",0,0,0,0,0,0,0,0
+mates.btchushbox.com,mates.btchushbox.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+mcfamily.social,mcfamily.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+members.zap.cooking,members.zap.cooking,"Silent relay",0,0,0,0,0,0,0,0
+men-celebrity-furthermore-trunk.trycloudflare.com,men-celebrity-furthermore-trunk.trycloudflare.com,"Unreachable relay",0,0,0,0,0,0,0,0
+mercury-relay.imwald.eu,mercury-relay.imwald.eu,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+merrcurrup.railway.app,merrcurrup.railway.app,"Silent relay",0,0,0,0,0,0,0,0
+messaging.coracle.social,messaging.coracle.social,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+meta.spaces.coracle.social,meta.spaces.coracle.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+miis-tourisme.relays.nuts.cash,miis-tourisme.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+minnesota-closure-appreciation-mat.trycloudflare.com,minnesota-closure-appreciation-mat.trycloudflare.com,"Silent relay",0,0,0,0,0,0,0,0
+miss-tourisma.relays.nuts.cash,miss-tourisma.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+miss-tourisme.relays.nuts.cash,miss-tourisme.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+misskey.04.si,misskey.04.si,"Silent relay",0,0,0,0,0,0,0,0
+misskey.art,misskey.art,"Silent relay",0,0,0,0,0,0,0,0
+misskey.cloud,misskey.cloud,"Silent relay",0,0,0,0,0,0,0,0
+misskey.design,misskey.design,"Silent relay",0,0,0,0,0,0,0,0
+misskey.gothloli.club,misskey.gothloli.club,"Silent relay",0,0,0,0,0,0,0,0
+misskey.io,misskey.io,"Silent relay",0,0,0,0,0,0,0,0
+misskey.social,misskey.social,"Silent relay",0,0,0,0,0,0,0,0
+misskey.systems,misskey.systems,"Silent relay",0,0,0,0,0,0,0,0
+misskey.takehi.to,misskey.takehi.to,"Silent relay",0,0,0,0,0,0,0,0
+misskey.yukineko.me,misskey.yukineko.me,"Silent relay",0,0,0,0,0,0,0,0
+monitorlizard.nostr1.com,monitorlizard.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+months-emotions-euro-decided.trycloudflare.com,months-emotions-euro-decided.trycloudflare.com,"Unreachable relay",0,0,0,0,0,0,0,0
+moon-club.relays.nuts.cash,moon-club.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+moonshot.relays.nuts.cash,moonshot.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+moonyoon0000.nostr1.com,moonyoon0000.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+mostro-p2p.tech,mostro-p2p.tech,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+muxstr.northwest.io,muxstr.northwest.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+mwaters.vinculum0.net,mwaters.vinculum0.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+mysats.xyz,mysats.xyz,"Silent relay",0,0,0,0,0,0,0,0
+myvoiceourstory.org,myvoiceourstory.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+n.ka.st,n.ka.st,"Silent relay",0,0,0,0,0,0,0,0
+n1.a2.cloud-ip.cc,n1.a2.cloud-ip.cc,"Unreachable relay",0,0,0,0,0,0,0,0
+namgoongjiwoo.nostr1.com,namgoongjiwoo.nostr1.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nas01xanthosnet.synology.me,nas01xanthosnet.synology.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+natrejlu.si,natrejlu.si,"Silent relay",0,0,0,0,0,0,0,0
+next.nsite.run,next.nsite.run,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+ngit.danconwaydev.com,ngit.danconwaydev.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+ngit.slidestr.net,ngit.slidestr.net,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+ngit.yiff.tech,ngit.yiff.tech,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+ngome.feeds.relay.tools,ngome.feeds.relay.tools,"Unreachable relay",0,0,0,0,0,0,0,0
+nip17.com,nip17.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nip17.unsaltedbutter.ai,nip17.unsaltedbutter.ai,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nip29-relay.compile-error.net,nip29-relay.compile-error.net,"Unreachable relay",0,0,0,0,0,0,0,0
+nip85.brainstorm.world,nip85.brainstorm.world,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nip85.nostr1.com,nip85.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+node.feeds.relay.tools,node.feeds.relay.tools,"Unreachable relay",0,0,0,0,0,0,0,0
+nom.zenon.tv,nom.zenon.tv,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+norelay.org,norelay.org,"Unreachable relay",0,0,0,0,0,0,0,0
+nos.nth.io,nos.nth.io,"Silent relay",0,0,0,0,0,0,0,0
+nos.zct-mrl.com,nos.zct-mrl.com,"Silent relay",0,0,0,0,0,0,0,0
+nosmero.com,nosmero.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nosrelay.darkcorner.online,nosrelay.darkcorner.online,"Unreachable relay",0,0,0,0,0,0,0,0
+nost.xp.dog,nost.xp.dog,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-01.digitaler-aktivist.org,nostr-01.digitaler-aktivist.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-02.digitaler-aktivist.org,nostr-02.digitaler-aktivist.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-kyomu-haskell.onrender.com,nostr-kyomu-haskell.onrender.com,"Silent relay",0,0,0,0,0,0,0,0
+nostr-pr01.redscrypt.org,nostr-pr01.redscrypt.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-pr04.redscrypt.org,nostr-pr04.redscrypt.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-privrelay.mamemo.online,nostr-privrelay.mamemo.online,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-relay.algotech.io,nostr-relay.algotech.io,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr-relay.bitcoin.ninja,nostr-relay.bitcoin.ninja,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-relay.cobaltorb.com,nostr-relay.cobaltorb.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-relay.derekross.me,nostr-relay.derekross.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-relay.dont-panic.dev,nostr-relay.dont-panic.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-relay.haruharutv.jp,nostr-relay.haruharutv.jp,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-relay.irgenius.org,nostr-relay.irgenius.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-relay.jabato.space,nostr-relay.jabato.space,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-relay.moctane.net,nostr-relay.moctane.net,"Silent relay",0,0,0,0,0,0,0,0
+nostr-relay.moe.gift,nostr-relay.moe.gift,"Silent relay",0,0,0,0,0,0,0,0
+nostr-relayflare.enpitsulin.workers.dev,nostr-relayflare.enpitsulin.workers.dev,"Silent relay",0,0,0,0,0,0,0,0
+nostr-rs-relay-ishosta.phamthanh.me,nostr-rs-relay-ishosta.phamthanh.me,"Silent relay",0,0,0,0,0,0,0,0
+nostr-rs-relay.djorivaltech.com,nostr-rs-relay.djorivaltech.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-rs-relay.dwnode.net,nostr-rs-relay.dwnode.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr-verif.slothy.win,nostr-verif.slothy.win,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.001.j5s9.dev,nostr.001.j5s9.dev,"Silent relay",0,0,0,0,0,0,0,0
+nostr.1312.media,nostr.1312.media,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.1f52b.xyz,nostr.1f52b.xyz,"Silent relay",0,0,0,0,0,0,0,0
+nostr.20pl.top,nostr.20pl.top,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.21mio.space,nostr.21mio.space,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.256k1.dev,nostr.256k1.dev,"Silent relay",0,0,0,0,0,0,0,0
+nostr.438b.net,nostr.438b.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.4rs.nl,nostr.4rs.nl,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.8777.ch,nostr.8777.ch,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.aigars.digital,nostr.aigars.digital,"Silent relay",0,0,0,0,0,0,0,0
+nostr.aktech.fr,nostr.aktech.fr,"Silent relay",0,0,0,0,0,0,0,0
+nostr.alexanarcho.live,nostr.alexanarcho.live,"Silent relay",0,0,0,0,0,0,0,0
+nostr.aruku.ovh,nostr.aruku.ovh,"Silent relay",0,0,0,0,0,0,0,0
+nostr.asdf.mx,nostr.asdf.mx,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.awhb.dev,nostr.awhb.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.badboysconvention.com,nostr.badboysconvention.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.bch.ninja,nostr.bch.ninja,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nostr.bitpunk.fm,nostr.bitpunk.fm,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.biu.im,nostr.biu.im,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.bloodymental.com,nostr.bloodymental.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.bradorr.com,nostr.bradorr.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.briansunter.com,nostr.briansunter.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.brightside.guide,nostr.brightside.guide,"Silent relay",0,0,0,0,0,0,0,0
+nostr.brylly.com,nostr.brylly.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.btcforgens.com,nostr.btcforgens.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.byteloop.tech,nostr.byteloop.tech,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.caramboo.com,nostr.caramboo.com,"Silent relay",0,0,0,0,0,0,0,0
+nostr.cashlessthailand.com,nostr.cashlessthailand.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.choe.kr,nostr.choe.kr,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.chvaja.cz,nostr.chvaja.cz,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nostr.cizmar.net,nostr.cizmar.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.cloud.vinney.xyz,nostr.cloud.vinney.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.cloudnalu.com,nostr.cloudnalu.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.cltrrd.us,nostr.cltrrd.us,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.codonaft.com,nostr.codonaft.com,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.compile-error.net,nostr.compile-error.net,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.consciencia.dev.br,nostr.consciencia.dev.br,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.cruncher.com,nostr.cruncher.com,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.cxplay.org,nostr.cxplay.org,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.damupi.com,nostr.damupi.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.dbtc.link,nostr.dbtc.link,"Silent relay",0,0,0,0,0,0,0,0
+nostr.derogab.com,nostr.derogab.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.dluciv.name,nostr.dluciv.name,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.dontyou.click,nostr.dontyou.click,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.easydns.ca,nostr.easydns.ca,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.emanuelegori.uno,nostr.emanuelegori.uno,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.enpitsulin.xyz,nostr.enpitsulin.xyz,"Silent relay",0,0,0,0,0,0,0,0
+nostr.faust.duckdns.org,nostr.faust.duckdns.org,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.floscodes.net,nostr.floscodes.net,"Silent relay",0,0,0,0,0,0,0,0
+nostr.frostr.xyz,nostr.frostr.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.gravitywell.xyz,nostr.gravitywell.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.guion.io,nostr.guion.io,"Silent relay",0,0,0,0,0,0,0,0
+nostr.hashi.sbs,nostr.hashi.sbs,"Paid relay",0,0,0,0,0,0,0,0
+nostr.heartsoulmindgarden.com,nostr.heartsoulmindgarden.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.heavyrubberslave.com,nostr.heavyrubberslave.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.hekster.org,nostr.hekster.org,"Silent relay",0,0,0,0,0,0,0,0
+nostr.highway15.net,nostr.highway15.net,"Silent relay",0,0,0,0,0,0,0,0
+nostr.hiharding.com,nostr.hiharding.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.hybner.org,nostr.hybner.org,"Silent relay",0,0,0,0,0,0,0,0
+nostr.ichigo.everydayimshuflin.com,nostr.ichigo.everydayimshuflin.com,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.ides.club,nostr.ides.club,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.ingwie.me,nostr.ingwie.me,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.intrepid18.com,nostr.intrepid18.com,"Silent relay",0,0,0,0,0,0,0,0
+nostr.janx.com,nostr.janx.com,"Silent relay",0,0,0,0,0,0,0,0
+nostr.jcloud.es,nostr.jcloud.es,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.jeromesuider.fr,nostr.jeromesuider.fr,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.jerryiscat.one,nostr.jerryiscat.one,"Paid relay",0,0,0,0,0,0,0,0
+nostr.kalevios.com,nostr.kalevios.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.kaputtgart.social,nostr.kaputtgart.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.kfx.fr,nostr.kfx.fr,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.klepak.net,nostr.klepak.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.koning-degraaf.nl,nostr.koning-degraaf.nl,"Paid relay",0,0,0,0,0,0,0,0
+nostr.kosmos.org,nostr.kosmos.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.l00p.org,nostr.l00p.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.last.nl,nostr.last.nl,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.lifelog.be,nostr.lifelog.be,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.linke.de,nostr.linke.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.ljungkvist.se,nostr.ljungkvist.se,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.ln.ruxit.tech,nostr.ln.ruxit.tech,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.lopp.social,nostr.lopp.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.lorentz.is,nostr.lorentz.is,"Silent relay",0,0,0,0,0,0,0,0
+nostr.ltd,nostr.ltd,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.mailbox.bz,nostr.mailbox.bz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.mannuk.rocks,nostr.mannuk.rocks,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.mas-family.eu,nostr.mas-family.eu,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.mintradar.org,nostr.mintradar.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nostr.mitchelltribe.com,nostr.mitchelltribe.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.myshosholoza.co.za,nostr.myshosholoza.co.za,"Silent relay",0,0,0,0,0,0,0,0
+nostr.na.social,nostr.na.social,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.neilalexander.dev,nostr.neilalexander.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.noones.com,nostr.noones.com,"Silent relay",0,0,0,0,0,0,0,0
+nostr.nostrmailserver.uid.ovh,nostr.nostrmailserver.uid.ovh,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nostr.nothing.is-lost.org,nostr.nothing.is-lost.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.notribe.net,nostr.notribe.net,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.onbitcoinstandard.com,nostr.onbitcoinstandard.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.pagcoin.org,nostr.pagcoin.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.plantroon.com,nostr.plantroon.com,"Silent relay",0,0,0,0,0,0,0,0
+nostr.polyserv.xyz,nostr.polyserv.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.psychoet.nexus,nostr.psychoet.nexus,"Silent relay",0,0,0,0,0,0,0,0
+nostr.purpura.cloud,nostr.purpura.cloud,"Silent relay",0,0,0,0,0,0,0,0
+nostr.reelnetwork.eu,nostr.reelnetwork.eu,"Paid relay",0,0,0,0,0,0,0,0
+nostr.rikmeijer.nl,nostr.rikmeijer.nl,"Silent relay",0,0,0,0,0,0,0,0
+nostr.rkus.se,nostr.rkus.se,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.robban.eu,nostr.robban.eu,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.robosats.org,nostr.robosats.org,"Silent relay",0,0,0,0,0,0,0,0
+nostr.rosenbaum.se,nostr.rosenbaum.se,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.rubberdoll.cc,nostr.rubberdoll.cc,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.satoshi.si,nostr.satoshi.si,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.se7enz.com,nostr.se7enz.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.sebastix.dev,nostr.sebastix.dev,"Paid relay",0,0,0,0,0,0,0,0
+nostr.sectiontwo.org,nostr.sectiontwo.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.sgiath.dev,nostr.sgiath.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.slothy.win,nostr.slothy.win,"Paid relay",0,0,0,0,0,0,0,0
+nostr.souverain.ovh,nostr.souverain.ovh,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.sovransystems.com,nostr.sovransystems.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.spaceshell.xyz,nostr.spaceshell.xyz,"Silent relay",0,0,0,0,0,0,0,0
+nostr.sprovoost.nl,nostr.sprovoost.nl,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.srv1664075.hstgr.cloud,nostr.srv1664075.hstgr.cloud,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.starhold.app,nostr.starhold.app,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.stgoste.de,nostr.stgoste.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.strelok.spb.ru,nostr.strelok.spb.ru,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.stservices.io,nostr.stservices.io,"Silent relay",0,0,0,0,0,0,0,0
+nostr.stupleb.xyz,nostr.stupleb.xyz,"Paid relay",0,0,0,0,0,0,0,0
+nostr.t-rg.ws,nostr.t-rg.ws,"Paid relay",0,0,0,0,0,0,0,0
+nostr.tadryanom.me,nostr.tadryanom.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.takasaki.dev,nostr.takasaki.dev,"Silent relay",0,0,0,0,0,0,0,0
+nostr.tgcs.com.au,nostr.tgcs.com.au,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.thank.eu,nostr.thank.eu,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.thurk.org,nostr.thurk.org,"Silent relay",0,0,0,0,0,0,0,0
+nostr.tira.cc,nostr.tira.cc,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.tools.global.id,nostr.tools.global.id,"Silent relay",0,0,0,0,0,0,0,0
+nostr.trcjr.xyz,nostr.trcjr.xyz,"Silent relay",0,0,0,0,0,0,0,0
+nostr.typenull.net,nostr.typenull.net,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.ussenterprise.xyz,nostr.ussenterprise.xyz,"Silent relay",0,0,0,0,0,0,0,0
+nostr.v6.army,nostr.v6.army,"Silent relay",0,0,0,0,0,0,0,0
+nostr.viles.info,nostr.viles.info,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr.woopod.com,nostr.woopod.com,"Unreachable relay",0,0,0,0,0,0,0,0
+nostr.x-sm.net,nostr.x-sm.net,"Silent relay",0,0,0,0,0,0,0,0
+nostr.zeroflux.net,nostr.zeroflux.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr01.counterclockwise.io,nostr01.counterclockwise.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostr1.bananabit.net,nostr1.bananabit.net,"Silent relay",0,0,0,0,0,0,0,0
+nostrage.com,nostrage.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostrale.csirt.toscana.it,nostrale.csirt.toscana.it,"Unreachable relay",0,0,0,0,0,0,0,0
+nostream-production-643a.up.railway.app,nostream-production-643a.up.railway.app,"Paid relay",0,0,0,0,0,0,0,0
+nostream.byteloop.tech,nostream.byteloop.tech,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostream.macewan.nz,nostream.macewan.nz,"Paid relay",0,0,0,0,0,0,0,0
+nostril.cam,nostril.cam,"Paid relay",0,0,0,0,0,0,0,0
+nostrizer.com,nostrizer.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nostrja-kari-nip50.heguro.com,nostrja-kari-nip50.heguro.com,"Silent relay",0,0,0,0,0,0,0,0
+nostrmxn.lulus.com.mx,nostrmxn.lulus.com.mx,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nostrrelay.com,nostrrelay.com,"Silent relay",0,0,0,0,0,0,0,0
+nostrsgp.notribe.net,nostrsgp.notribe.net,"Silent relay",0,0,0,0,0,0,0,0
+nostrum.satoshinakamoto.win,nostrum.satoshinakamoto.win,"Unreachable relay",0,0,0,0,0,0,0,0
+notafbihoneypotrelay.com,notafbihoneypotrelay.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+notehp.tailad9b8f.ts.net,notehp.tailad9b8f.ts.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+notify.damus.io,notify.damus.io,"Silent relay",0,0,0,0,0,0,0,0
+novoa.nagoya,novoa.nagoya,"Silent relay",0,0,0,0,0,0,0,0
+npub1zapsats.relays.nuts.cash,npub1zapsats.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nr.jianyu.net,nr.jianyu.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nr.rosano.ca,nr.rosano.ca,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nr1.breez.technology,nr1.breez.technology,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nrelay.pubnostr.com,nrelay.pubnostr.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nrs-02.darkcloudarcade.com,nrs-02.darkcloudarcade.com,"Unreachable relay",0,0,0,0,0,0,0,0
+nrs.primal.net,nrs.primal.net,"Unreachable relay",0,0,0,0,0,0,0,0
+nsite.run,nsite.run,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nstr.utn.lol,nstr.utn.lol,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+nunlock.scuba323.com,nunlock.scuba323.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nwc.nostr1.com,nwc.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+nwc.primal.net,nwc.primal.net,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nwc.scuba323.com,nwc.scuba323.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+nwclay.paywithflash.com,nwclay.paywithflash.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+o-gits.com,o-gits.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+okn.czas.plus,okn.czas.plus,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+ol.spaces.coracle.social,ol.spaces.coracle.social,"Silent relay",0,0,0,0,0,0,0,0
+open-source-europe.spaces.coracle.social,open-source-europe.spaces.coracle.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+opentradingpost.com,opentradingpost.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+osmu.spaces.coracle.social,osmu.spaces.coracle.social,"Silent relay",0,0,0,0,0,0,0,0
+outbox.cyphernomad.com,outbox.cyphernomad.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+outbox.matthewmccarty.com,outbox.matthewmccarty.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+outbox.relay.btcmap.org,outbox.relay.btcmap.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+package-packard-andrews-tommy.trycloudflare.com,package-packard-andrews-tommy.trycloudflare.com,"Silent relay",0,0,0,0,0,0,0,0
+paid-relay.nostr.blockhenge.com,paid-relay.nostr.blockhenge.com,"Paid relay",0,0,0,0,0,0,0,0
+paid.no.str.cr,paid.no.str.cr,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+paid.nostrfeed.com,paid.nostrfeed.com,"Paid relay",0,0,0,0,0,0,0,0
+pan0ptes.xyz,pan0ptes.xyz,"Silent relay",0,0,0,0,0,0,0,0
+pantry.zap.cooking,pantry.zap.cooking,"Silent relay",0,0,0,0,0,0,0,0
+personal.relays.land,personal.relays.land,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+pl.nostr.sbs,pl.nostr.sbs,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+plays-composite-arabic-courier.trycloudflare.com,plays-composite-arabic-courier.trycloudflare.com,"Unreachable relay",0,0,0,0,0,0,0,0
+playx.taile277f6.ts.net,playx.taile277f6.ts.net,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+pnostr.self-determined.de,pnostr.self-determined.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+podsystems.nostr1.com,podsystems.nostr1.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+poe.nostr1.com,poe.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+pomegranate.slothy.win,pomegranate.slothy.win,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+portal-relay.pareto.space,portal-relay.pareto.space,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+premis.one,premis.one,"Silent relay",0,0,0,0,0,0,0,0
+premium.nostr.bar,premium.nostr.bar,"Silent relay",0,0,0,0,0,0,0,0
+premium.nostreon.com,premium.nostreon.com,"Silent relay",0,0,0,0,0,0,0,0
+premium.yakihonne.com,premium.yakihonne.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+private.beginningend.com,private.beginningend.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+private.code.srcz.one,private.code.srcz.one,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+private.cyphernomad.com,private.cyphernomad.com,"Silent relay",0,0,0,0,0,0,0,0
+private.nostr.bar,private.nostr.bar,"Unreachable relay",0,0,0,0,0,0,0,0
+prl.plus,prl.plus,"Aggregator, mirror or proxy",0,0,0,0,0,0,0,0
+problematic.network,problematic.network,"Silent relay",0,0,0,0,0,0,0,0
+profiles.nostr1.com,profiles.nostr1.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+profiles.nostrver.se,profiles.nostrver.se,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+promenade.fiatjaf.com,promenade.fiatjaf.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+public.obelisk.ar,public.obelisk.ar,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+publico.159-54-134-72.sslip.io,publico.159-54-134-72.sslip.io,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+purplepag.es,purplepag.es,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+push.services.mozilla.com,push.services.mozilla.com,"Silent relay",0,0,0,0,0,0,0,0
+push.solife.me,push.solife.me,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+pyramid.dns7.top,pyramid.dns7.top,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+pyramid.kozow.com,pyramid.kozow.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+pyramid.moseler.info,pyramid.moseler.info,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+pyramid.solomonstr.com,pyramid.solomonstr.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+pyramints.kozow.com,pyramints.kozow.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+quietplace.xyz,quietplace.xyz,"Silent relay",0,0,0,0,0,0,0,0
+r.alphaama.com,r.alphaama.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+raspberry.nostrcloud.com,raspberry.nostrcloud.com,"Unreachable relay",0,0,0,0,0,0,0,0
+rd.feeds.relay.tools,rd.feeds.relay.tools,"Unreachable relay",0,0,0,0,0,0,0,0
+realy.130601.xyz,realy.130601.xyz,"Silent relay",0,0,0,0,0,0,0,0
+reedvpn.asuscomm.com,reedvpn.asuscomm.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+regulation-manufacturing-msie-locate.trycloudflare.com,regulation-manufacturing-msie-locate.trycloudflare.com,"Silent relay",0,0,0,0,0,0,0,0
+relay-arg.zombi.cloudrodion.com,relay-arg.zombi.cloudrodion.com,"Silent relay",0,0,0,0,0,0,0,0
+relay-can.zombi.cloudrodion.com,relay-can.zombi.cloudrodion.com,"Silent relay",0,0,0,0,0,0,0,0
+relay-eu.ustun.pro,relay-eu.ustun.pro,"Silent relay",0,0,0,0,0,0,0,0
+relay-fra.zombi.cloudrodion.com,relay-fra.zombi.cloudrodion.com,"Silent relay",0,0,0,0,0,0,0,0
+relay-na.pelican360.group,relay-na.pelican360.group,"Unreachable relay",0,0,0,0,0,0,0,0
+relay-nostr.0xti.com,relay-nostr.0xti.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay-nwc.rizful.com,relay-nwc.rizful.com,"Silent relay",0,0,0,0,0,0,0,0
+relay-op.nostr1.com,relay-op.nostr1.com,"Paid relay",0,0,0,0,0,0,0,0
+relay-strfry.staging.dvines.org,relay-strfry.staging.dvines.org,"Silent relay",0,0,0,0,0,0,0,0
+relay-test.neutronx.com,relay-test.neutronx.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay-testnet.k8s.layer3.news,relay-testnet.k8s.layer3.news,"Unreachable relay",0,0,0,0,0,0,0,0
+relay-us.zombi.cloudrodion.com,relay-us.zombi.cloudrodion.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.0xprivacy.online,relay.0xprivacy.online,"Paid relay",0,0,0,0,0,0,0,0
+relay.1in7.com,relay.1in7.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.235421.xyz,relay.235421.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.454474.xyz,relay.454474.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.757btc.org,relay.757btc.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.7580.nl,relay.7580.nl,"Silent relay",0,0,0,0,0,0,0,0
+relay.aftersync.com.br,relay.aftersync.com.br,"Silent relay",0,0,0,0,0,0,0,0
+relay.agilesolutionlabs.com,relay.agilesolutionlabs.com,"Paid relay",0,0,0,0,0,0,0,0
+relay.albylabs.com,relay.albylabs.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.allsocial.me,relay.allsocial.me,"Silent relay",0,0,0,0,0,0,0,0
+relay.andotherstuff.org,relay.andotherstuff.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.anonymousgreen.com,relay.anonymousgreen.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.anzenkodo.workers.dev,relay.anzenkodo.workers.dev,"Silent relay",0,0,0,0,0,0,0,0
+relay.arcanican.is,relay.arcanican.is,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.argw.com,relay.argw.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.armada.buzz,relay.armada.buzz,"Silent relay",0,0,0,0,0,0,0,0
+relay.assurcast.com,relay.assurcast.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.babd.pub,relay.babd.pub,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.bankless.at,relay.bankless.at,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.bao.network,relay.bao.network,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.basedboys.club,relay.basedboys.club,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.belfry.sh,relay.belfry.sh,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.benthecarman.com,relay.benthecarman.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.beta.fogtype.com,relay.beta.fogtype.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.bitcoinaudio.co,relay.bitcoinaudio.co,"Paid relay",0,0,0,0,0,0,0,0
+relay.bitcoinbazar.fr,relay.bitcoinbazar.fr,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.bithome.site,relay.bithome.site,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.bitmacro.io,relay.bitmacro.io,"Paid relay",0,0,0,0,0,0,0,0
+relay.bitmaxis.com,relay.bitmaxis.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.bongbong.com,relay.bongbong.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.bornheimer.app,relay.bornheimer.app,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.br-ln.com,relay.br-ln.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.bramm.xyz,relay.bramm.xyz,"Silent relay",0,0,0,0,0,0,0,0
+relay.braydon.com,relay.braydon.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.buildinelsalvador.com,relay.buildinelsalvador.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.bulbasaur.fun,relay.bulbasaur.fun,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.bulletinboard.online,relay.bulletinboard.online,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.c12r.de,relay.c12r.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.cameri.dev,relay.cameri.dev,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.caramboo.com,relay.caramboo.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.cashumints.space,relay.cashumints.space,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.cdnsoft.net,relay.cdnsoft.net,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.celeborn.de,relay.celeborn.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.cesarbgoncalves.com.br,relay.cesarbgoncalves.com.br,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.chiefmonkey.art,relay.chiefmonkey.art,"Silent relay",0,0,0,0,0,0,0,0
+relay.chorus.community,relay.chorus.community,"Silent relay",0,0,0,0,0,0,0,0
+relay.circum.space,relay.circum.space,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.cladonia.net,relay.cladonia.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.cochisefreedom.tech,relay.cochisefreedom.tech,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.cocu.la,relay.cocu.la,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.coinjoin.nl,relay.coinjoin.nl,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.colbeckserver.com,relay.colbeckserver.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.commonshub.brussels,relay.commonshub.brussels,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.contextvm.org,relay.contextvm.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.copper-idea.com,relay.copper-idea.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.corvusnostr.org,relay.corvusnostr.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.cosmicbolt.net,relay.cosmicbolt.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.courachat.org,relay.courachat.org,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.crostr.com,relay.crostr.com,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.cytra.ir,relay.cytra.ir,"Silent relay",0,0,0,0,0,0,0,0
+relay.d11n.net,relay.d11n.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.daann.xyz,relay.daann.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.daniel.camera,relay.daniel.camera,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.daniella.io,relay.daniella.io,"Silent relay",0,0,0,0,0,0,0,0
+relay.dapsnostrrelay.xyz,relay.dapsnostrrelay.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.das.casa,relay.das.casa,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.davidcoen.it,relay.davidcoen.it,"Paid relay",0,0,0,0,0,0,0,0
+relay.day.ag,relay.day.ag,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.dev.fedibtc.com,relay.dev.fedibtc.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.devvul.com,relay.devvul.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.dibs.xyz,relay.dibs.xyz,"Silent relay",0,0,0,0,0,0,0,0
+relay.dirigobtc.org,relay.dirigobtc.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.dojopop.live,relay.dojopop.live,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.dolu.dev,relay.dolu.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.drss.io,relay.drss.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.dvadsatjeden.org,relay.dvadsatjeden.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.dwadziesciajeden.pl,relay.dwadziesciajeden.pl,"Silent relay",0,0,0,0,0,0,0,0
+relay.editwentyone.net,relay.editwentyone.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.elisym.network,relay.elisym.network,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.eu.whitenoise.chat,relay.eu.whitenoise.chat,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.eventindex.space,relay.eventindex.space,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.fantomo.de,relay.fantomo.de,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.fckstate.net,relay.fckstate.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.firewisp.de,relay.firewisp.de,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.fizx.uk,relay.fizx.uk,"Silent relay",0,0,0,0,0,0,0,0
+relay.flain.win,relay.flain.win,"Silent relay",0,0,0,0,0,0,0,0
+relay.fleetmesh.org,relay.fleetmesh.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.floof.sbs,relay.floof.sbs,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.floonet.dev,relay.floonet.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.fognode.xyz,relay.fognode.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.foss.casa,relay.foss.casa,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.fredati.ch,relay.fredati.ch,"Silent relay",0,0,0,0,0,0,0,0
+relay.freely.kdns.fr,relay.freely.kdns.fr,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.freeplace.nl,relay.freeplace.nl,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.frontiercrown.com,relay.frontiercrown.com,"Paid relay",0,0,0,0,0,0,0,0
+relay.froth.zone,relay.froth.zone,"Silent relay",0,0,0,0,0,0,0,0
+relay.ftplus.cz,relay.ftplus.cz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.gadgeteer.co.za,relay.gadgeteer.co.za,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.gapul.net,relay.gapul.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.geoffrey.one,relay.geoffrey.one,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.getalby.com,relay.getalby.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.getalbypro.com,relay.getalbypro.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.geyser.fund,relay.geyser.fund,"Silent relay",0,0,0,0,0,0,0,0
+relay.goosielabs.com,relay.goosielabs.com,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.gouchinha.me,relay.gouchinha.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.greenart7c3.com,relay.greenart7c3.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.groundinglab.io,relay.groundinglab.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.haxenabled.net,relay.haxenabled.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.highlighter.com,relay.highlighter.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.hivetalk.org,relay.hivetalk.org,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.hodlboard.org,relay.hodlboard.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.holoboard.space,relay.holoboard.space,"Paid relay",0,0,0,0,0,0,0,0
+relay.hostr.network,relay.hostr.network,"Silent relay",0,0,0,0,0,0,0,0
+relay.houseoffreedom.global,relay.houseoffreedom.global,"Silent relay",0,0,0,0,0,0,0,0
+relay.hugogamboa.eu,relay.hugogamboa.eu,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.hunos.hu,relay.hunos.hu,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.ifca-us.org,relay.ifca-us.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.indiesats.com,relay.indiesats.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.ingwie.me,relay.ingwie.me,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.innis.xyz,relay.innis.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.isolabellart.it.com,relay.isolabellart.it.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.jabato.space,relay.jabato.space,"Silent relay",0,0,0,0,0,0,0,0
+relay.javi.space,relay.javi.space,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.jbnco.co,relay.jbnco.co,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.jdvri.es,relay.jdvri.es,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.jmoose.rocks,relay.jmoose.rocks,"Silent relay",0,0,0,0,0,0,0,0
+relay.jodywhitesides.com,relay.jodywhitesides.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.johnlambrechts.com,relay.johnlambrechts.com,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.johnnyasantos.com,relay.johnnyasantos.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.joomaen.com,relay.joomaen.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.jthecodemonkey.xyz,relay.jthecodemonkey.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.jtron.net,relay.jtron.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.kaeck.name,relay.kaeck.name,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.kamenier-hamer.nl,relay.kamenier-hamer.nl,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.kefli.app,relay.kefli.app,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.keychat.io,relay.keychat.io,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.kiawtzin.com,relay.kiawtzin.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.klockenga.xyz,relay.klockenga.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.kompleks.org,relay.kompleks.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.kreweofkeys.net,relay.kreweofkeys.net,"Silent relay",0,0,0,0,0,0,0,0
+relay.kubo.watch,relay.kubo.watch,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.kwataverse.com,relay.kwataverse.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.l7r.net,relay.l7r.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.lacompagniemaximus.com,relay.lacompagniemaximus.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.lawallet.ar,relay.lawallet.ar,"Silent relay",0,0,0,0,0,0,0,0
+relay.lax1dude.net,relay.lax1dude.net,"Silent relay",0,0,0,0,0,0,0,0
+relay.lerants.com,relay.lerants.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.lightning.gdn,relay.lightning.gdn,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.lightning.pub,relay.lightning.pub,"Silent relay",0,0,0,0,0,0,0,0
+relay.littlebitstudios.com,relay.littlebitstudios.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.llyxx.me,relay.llyxx.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.lonewolf.icu,relay.lonewolf.icu,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.loomnode.cloud,relay.loomnode.cloud,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.ltgnet.work,relay.ltgnet.work,"Silent relay",0,0,0,0,0,0,0,0
+relay.lukan.cz,relay.lukan.cz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.mananguri.me,relay.mananguri.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.map.camelus.app,relay.map.camelus.app,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.mark0st.xyz,relay.mark0st.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.mat-noir.com,relay.mat-noir.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.maupass.uk,relay.maupass.uk,"Paid relay",0,0,0,0,0,0,0,0
+relay.mdws.me,relay.mdws.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.meshcat.app,relay.meshcat.app,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.mgnet.home64.de,relay.mgnet.home64.de,"Silent relay",0,0,0,0,0,0,0,0
+relay.migente.ch,relay.migente.ch,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.minds.com,relay.minds.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.minibits.cash,relay.minibits.cash,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.mitchelltribe.com,relay.mitchelltribe.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.mmwaves.de,relay.mmwaves.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.mojobus.co,relay.mojobus.co,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.monomi.org,relay.monomi.org,"Silent relay",0,0,0,0,0,0,0,0
+relay.mosvault.online,relay.mosvault.online,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.mujarrib.com,relay.mujarrib.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.mview.link,relay.mview.link,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.mynodus.com,relay.mynodus.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.mynostr.app,relay.mynostr.app,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.narchive.world,relay.narchive.world,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nave.pub,relay.nave.pub,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.navettas.com,relay.navettas.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nbswozlfpjuwc4y.boo,relay.nbswozlfpjuwc4y.boo,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.netr0.com,relay.netr0.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.neutronx.com,relay.neutronx.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nextblock.city,relay.nextblock.city,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.ngit.dev,relay.ngit.dev,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nicemail.ca,relay.nicemail.ca,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nip46.com,relay.nip46.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nodana.app,relay.nodana.app,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.nogood.tech,relay.nogood.tech,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.noidme.com,relay.noidme.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nomus.io,relay.nomus.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nonesuch.group,relay.nonesuch.group,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.northwest.io,relay.northwest.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nosflare.com,relay.nosflare.com,"Paid relay",0,0,0,0,0,0,0,0
+relay.nosto.re,relay.nosto.re,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nostr-proto.org,relay.nostr-proto.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostr.africa,relay.nostr.africa,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostr.band,relay.nostr.band,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.nostr.bg,relay.nostr.bg,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.nostr.build,relay.nostr.build,"Paid relay",0,0,0,0,0,0,0,0
+relay.nostr.info,relay.nostr.info,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostr.io,relay.nostr.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostr.org.tr,relay.nostr.org.tr,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostr.sbs,relay.nostr.sbs,"Silent relay",0,0,0,0,0,0,0,0
+relay.nostr.watch,relay.nostr.watch,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nostr.wf,relay.nostr.wf,"Paid relay",0,0,0,0,0,0,0,0
+relay.nostraddress.com,relay.nostraddress.com,"Paid relay",0,0,0,0,0,0,0,0
+relay.nostrage.com,relay.nostrage.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostrapps.com,relay.nostrapps.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nostrdvm.com,relay.nostrdvm.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostri.me,relay.nostri.me,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nostrizer.com,relay.nostrizer.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostroid.com,relay.nostroid.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostromo.social,relay.nostromo.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostronautti.fi,relay.nostronautti.fi,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nostronchain.com,relay.nostronchain.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nostrpipe.com,relay.nostrpipe.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.nostu.be,relay.nostu.be,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.noswhere.com,relay.noswhere.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.nsite.lol,relay.nsite.lol,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nsite.run,relay.nsite.run,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nuri.com,relay.nuri.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nuts.cash,relay.nuts.cash,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.nyanko.win,relay.nyanko.win,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.nymchat.app,relay.nymchat.app,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.nyves.nl,relay.nyves.nl,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.og.coop,relay.og.coop,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.onosendai.tech,relay.onosendai.tech,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.openfarmtools.org,relay.openfarmtools.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.openlibrarian.com,relay.openlibrarian.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.opensourcevillage.org,relay.opensourcevillage.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.opentradingpost.com,relay.opentradingpost.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.orangepill.ovh,relay.orangepill.ovh,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.orangesync.tech,relay.orangesync.tech,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.oranjkid.com,relay.oranjkid.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.ordoplay.com,relay.ordoplay.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.otherwhere.app,relay.otherwhere.app,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.otrta.me,relay.otrta.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.pacsarcade.net,relay.pacsarcade.net,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.pana.social,relay.pana.social,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.patrickulrich.com,relay.patrickulrich.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.peer.ooo,relay.peer.ooo,"Silent relay",0,0,0,0,0,0,0,0
+relay.peoples.chat,relay.peoples.chat,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.pixelzx.com,relay.pixelzx.com,"Paid relay",0,0,0,0,0,0,0,0
+relay.plebdevs.com,relay.plebdevs.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.povoa.no,relay.povoa.no,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.powr.build,relay.powr.build,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.privateping.com,relay.privateping.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.psstpsst.chat,relay.psstpsst.chat,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.pumpin.online,relay.pumpin.online,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.punkscience.ca,relay.punkscience.ca,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.puresignal.news,relay.puresignal.news,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.radixura.com,relay.radixura.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.redsh1ft.com,relay.redsh1ft.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.relaying.earth,relay.relaying.earth,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.relayk.it,relay.relayk.it,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.ring-ring.nu,relay.ring-ring.nu,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.ripsline.com,relay.ripsline.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.rkus.se,nostr.rkus.se,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.robertgoodall.com,relay.robertgoodall.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.rodbishop.nz,relay.rodbishop.nz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.s3cr.net,relay.s3cr.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.sagittarius.copylaradio.com,relay.sagittarius.copylaradio.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.samizdat.network,relay.samizdat.network,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.sanki.app,relay.sanki.app,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.satoshi.community,relay.satoshi.community,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.satsdisco.com,relay.satsdisco.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.sbc.om,relay.sbc.om,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.scuttle.works,relay.scuttle.works,"Silent relay",0,0,0,0,0,0,0,0
+relay.seq1.net,relay.seq1.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.shawnyeager.com,relay.shawnyeager.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.shop21.dk,relay.shop21.dk,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.shuymn.me,relay.shuymn.me,"Silent relay",0,0,0,0,0,0,0,0
+relay.silentsats.com,relay.silentsats.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.silvamor.com,relay.silvamor.com,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.siner.me,relay.siner.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.skynetnomad.com,relay.skynetnomad.com,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.smirk.cash,relay.smirk.cash,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.snotr.nl,relay.snotr.nl,"Silent relay",0,0,0,0,0,0,0,0
+relay.softinio.com,relay.softinio.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.solife.me,relay.solife.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.sondreolav.com,relay.sondreolav.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.sovereignhybridcompute.com,relay.sovereignhybridcompute.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.sovrgn.co.za,relay.sovrgn.co.za,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.srv.gulugulu.moe,relay.srv.gulugulu.moe,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.stackinsats.net,relay.stackinsats.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.staging.divine.video,relay.staging.divine.video,"Silent relay",0,0,0,0,0,0,0,0
+relay.staging.dvines.org,relay.staging.divine.video,"Silent relay",0,0,0,0,0,0,0,0
+relay.static.chat,relay.static.chat,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.stevennoack.de,relay.stevennoack.de,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.stservices.io,relay.stservices.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.tekoha.xyz,relay.tekoha.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.thebluepulse.com,relay.thebluepulse.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.thegwjw.com,relay.thegwjw.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.theuncounted.site,relay.theuncounted.site,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.tonegawa.uk,relay.tonegawa.uk,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.towerofsong.ca,relay.towerofsong.ca,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.travelsats.ar,relay.travelsats.ar,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.travelstr.app,relay.travelstr.app,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.trosso.net,relay.trosso.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.trotters.cc,relay.trotters.cc,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.trustroots.org,relay.trustroots.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.twentyone.life,relay.twentyone.life,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.typedcypher.com,relay.typedcypher.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.unknown.cloud,relay.unknown.cloud,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.unsigned.in,relay.unsigned.in,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.unsupervised.online,relay.unsupervised.online,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.us.whitenoise.chat,relay.us.whitenoise.chat,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.usefusion.ai,relay.usefusion.ai,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.vanderwarker.family,relay.vanderwarker.family,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.vengeful.eu,relay.vengeful.eu,"Paid relay",0,0,0,0,0,0,0,0
+relay.vertexlab.io,relay.vertexlab.io,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.vikezor.click,relay.vikezor.click,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.vinculum0.net,relay.vinculum0.net,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.wahid.my,relay.wahid.my,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.wasku.com,relay.wasku.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.wavefunc.live,relay.wavefunc.live,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.web3services.net,relay.web3services.net,"Silent relay",0,0,0,0,0,0,0,0
+relay.webmc.xyz,relay.webmc.xyz,"Silent relay",0,0,0,0,0,0,0,0
+relay.whodat.social,relay.whodat.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.wikifreedia.xyz,relay.wikifreedia.xyz,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.wildburro.net,relay.wildburro.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.willen.tech,relay.willen.tech,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.xavierdamman.com,relay.xavierdamman.com,"Silent relay",0,0,0,0,0,0,0,0
+relay.xrgat.com,relay.xrgat.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.yadha.net,relay.yadha.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.yggr.xyz,relay.yggr.xyz,"Paid relay",0,0,0,0,0,0,0,0
+relay.ynniv.com,relay.ynniv.com,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.yoinekodo.jp,relay.yoinekodo.jp,"Unreachable relay",0,0,0,0,0,0,0,0
+relay.zapclub.io,relay.zapclub.io,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.zapstore.dev,relay.zapstore.dev,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay.zclan.net,relay.zclan.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.zeropointmining.net,relay.zeropointmining.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.ziomc.com,relay.ziomc.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.zipinga.xyz,relay.zipinga.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay.zstakacs.eu,relay.zstakacs.eu,"Paid relay",0,0,0,0,0,0,0,0
+relay2.br-ln.com,relay2.br-ln.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay2.contextvm.org,relay2.contextvm.org,"Silent relay",0,0,0,0,0,0,0,0
+relay2.descendant.io,relay2.descendant.io,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay2.fiatdenier.com,relay2.fiatdenier.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay2.getalby.com,relay2.getalby.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay2.inkan.cc,relay2.inkan.cc,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay2.mdws.me,relay2.mdws.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay2.nostrchat.io,relay2.nostrchat.io,"Silent relay",0,0,0,0,0,0,0,0
+relay2.sovereignengineering.io,relay2.sovereignengineering.io,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relay29.notoshi.win,relay29.notoshi.win,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relay3.br-ln.com,relay3.br-ln.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relaygui.zonaautonoma.net,relaygui.zonaautonoma.net,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+relaypag.es,relaypag.es,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+relays.diggoo.com,relays.diggoo.com,"Aggregator, mirror or proxy",0,0,0,0,0,0,0,0
+relays.mojobus.co,relays.mojobus.co,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+rely.nyves.nl,rely.nyves.nl,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+replies-tested-captured-quiz.trycloudflare.com,replies-tested-captured-quiz.trycloudflare.com,"Silent relay",0,0,0,0,0,0,0,0
+ricko.communities.buzz.xyz,ricko.communities.buzz.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+rly8.com,rly8.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+rrr.pupupu.monster,rrr.pupupu.monster,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+rsvp.sdbitcoiners.com,rsvp.sdbitcoiners.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+s.basspistol.org,s.basspistol.org,"Silent relay",0,0,0,0,0,0,0,0
+saintstream.scuba323.com,saintstream.scuba323.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+sammyjaved.com,sammyjaved.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+scheduler.nmail.li,scheduler.nmail.li,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+search.brainstorm.world,search.brainstorm.world,"Silent relay",0,0,0,0,0,0,0,0
+search.monostr.com,search.monostr.com,"Unreachable relay",0,0,0,0,0,0,0,0
+search.nos.today,search.nos.today,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+search.nostrarchives.com,search.nostrarchives.com,"Silent relay",0,0,0,0,0,0,0,0
+sendit.nosflare.com,sendit.nosflare.com,"Silent relay",0,0,0,0,0,0,0,0
+sg.qalyra.com,sg.qalyra.com,"Silent relay",0,0,0,0,0,0,0,0
+sgl.rustcorp.com.au,sgl.rustcorp.com.au,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+shadow.relay.stream,shadow.relay.stream,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+share.yabu.me,share.yabu.me,"Silent relay",0,0,0,0,0,0,0,0
+shitpost.poridge.club,shitpost.poridge.club,"Silent relay",0,0,0,0,0,0,0,0
+shota.house,shota.house,"Silent relay",0,0,0,0,0,0,0,0
+sign.siamstr.com,sign.siamstr.com,"Unreachable relay",0,0,0,0,0,0,0,0
+signer.br-ln.com,signer.br-ln.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+sip-relay.0xprivacy.online,sip-relay.0xprivacy.online,"Unreachable relay",0,0,0,0,0,0,0,0
+sistercharge.scuba323.com,sistercharge.scuba323.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+social-relay-sunny-harbor-c40b.tungent.ai,social-relay-sunny-harbor-c40b.tungent.ai,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+social.amanah.eblessing.co,social.amanah.eblessing.co,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+social.olsentribe.fyi,social.olsentribe.fyi,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+sp1.kanagrovv.kozow.com,sp1.kanagrovv.kozow.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+staging.livechat.livelier.live,staging.livechat.livelier.live,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+staging.livestream.livelier.live,staging.livestream.livelier.live,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+strfry.appx.uk,strfry.appx.uk,"Silent relay",0,0,0,0,0,0,0,0
+strfry.corebreach.com,strfry.corebreach.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+strfry.osodrac.online,strfry.osodrac.online,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+strfry.shock.network,relay.lightning.pub,"Silent relay",0,0,0,0,0,0,0,0
+submarin.online,submarin.online,"Silent relay",0,0,0,0,0,0,0,0
+subnet.relays.land,subnet.relays.land,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+support.flotilla.social,support.flotilla.social,"Silent relay",0,0,0,0,0,0,0,0
+support.nostr1.com,support.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+sushi.ski,sushi.ski,"Silent relay",0,0,0,0,0,0,0,0
+swaprelay.smesh.lol,swaprelay.smesh.lol,"Unreachable relay",0,0,0,0,0,0,0,0
+sync.lexsah.ink,sync.lexsah.ink,"Unreachable relay",0,0,0,0,0,0,0,0
+syndicate.basspistol.org,syndicate.basspistol.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+tamby.mjex.me,tamby.mjex.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+team.yakihonne.com,team.yakihonne.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+teamchat.aimybiz.cloud,teamchat.aimybiz.cloud,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+tech.trailscoffee.com,tech.trailscoffee.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+testrelay.nostri.me,testrelay.nostri.me,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+the-office.relays.nuts.cash,the-office.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+the-officers.relays.nuts.cash,the-officers.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+the-refinery.spaces.coracle.social,the-refinery.spaces.coracle.social,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+theaby.ss,theaby.ss,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+thecitadel.nostr1.com,thecitadel.nostr1.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+thehabit.scuba323.com,thehabit.scuba323.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+thingstr-relay.fly.dev,thingstr-relay.fly.dev,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+together.thegirlsarebackintown.fyi,together.thegirlsarebackintown.fyi,"Silent relay",0,0,0,0,0,0,0,0
+topic.relays.land,topic.relays.land,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+tortellino.basspistol.org,tortellino.basspistol.org,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+tr.czas.plus,tr.czas.plus,"Silent relay",0,0,0,0,0,0,0,0
+trobades.kilombino.com,trobades.kilombino.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+undersound.link,undersound.link,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+undr-relay.sulfuric-crabapple.workers.dev,undr-relay.sulfuric-crabapple.workers.dev,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+unostr.one,unostr.one,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+us.qalyra.com,us.qalyra.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+user.kindpag.es,user.kindpag.es,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+v2.fly.dev,v2.fly.dev,"Silent relay",0,0,0,0,0,0,0,0
+vacean.relay.t6x.host,vacean.relay.t6x.host,"Silent relay",0,0,0,0,0,0,0,0
+vampire.nostr1.com,vampire.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+vault.shuymn.me,vault.shuymn.me,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+vm-1734.lnvps.cloud,vm-1734.lnvps.cloud,"Silent relay",0,0,0,0,0,0,0,0
+wbc.nostr1.com,wbc.nostr1.com,"Silent relay",0,0,0,0,0,0,0,0
+whitenoise.nostrdev.com,whitenoise.nostrdev.com,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+whois.nprofile.me,whois.nprofile.me,"Silent relay",0,0,0,0,0,0,0,0
+wisp.solife.me,wisp.solife.me,"Unreachable relay",0,0,0,0,0,0,0,0
+wisp.thegwjw.com,wisp.thegwjw.com,"Silent relay",0,0,0,0,0,0,0,0
+wizardry.slothlee.xyz,wizardry.slothlee.xyz,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+wm.nostr1.com,wm.nostr1.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+workflow-influence-anaheim-upgrades.trycloudflare.com,workflow-influence-anaheim-upgrades.trycloudflare.com,"Unreachable relay",0,0,0,0,0,0,0,0
+wot.byteloop.tech,wot.byteloop.tech,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+wot.czas.plus,wot.czas.plus,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+wot.grapevine.network,wot.grapevine.network,"Special-purpose relay (refuses kind 1)",0,0,0,0,0,0,0,0
+wot.nostr.sats4.life,wot.nostr.sats4.life,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+wot.nostri.xyz,wot.nostri.xyz,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+www.nostr.ltd,www.nostr.ltd,"Unreachable relay",0,0,0,0,0,0,0,0
+yokoko.relays.nuts.cash,yokoko.relays.nuts.cash,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0
+zapbox.relays.land,zapbox.relays.land,"Silent relay",0,0,0,0,0,0,0,0
+zspace.pyramid.kozow.com,zspace.pyramid.kozow.com,"Personal, invite-only or web-of-trust relay",0,0,0,0,0,0,0,0

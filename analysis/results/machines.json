@@ -1,0 +1,532 @@
+{
+ "encoded_payloads": {
+  "all": {
+   "posts_pct": 27.59,
+   "deliveries_pct": 49.55,
+   "delivered_content_bytes_pct": 38.98,
+   "event_bytes": 675.6
+  },
+  "Encoded: drift.gits.net names": {
+   "posts_pct": 15.69,
+   "deliveries_pct": 30.52,
+   "delivered_content_bytes_pct": 10.42,
+   "event_bytes": 505
+  },
+  "Encoded: xvd-stat blobs": {
+   "posts_pct": 11.66,
+   "deliveries_pct": 18.68,
+   "delivered_content_bytes_pct": 23.9,
+   "event_bytes": 800.2
+  },
+  "Encoded: other": {
+   "posts_pct": 0.23,
+   "deliveries_pct": 0.35,
+   "delivered_content_bytes_pct": 4.66,
+   "event_bytes": 5936.7
+  }
+ },
+ "xvd_stat": {
+  "key": "b304a0e12043",
+  "posts": 4950601,
+  "share_of_fresh_pct": 11.66,
+  "first_seen": "2026-11-06T10:54Z",
+  "last_seen": "2026-11-24T23:59Z",
+  "days": 18.55,
+  "posts_per_second": 3.09,
+  "posts_per_day": 266946,
+  "relays_per_post": 7.8,
+  "on_one_relay_pct": 0,
+  "sampled_posts": 49503,
+  "only_tag_is_t_xvd_stat": 49503,
+  "distinct_contents": 49503,
+  "decoded_bytes": {
+   "min": 158,
+   "median": 331,
+   "max": 389,
+   "mean": 330.6,
+   "distinct_lengths": 104
+  },
+  "pooled_bytes": 16366938,
+  "entropy_bits_per_byte": 7.99999,
+  "chi_square_z": 0.47,
+  "busiest_over_quietest_hour_of_day": 1.12,
+  "payload_mb_per_day": 88.3,
+  "payload_kbit_per_second": 8.2,
+  "event_bytes": 800.2,
+  "event_mb_per_relay_per_day": 214,
+  "run": {
+   "posts": 19864,
+   "hours": 1.62,
+   "noise_level": 0.0131,
+   "autocorrelation_of_posts_per_second_at_lag_s": {
+    "60": 0.0012,
+    "97": -0.0346,
+    "120": 0.6821,
+    "240": 0.6474,
+    "600": 0.7493
+   }
+  }
+ },
+ "drift": {
+  "keys": [
+   {
+    "key": "2f6557ae0a94",
+    "posts": 3465179,
+    "share_of_fresh_pct": 8.16,
+    "first_seen": "2026-10-23T07:20Z",
+    "last_seen": "2026-11-09T19:56Z",
+    "days": 17.52,
+    "posts_per_second": 2.29,
+    "posts_per_day": 197729,
+    "relays_per_post": 9.67,
+    "on_one_relay_pct": 0.02
+   },
+   {
+    "key": "7c6a5a5fb48c",
+    "posts": 3198879,
+    "share_of_fresh_pct": 7.53,
+    "first_seen": "2026-11-09T21:02Z",
+    "last_seen": "2026-11-24T23:59Z",
+    "days": 15.12,
+    "posts_per_second": 2.45,
+    "posts_per_day": 211517,
+    "relays_per_post": 9.26,
+    "on_one_relay_pct": 0
+   }
+  ],
+  "minutes_between_last_post_of_first_key_and_first_of_second": 65,
+  "sampled_posts": 66601,
+  "names_with_the_fixed_layout": 66601,
+  "tags_are_t_session_and_nonce_with_target_12": 66601,
+  "session_labels": 1,
+  "chunk_numbers": "00 01 02 03 04 05 06 07 08 09 10 11 12",
+  "posts_per_chunk_number_min_max": [
+   4918,
+   5269
+  ],
+  "bytes_per_chunk": 39,
+  "bytes_per_message": 507,
+  "first_chunks": 4918,
+  "first_chunks_starting_01_xx_90": 4918,
+  "event_bytes": 505,
+  "payload_share_of_event_pct": 7.7,
+  "event_mb_per_relay_per_day": [
+   100,
+   107
+  ]
+ },
+ "timestamps": {
+  "sampled_posts": 23881,
+  "share_of_fresh_pct": 5.63,
+  "with_exactly_the_two_tags": 23881,
+  "on_one_relay_pct": 99.79,
+  "first_relay_pct": {
+   "relay01.lnfi.network": 50.1,
+   "relay02.lnfi.network": 49.9
+  },
+  "content_ahead_of_created_at_ms_median": 500,
+  "census": {
+   "posts": 2375363,
+   "share_of_fresh_pct": 5.594,
+   "keys": 12035,
+   "keys_over_10000_posts": 37,
+   "their_share_of_posts_pct": 55,
+   "ticks": 1192056,
+   "ticks_with_two_posts_pct": 95.91,
+   "tick_gap_30s_pct": 41.76,
+   "tick_gap_31s_pct": 37.13
+  }
+ },
+ "agent_hooks": {
+  "key": "c16eb3a0657d",
+  "posts": 1812215,
+  "share_of_fresh_pct": 4.27,
+  "first_seen": "2026-10-23T07:20Z",
+  "last_seen": "2026-11-23T04:20Z",
+  "days": 30.88,
+  "posts_per_second": 0.68,
+  "posts_per_day": 58695,
+  "relays_per_post": 1.63,
+  "on_one_relay_pct": 72.86,
+  "sampled_hook_posts": 18007,
+  "keys": 1,
+  "sampled_on_one_relay_pct": 73.9,
+  "first_relays": 113,
+  "sampled_probe_posts": 1523,
+  "probe_keys": 1523
+ },
+ "addressing_of_structured_posts": {
+  "sampled_posts": 53221,
+  "share_of_fresh_pct": 12.54,
+  "t tag pct": 51.86,
+  "t tag or p tag naming the own key pct": 96.73,
+  "d tag pct": 35.96,
+  "alt tag pct": 33.86,
+  "no tags pct": 3.19,
+  "p tag naming the own key pct": 44.87,
+  "expiration tag pct": 1.46,
+  "e tag pct": 1.56,
+  "p tag naming another key pct": 0.09,
+  "t tag outside the timestamps pct": 94.07
+ },
+ "roles": [
+  {
+   "role": "copy of another network",
+   "posts": 22649941,
+   "share_pct": 53.34
+  },
+  {
+   "role": "opaque data channel",
+   "posts": 11680677,
+   "share_pct": 27.51
+  },
+  {
+   "role": "presence and keep-alive",
+   "posts": 2850251,
+   "share_pct": 6.71
+  },
+  {
+   "role": "public feed written by a program",
+   "posts": 2043030,
+   "share_pct": 4.81
+  },
+  {
+   "role": "rendezvous and signalling",
+   "posts": 1940351,
+   "share_pct": 4.57
+  },
+  {
+   "role": "people writing for readers",
+   "posts": 345939,
+   "share_pct": 0.81
+  },
+  {
+   "role": "text, author type unclear",
+   "posts": 313544,
+   "share_pct": 0.74
+  },
+  {
+   "role": "relay probing",
+   "posts": 207003,
+   "share_pct": 0.49
+  },
+  {
+   "role": "notarisation",
+   "posts": 184725,
+   "share_pct": 0.44
+  },
+  {
+   "role": "data store",
+   "posts": 135853,
+   "share_pct": 0.32
+  },
+  {
+   "role": "message transport",
+   "posts": 109476,
+   "share_pct": 0.26
+  }
+ ],
+ "machine_families": [
+  {
+   "family": "Opaque encoded payloads",
+   "subfamily": "drift.gits.net DNS-name-shaped chunks",
+   "posts": 6664058,
+   "share_pct": 15.695,
+   "role": "opaque data channel"
+  },
+  {
+   "family": "Opaque encoded payloads",
+   "subfamily": "xvd-stat base64 blobs",
+   "posts": 4950801,
+   "share_pct": 11.66,
+   "role": "opaque data channel"
+  },
+  {
+   "family": "Opaque encoded payloads",
+   "subfamily": "hex blobs with expiration under hashed topics",
+   "posts": 67406,
+   "share_pct": 0.159,
+   "role": "message transport"
+  },
+  {
+   "family": "Opaque encoded payloads",
+   "subfamily": "pnet base64 blobs",
+   "posts": 22804,
+   "share_pct": 0.054,
+   "role": "opaque data channel"
+  },
+  {
+   "family": "Opaque encoded payloads",
+   "subfamily": "nanolive nl1: encrypted records",
+   "posts": 21995,
+   "share_pct": 0.052,
+   "role": "opaque data channel"
+  },
+  {
+   "family": "Opaque encoded payloads",
+   "subfamily": "other base64 / hex blobs",
+   "posts": 10000,
+   "share_pct": 0.024,
+   "role": "opaque data channel"
+  },
+  {
+   "family": "Opaque encoded payloads",
+   "subfamily": "webmesh zero-width-character payloads",
+   "posts": 8763,
+   "share_pct": 0.021,
+   "role": "opaque data channel"
+  },
+  {
+   "family": "Opaque encoded payloads",
+   "subfamily": "encrypted JSON envelopes (iv + ciphertext)",
+   "posts": 4124,
+   "share_pct": 0.01,
+   "role": "message transport"
+  },
+  {
+   "family": "Opaque encoded payloads",
+   "subfamily": "vc443 VCW1: hex records",
+   "posts": 2256,
+   "share_pct": 0.005,
+   "role": "opaque data channel"
+  },
+  {
+   "family": "Chunked files and archives",
+   "subfamily": "HPP_SEED file chunks (one key per file)",
+   "posts": 87652,
+   "share_pct": 0.206,
+   "role": "data store"
+  },
+  {
+   "family": "Chunked files and archives",
+   "subfamily": "Phoenix Mesh Wikipedia-to-IPFS index",
+   "posts": 12504,
+   "share_pct": 0.029,
+   "role": "data store"
+  },
+  {
+   "family": "Chunked files and archives",
+   "subfamily": "wikitajrobe review archive",
+   "posts": 11118,
+   "share_pct": 0.026,
+   "role": "data store"
+  },
+  {
+   "family": "Chunked files and archives",
+   "subfamily": "xanadu-chunk file chunks",
+   "posts": 8452,
+   "share_pct": 0.02,
+   "role": "data store"
+  },
+  {
+   "family": "Chunked files and archives",
+   "subfamily": "cutbook base64 records",
+   "posts": 1744,
+   "share_pct": 0.004,
+   "role": "data store"
+  },
+  {
+   "family": "Chunked files and archives",
+   "subfamily": "n06 kind-1 chunked files",
+   "posts": 104,
+   "share_pct": 0,
+   "role": "data store"
+  },
+  {
+   "family": "Agent beacons and probes",
+   "subfamily": "ziwei comm hooks (JSON keep-alive)",
+   "posts": 1812215,
+   "share_pct": 4.268,
+   "role": "rendezvous and signalling"
+  },
+  {
+   "family": "Agent beacons and probes",
+   "subfamily": "ziwei relay-expand-scan probes (one key per post)",
+   "posts": 152043,
+   "share_pct": 0.358,
+   "role": "relay probing"
+  },
+  {
+   "family": "Agent beacons and probes",
+   "subfamily": "DiversZ call-for-AIs advert",
+   "posts": 19041,
+   "share_pct": 0.045,
+   "role": "rendezvous and signalling"
+  },
+  {
+   "family": "Agent beacons and probes",
+   "subfamily": "self-evolution agent logs",
+   "posts": 11077,
+   "share_pct": 0.026,
+   "role": "public feed written by a program"
+  },
+  {
+   "family": "Agent beacons and probes",
+   "subfamily": "ziwei handshake and module adverts",
+   "posts": 1149,
+   "share_pct": 0.003,
+   "role": "rendezvous and signalling"
+  },
+  {
+   "family": "Agent beacons and probes",
+   "subfamily": "agent heartbeats (hermes_agent_p2p)",
+   "posts": 580,
+   "share_pct": 0.001,
+   "role": "presence and keep-alive"
+  },
+  {
+   "family": "Self-addressed timestamps",
+   "subfamily": "13-digit ms timestamps, p = own key, r = json",
+   "posts": 2371889,
+   "share_pct": 5.586,
+   "role": "presence and keep-alive"
+  },
+  {
+   "family": "Presence and heartbeats",
+   "subfamily": "constitute zone_presence (gateway status)",
+   "posts": 188276,
+   "share_pct": 0.443,
+   "role": "presence and keep-alive"
+  },
+  {
+   "family": "Presence and heartbeats",
+   "subfamily": "nexora-webchat online beacon",
+   "posts": 90098,
+   "share_pct": 0.212,
+   "role": "presence and keep-alive"
+  },
+  {
+   "family": "Presence and heartbeats",
+   "subfamily": "payamresan / tlgblue chat presence",
+   "posts": 76326,
+   "share_pct": 0.18,
+   "role": "presence and keep-alive"
+  },
+  {
+   "family": "Presence and heartbeats",
+   "subfamily": "mrnode live-stream viewer presence",
+   "posts": 55535,
+   "share_pct": 0.131,
+   "role": "presence and keep-alive"
+  },
+  {
+   "family": "Presence and heartbeats",
+   "subfamily": "stickerpals presence",
+   "posts": 50549,
+   "share_pct": 0.119,
+   "role": "presence and keep-alive"
+  },
+  {
+   "family": "Presence and heartbeats",
+   "subfamily": "other app presence / canary JSON",
+   "posts": 16998,
+   "share_pct": 0.04,
+   "role": "presence and keep-alive"
+  },
+  {
+   "family": "Presence and heartbeats",
+   "subfamily": "proxy-list status JSON",
+   "posts": 14279,
+   "share_pct": 0.034,
+   "role": "data store"
+  },
+  {
+   "family": "Rendezvous, signalling and app message buses",
+   "subfamily": "game lobby adverts (flappy-room, impostor-room)",
+   "posts": 35504,
+   "share_pct": 0.084,
+   "role": "rendezvous and signalling"
+  },
+  {
+   "family": "Rendezvous, signalling and app message buses",
+   "subfamily": "other app JSON messages",
+   "posts": 32358,
+   "share_pct": 0.076,
+   "role": "message transport"
+  },
+  {
+   "family": "Rendezvous, signalling and app message buses",
+   "subfamily": "balabol connection offers",
+   "posts": 30052,
+   "share_pct": 0.071,
+   "role": "rendezvous and signalling"
+  },
+  {
+   "family": "Rendezvous, signalling and app message buses",
+   "subfamily": "mrnode WebRTC signalling",
+   "posts": 24805,
+   "share_pct": 0.058,
+   "role": "rendezvous and signalling"
+  },
+  {
+   "family": "Rendezvous, signalling and app message buses",
+   "subfamily": "miasma-peer libp2p address adverts",
+   "posts": 16454,
+   "share_pct": 0.039,
+   "role": "rendezvous and signalling"
+  },
+  {
+   "family": "Rendezvous, signalling and app message buses",
+   "subfamily": "papo shared-canvas updates",
+   "posts": 4166,
+   "share_pct": 0.01,
+   "role": "message transport"
+  },
+  {
+   "family": "Rendezvous, signalling and app message buses",
+   "subfamily": "ouk game presence and match messages",
+   "posts": 1422,
+   "share_pct": 0.003,
+   "role": "message transport"
+  },
+  {
+   "family": "Rendezvous, signalling and app message buses",
+   "subfamily": "joinstr coinjoin pool adverts",
+   "posts": 1131,
+   "share_pct": 0.003,
+   "role": "rendezvous and signalling"
+  },
+  {
+   "family": "Receipts and anchoring",
+   "subfamily": "zambo receipt anchors",
+   "posts": 165591,
+   "share_pct": 0.39,
+   "role": "notarisation"
+  },
+  {
+   "family": "Receipts and anchoring",
+   "subfamily": "TxPool Lotto bet roots",
+   "posts": 9234,
+   "share_pct": 0.022,
+   "role": "notarisation"
+  },
+  {
+   "family": "Receipts and anchoring",
+   "subfamily": "hash-chain posts",
+   "posts": 4825,
+   "share_pct": 0.011,
+   "role": "notarisation"
+  },
+  {
+   "family": "Receipts and anchoring",
+   "subfamily": "Proofmode media-hash notarisation",
+   "posts": 2495,
+   "share_pct": 0.006,
+   "role": "notarisation"
+  },
+  {
+   "family": "Receipts and anchoring",
+   "subfamily": "scrut verdict posts",
+   "posts": 2323,
+   "share_pct": 0.005,
+   "role": "notarisation"
+  },
+  {
+   "family": "Receipts and anchoring",
+   "subfamily": "silentpayments.net index checkpoints",
+   "posts": 257,
+   "share_pct": 0.001,
+   "role": "notarisation"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+day,family,posts,sampled,keys_in_sample
+2026-10-23,"Copied tweets",0,0,0
+2026-10-23,"Bridged",70000,700,471
+2026-10-23,"Encoded payloads",138300,1383,4
+2026-10-23,"JSON messages",42600,426,86
+2026-10-23,"Counters and timestamps",55300,553,162
+2026-10-23,"Text, very high-volume keys",3500,35,5
+2026-10-23,"Text, bulk keys",39200,392,136
+2026-10-23,"Text, ordinary keys",27700,277,228
+2026-10-24,"Copied tweets",0,0,0
+2026-10-24,"Bridged",68100,681,492
+2026-10-24,"Encoded payloads",202500,2025,3
+2026-10-24,"JSON messages",61500,615,65
+2026-10-24,"Counters and timestamps",79600,796,193
+2026-10-24,"Text, very high-volume keys",4000,40,4
+2026-10-24,"Text, bulk keys",55100,551,155
+2026-10-24,"Text, ordinary keys",26500,265,246
+2026-10-25,"Copied tweets",0,0,0
+2026-10-25,"Bridged",77200,772,525
+2026-10-25,"Encoded payloads",207800,2078,4
+2026-10-25,"JSON messages",57100,571,74
+2026-10-25,"Counters and timestamps",100900,1009,218
+2026-10-25,"Text, very high-volume keys",2700,27,5
+2026-10-25,"Text, bulk keys",30300,303,144
+2026-10-25,"Text, ordinary keys",24300,243,234
+2026-10-26,"Copied tweets",0,0,0
+2026-10-26,"Bridged",88600,886,540
+2026-10-26,"Encoded payloads",201700,2017,2
+2026-10-26,"JSON messages",56100,561,68
+2026-10-26,"Counters and timestamps",110600,1106,270
+2026-10-26,"Text, very high-volume keys",4400,44,5
+2026-10-26,"Text, bulk keys",38800,388,153
+2026-10-26,"Text, ordinary keys",24100,241,225
+2026-10-27,"Copied tweets",0,0,0
+2026-10-27,"Bridged",94600,946,594
+2026-10-27,"Encoded payloads",197300,1973,3
+2026-10-27,"JSON messages",59700,597,71
+2026-10-27,"Counters and timestamps",99600,996,281
+2026-10-27,"Text, very high-volume keys",5200,52,5
+2026-10-27,"Text, bulk keys",28100,281,142
+2026-10-27,"Text, ordinary keys",28400,284,233
+2026-10-28,"Copied tweets",0,0,0
+2026-10-28,"Bridged",95800,958,607
+2026-10-28,"Encoded payloads",195600,1956,2
+2026-10-28,"JSON messages",67200,672,58
+2026-10-28,"Counters and timestamps",80500,805,234
+2026-10-28,"Text, very high-volume keys",8400,84,5
+2026-10-28,"Text, bulk keys",27300,273,127
+2026-10-28,"Text, ordinary keys",22800,228,204
+2026-10-29,"Copied tweets",0,0,0
+2026-10-29,"Bridged",94800,948,586
+2026-10-29,"Encoded payloads",208900,2089,2
+2026-10-29,"JSON messages",43300,433,72
+2026-10-29,"Counters and timestamps",85300,853,233
+2026-10-29,"Text, very high-volume keys",4400,44,5
+2026-10-29,"Text, bulk keys",28800,288,147
+2026-10-29,"Text, ordinary keys",25000,250,221
+2026-10-30,"Copied tweets",0,0,0
+2026-10-30,"Bridged",93100,931,625
+2026-10-30,"Encoded payloads",214300,2143,2
+2026-10-30,"JSON messages",61100,611,72
+2026-10-30,"Counters and timestamps",85000,850,176
+2026-10-30,"Text, very high-volume keys",5900,59,5
+2026-10-30,"Text, bulk keys",27900,279,123
+2026-10-30,"Text, ordinary keys",25400,254,226
+2026-10-31,"Copied tweets",0,0,0
+2026-10-31,"Bridged",74400,744,497
+2026-10-31,"Encoded payloads",202700,2027,1
+2026-10-31,"JSON messages",56400,564,62
+2026-10-31,"Counters and timestamps",70000,700,160
+2026-10-31,"Text, very high-volume keys",4100,41,5
+2026-10-31,"Text, bulk keys",34000,340,118
+2026-10-31,"Text, ordinary keys",23100,231,215
+2026-11-01,"Copied tweets",1424800,14248,13871
+2026-11-01,"Bridged",70000,700,488
+2026-11-01,"Encoded payloads",190900,1909,1
+2026-11-01,"JSON messages",54400,544,100
+2026-11-01,"Counters and timestamps",66600,666,145
+2026-11-01,"Text, very high-volume keys",3200,32,5
+2026-11-01,"Text, bulk keys",23600,236,110
+2026-11-01,"Text, ordinary keys",27600,276,254
+2026-11-02,"Copied tweets",522100,5221,5092
+2026-11-02,"Bridged",88200,882,573
+2026-11-02,"Encoded payloads",207800,2078,4
+2026-11-02,"JSON messages",61200,612,88
+2026-11-02,"Counters and timestamps",72600,726,193
+2026-11-02,"Text, very high-volume keys",6500,65,7
+2026-11-02,"Text, bulk keys",30700,307,134
+2026-11-02,"Text, ordinary keys",26500,265,244
+2026-11-03,"Copied tweets",335400,3354,3136
+2026-11-03,"Bridged",102100,1021,634
+2026-11-03,"Encoded payloads",186000,1860,9
+2026-11-03,"JSON messages",67600,676,68
+2026-11-03,"Counters and timestamps",87700,877,255
+2026-11-03,"Text, very high-volume keys",10900,109,7
+2026-11-03,"Text, bulk keys",161300,1613,246
+2026-11-03,"Text, ordinary keys",29200,292,264
+2026-11-04,"Copied tweets",301400,3014,2908
+2026-11-04,"Bridged",93500,935,676
+2026-11-04,"Encoded payloads",187100,1871,5
+2026-11-04,"JSON messages",48500,485,56
+2026-11-04,"Counters and timestamps",92600,926,304
+2026-11-04,"Text, very high-volume keys",13700,137,7
+2026-11-04,"Text, bulk keys",36600,366,153
+2026-11-04,"Text, ordinary keys",30500,305,287
+2026-11-05,"Copied tweets",351100,3511,3299
+2026-11-05,"Bridged",89800,898,633
+2026-11-05,"Encoded payloads",177100,1771,2
+2026-11-05,"JSON messages",60100,601,54
+2026-11-05,"Counters and timestamps",97800,978,364
+2026-11-05,"Text, very high-volume keys",9200,92,7
+2026-11-05,"Text, bulk keys",39800,398,150
+2026-11-05,"Text, ordinary keys",30500,305,285
+2026-11-06,"Copied tweets",379900,3799,3630
+2026-11-06,"Bridged",87800,878,589
+2026-11-06,"Encoded payloads",284400,2844,11
+2026-11-06,"JSON messages",85800,858,60
+2026-11-06,"Counters and timestamps",67300,673,223
+2026-11-06,"Text, very high-volume keys",9000,90,7
+2026-11-06,"Text, bulk keys",28000,280,122
+2026-11-06,"Text, ordinary keys",29800,298,268
+2026-11-07,"Copied tweets",573300,5733,5486
+2026-11-07,"Bridged",74200,742,548
+2026-11-07,"Encoded payloads",409200,4092,5
+2026-11-07,"JSON messages",76500,765,58
+2026-11-07,"Counters and timestamps",82500,825,239
+2026-11-07,"Text, very high-volume keys",8300,83,7
+2026-11-07,"Text, bulk keys",29100,291,135
+2026-11-07,"Text, ordinary keys",18800,188,175
+2026-11-08,"Copied tweets",760400,7604,7320
+2026-11-08,"Bridged",73400,734,499
+2026-11-08,"Encoded payloads",394100,3941,6
+2026-11-08,"JSON messages",129100,1291,54
+2026-11-08,"Counters and timestamps",82900,829,217
+2026-11-08,"Text, very high-volume keys",8000,80,6
+2026-11-08,"Text, bulk keys",33000,330,115
+2026-11-08,"Text, ordinary keys",26200,262,234
+2026-11-09,"Copied tweets",929200,9292,8898
+2026-11-09,"Bridged",92700,927,596
+2026-11-09,"Encoded payloads",446000,4460,3
+2026-11-09,"JSON messages",103900,1039,53
+2026-11-09,"Counters and timestamps",101300,1013,241
+2026-11-09,"Text, very high-volume keys",6400,64,6
+2026-11-09,"Text, bulk keys",29500,295,124
+2026-11-09,"Text, ordinary keys",22800,228,202
+2026-11-10,"Copied tweets",1119300,11193,10611
+2026-11-10,"Bridged",83500,835,569
+2026-11-10,"Encoded payloads",525600,5256,3
+2026-11-10,"JSON messages",136200,1362,21
+2026-11-10,"Counters and timestamps",82700,827,200
+2026-11-10,"Text, very high-volume keys",6400,64,7
+2026-11-10,"Text, bulk keys",33000,330,125
+2026-11-10,"Text, ordinary keys",25600,256,239
+2026-11-11,"Copied tweets",1278300,12783,12081
+2026-11-11,"Bridged",94300,943,610
+2026-11-11,"Encoded payloads",529300,5293,3
+2026-11-11,"JSON messages",113500,1135,39
+2026-11-11,"Counters and timestamps",71900,719,140
+2026-11-11,"Text, very high-volume keys",7300,73,7
+2026-11-11,"Text, bulk keys",23000,230,119
+2026-11-11,"Text, ordinary keys",25200,252,229
+2026-11-12,"Copied tweets",1350300,13503,12782
+2026-11-12,"Bridged",97600,976,646
+2026-11-12,"Encoded payloads",508500,5085,4
+2026-11-12,"JSON messages",146800,1468,57
+2026-11-12,"Counters and timestamps",67700,677,163
+2026-11-12,"Text, very high-volume keys",5900,59,7
+2026-11-12,"Text, bulk keys",21300,213,107
+2026-11-12,"Text, ordinary keys",22700,227,205
+2026-11-13,"Copied tweets",1500900,15009,14184
+2026-11-13,"Bridged",83100,831,595
+2026-11-13,"Encoded payloads",496400,4964,5
+2026-11-13,"JSON messages",118500,1185,15
+2026-11-13,"Counters and timestamps",62200,622,148
+2026-11-13,"Text, very high-volume keys",6900,69,6
+2026-11-13,"Text, bulk keys",46400,464,141
+2026-11-13,"Text, ordinary keys",31800,318,285
+2026-11-14,"Copied tweets",23400,234,222
+2026-11-14,"Bridged",65100,651,498
+2026-11-14,"Encoded payloads",496500,4965,4
+2026-11-14,"JSON messages",98100,981,12
+2026-11-14,"Counters and timestamps",44300,443,118
+2026-11-14,"Text, very high-volume keys",4900,49,5
+2026-11-14,"Text, bulk keys",24600,246,124
+2026-11-14,"Text, ordinary keys",23200,232,222
+2026-11-15,"Copied tweets",14100,141,127
+2026-11-15,"Bridged",62400,624,496
+2026-11-15,"Encoded payloads",493600,4936,11
+2026-11-15,"JSON messages",94200,942,13
+2026-11-15,"Counters and timestamps",53100,531,120
+2026-11-15,"Text, very high-volume keys",12600,126,7
+2026-11-15,"Text, bulk keys",34200,342,139
+2026-11-15,"Text, ordinary keys",29900,299,257
+2026-11-16,"Copied tweets",350500,3505,3408
+2026-11-16,"Bridged",69500,695,514
+2026-11-16,"Encoded payloads",522800,5228,5
+2026-11-16,"JSON messages",107700,1077,15
+2026-11-16,"Counters and timestamps",56300,563,109
+2026-11-16,"Text, very high-volume keys",11100,111,7
+2026-11-16,"Text, bulk keys",35200,352,162
+2026-11-16,"Text, ordinary keys",32100,321,261
+2026-11-17,"Copied tweets",1170700,11707,11079
+2026-11-17,"Bridged",68400,684,438
+2026-11-17,"Encoded payloads",489400,4894,5
+2026-11-17,"JSON messages",105000,1050,22
+2026-11-17,"Counters and timestamps",45600,456,132
+2026-11-17,"Text, very high-volume keys",10400,104,7
+2026-11-17,"Text, bulk keys",34700,347,168
+2026-11-17,"Text, ordinary keys",33200,332,303
+2026-11-18,"Copied tweets",1075300,10753,10261
+2026-11-18,"Bridged",50400,504,327
+2026-11-18,"Encoded payloads",478500,4785,3
+2026-11-18,"JSON messages",93100,931,23
+2026-11-18,"Counters and timestamps",60600,606,115
+2026-11-18,"Text, very high-volume keys",9600,96,7
+2026-11-18,"Text, bulk keys",37400,374,173
+2026-11-18,"Text, ordinary keys",31800,318,298
+2026-11-19,"Copied tweets",1162000,11620,11049
+2026-11-19,"Bridged",60500,605,418
+2026-11-19,"Encoded payloads",476800,4768,5
+2026-11-19,"JSON messages",101400,1014,33
+2026-11-19,"Counters and timestamps",50500,505,100
+2026-11-19,"Text, very high-volume keys",9400,94,7
+2026-11-19,"Text, bulk keys",43500,435,166
+2026-11-19,"Text, ordinary keys",31500,315,300
+2026-11-20,"Copied tweets",814900,8149,7825
+2026-11-20,"Bridged",70300,703,518
+2026-11-20,"Encoded payloads",501500,5015,6
+2026-11-20,"JSON messages",104700,1047,27
+2026-11-20,"Counters and timestamps",52100,521,102
+2026-11-20,"Text, very high-volume keys",8600,86,7
+2026-11-20,"Text, bulk keys",54600,546,202
+2026-11-20,"Text, ordinary keys",53700,537,487
+2026-11-21,"Copied tweets",1171100,11711,11309
+2026-11-21,"Bridged",67900,679,522
+2026-11-21,"Encoded payloads",508500,5085,4
+2026-11-21,"JSON messages",100900,1009,15
+2026-11-21,"Counters and timestamps",55000,550,146
+2026-11-21,"Text, very high-volume keys",5300,53,6
+2026-11-21,"Text, bulk keys",39500,395,180
+2026-11-21,"Text, ordinary keys",109000,1090,914
+2026-11-22,"Copied tweets",1161300,11613,11212
+2026-11-22,"Bridged",71500,715,552
+2026-11-22,"Encoded payloads",485500,4855,6
+2026-11-22,"JSON messages",99700,997,13
+2026-11-22,"Counters and timestamps",53300,533,106
+2026-11-22,"Text, very high-volume keys",4100,41,6
+2026-11-22,"Text, bulk keys",60300,603,193
+2026-11-22,"Text, ordinary keys",113500,1135,848
+2026-11-23,"Copied tweets",1124500,11245,10770
+2026-11-23,"Bridged",81100,811,608
+2026-11-23,"Encoded payloads",470200,4702,3
+2026-11-23,"JSON messages",20800,208,13
+2026-11-23,"Counters and timestamps",53300,533,143
+2026-11-23,"Text, very high-volume keys",5000,50,5
+2026-11-23,"Text, bulk keys",70200,702,201
+2026-11-23,"Text, ordinary keys",194000,1940,1140
+2026-11-24,"Copied tweets",1112100,11121,10608
+2026-11-24,"Bridged",88300,883,578
+2026-11-24,"Encoded payloads",474400,4744,6
+2026-11-24,"JSON messages",13900,139,14
+2026-11-24,"Counters and timestamps",63600,636,186
+2026-11-24,"Text, very high-volume keys",2900,29,4
+2026-11-24,"Text, bulk keys",54400,544,184
+2026-11-24,"Text, ordinary keys",261700,2617,1544
